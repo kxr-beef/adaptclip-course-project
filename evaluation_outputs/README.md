@@ -17,7 +17,7 @@
 
 ## 3. 正确性验收
 
-[核验记录](run/audit.json) · [执行日志](progress.txt) · [交叉检查](checks.txt)
+[核验记录](run/audit.json) · [耗时与内存](run/runtime.json)
 
 | 核验项 | 实测结果 |
 |---|---|
@@ -44,7 +44,7 @@
 
 ## 4. 重算结果与对照
 
-[逐组 CSV](run/per_group.csv) · [汇总 CSV](run/summary.csv)
+[逐组 CSV](run/per_group.csv) · [逐组 JSON](run/per_group.json) · [汇总 CSV](run/summary.csv) · [汇总 JSON](run/summary.json) · [制表输入](run/results.json)
 
 以下均值以 % 表示，± 后为五个种子的样本标准差，分母 n−1 = 4（ddof=1），单位为百分点。零样本只运行一组，不计入五种子汇总。
 
@@ -97,7 +97,9 @@
 
 ## 6. 复现操作
 
-在 Linux 项目根目录运行。示例根目录为 `/path/to/adaptclip-course-project`，下含只读输入 `AdaptCLIP_评测交接包/` 与本交付目录 `evaluation_outputs/`。输入需保留两份 manifest、原始 data、两套 masks、predictions 和 records。只需 CPU。Python 3.12.7 与依赖版本见 [requirements.txt](requirements.txt)。
+**运行限制**　以下命令在 Linux 上验证过。评测脚本 `evaluate.py` 使用 Python 的 `resource` 模块统计峰值内存，`check_tables.py` 也会导入该脚本。Windows 原生 Python 缺少此模块，需先适配导入和峰值内存统计，或在 WSL 的 Linux 环境中运行。仅使用 `tables.py` 生成表格时无需该模块。
+
+示例根目录为 `/path/to/adaptclip-course-project`，下含只读输入 `AdaptCLIP_评测交接包/` 与本交付目录 `evaluation_outputs/`。输入需保留两份 manifest、原始 data、两套 masks、predictions 和 records。只需 CPU。实测使用 Python 3.12.7，依赖版本见 [requirements.txt](requirements.txt)。
 
 ```bash
 cd /path/to/adaptclip-course-project
@@ -111,7 +113,13 @@ OUT=evaluation_outputs/replay
 .venv/bin/python -B evaluation_outputs/check_tables.py --data AdaptCLIP_评测交接包 --out "$OUT"
 ```
 
-原服务器实测使用 `python3 -m venv --system-site-packages .venv` 创建环境。新机若已有相同版本也可采用此方式。输入路径变化时同步替换两处 --data。原始实测结果位于 `evaluation_outputs/run/`。复跑使用 replay 独立目录，避免覆盖本次记录。
+如只需核对已发布的表格，安装依赖并准备交接包后，可在仓库根目录直接运行以下命令。该检查读取 `run/` 中的 CSV 和 JSON，复核五种子统计量并抽查每组第一张热图，不会改写已发布的表格。
+
+```bash
+.venv/bin/python -B evaluation_outputs/check_tables.py --data AdaptCLIP_评测交接包 --out evaluation_outputs/run
+```
+
+原服务器实测使用 `python3 -m venv --system-site-packages .venv` 创建环境。新机若已有相同版本也可采用此方式。输入路径变化时同步替换所用命令中的 --data 参数。原始实测结果位于 `evaluation_outputs/run/`。复跑使用 replay 独立目录，避免覆盖本次记录。
 
 - 首次运行自动依次完成完整性核验、逐组顺序与数值检查、标签重建、零样本、首组和其余组。可给 evaluate.py 加 `--limit 1` 或 `--limit 2` 分段验收。全部完成后才运行制表和复核。
 - 同目录重跑自动读取已通过的组级 JSON，检查清单与脚本摘要。需要全量重算时换一个新的 --out 目录。进度日志依次给出组名、四项百分数、累计秒数和进程峰值 MiB。
