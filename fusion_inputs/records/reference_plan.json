@@ -1,0 +1,888 @@
+{
+  "baseline_git_commit": "2664355f0a638d45e916f320933759dd66ed045d",
+  "meta_sha256": "05f8d57da8c147d1183e9dab005922f6960c22be567602ce10afdbb59698e322",
+  "inference_versions": {
+    "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+    "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+    "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+    "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68"
+  },
+  "baseline_unified_csv_sha256": "5b923c1abd02dff3e29333e44747a68badc7b11bf99053e0643be807eda3ff54",
+  "settings": {
+    "image_size": 518,
+    "feature_layers": [
+      6,
+      12,
+      18,
+      24
+    ],
+    "DPAM_layer": 20,
+    "pq_context": true,
+    "sigma": 4,
+    "batch_size": 1,
+    "fusion_type": "average_mean",
+    "predictions": "official final postprocessed score and map"
+  },
+  "groups": [
+    {
+      "category": "screw",
+      "shot": 2,
+      "seed": 10,
+      "reference_ids": [
+        "screw__137",
+        "screw__125"
+      ],
+      "baseline_reference_paths": [
+        "screw/train/good/137.png",
+        "screw/train/good/125.png"
+      ],
+      "baseline_evidence_sha256": "9596f526733a5ff6404e8cccd0a1dc4385d20dc654de65f5cdd0def632d8c1b8"
+    },
+    {
+      "category": "screw",
+      "shot": 2,
+      "seed": 20,
+      "reference_ids": [
+        "screw__291",
+        "screw__090"
+      ],
+      "baseline_reference_paths": [
+        "screw/train/good/291.png",
+        "screw/train/good/090.png"
+      ],
+      "baseline_evidence_sha256": "e67025701e1ae40e8e72f031215a99c64f94de377350d6c8ef1475b7ecee58e7"
+    },
+    {
+      "category": "screw",
+      "shot": 2,
+      "seed": 30,
+      "reference_ids": [
+        "screw__037",
+        "screw__037"
+      ],
+      "baseline_reference_paths": [
+        "screw/train/good/037.png",
+        "screw/train/good/037.png"
+      ],
+      "baseline_evidence_sha256": "1e743d652f345abc52a104aa279213a4c79fc7f51a596007dc53233964a92c8f"
+    },
+    {
+      "category": "screw",
+      "shot": 4,
+      "seed": 10,
+      "reference_ids": [
+        "screw__137",
+        "screw__125",
+        "screw__292",
+        "screw__207"
+      ],
+      "baseline_reference_paths": [
+        "screw/train/good/137.png",
+        "screw/train/good/125.png",
+        "screw/train/good/292.png",
+        "screw/train/good/207.png"
+      ],
+      "baseline_evidence_sha256": "11da23afea9f5b60be9e2be9f0fd5a98838b372a580420405670cb48495eab34"
+    },
+    {
+      "category": "screw",
+      "shot": 4,
+      "seed": 20,
+      "reference_ids": [
+        "screw__291",
+        "screw__090",
+        "screw__207",
+        "screw__223"
+      ],
+      "baseline_reference_paths": [
+        "screw/train/good/291.png",
+        "screw/train/good/090.png",
+        "screw/train/good/207.png",
+        "screw/train/good/223.png"
+      ],
+      "baseline_evidence_sha256": "8f992cf534334be4ba1da32e3bd8e150ad452ee19763bb1baae8d18f42671a0d"
+    },
+    {
+      "category": "screw",
+      "shot": 4,
+      "seed": 30,
+      "reference_ids": [
+        "screw__037",
+        "screw__037",
+        "screw__237",
+        "screw__173"
+      ],
+      "baseline_reference_paths": [
+        "screw/train/good/037.png",
+        "screw/train/good/037.png",
+        "screw/train/good/237.png",
+        "screw/train/good/173.png"
+      ],
+      "baseline_evidence_sha256": "a48667709d8b380d37a2016c57057d9ef8a3ff8e92671aa99cb41545cd57ca66"
+    },
+    {
+      "category": "bottle",
+      "shot": 2,
+      "seed": 10,
+      "reference_ids": [
+        "bottle__010",
+        "bottle__111"
+      ],
+      "baseline_reference_paths": [
+        "bottle/train/good/010.png",
+        "bottle/train/good/111.png"
+      ],
+      "baseline_evidence_sha256": "b20dc898ba2eeae891fbb54935007067f4956b3060520149b1900b1efaa35cb7"
+    },
+    {
+      "category": "bottle",
+      "shot": 2,
+      "seed": 20,
+      "reference_ids": [
+        "bottle__107",
+        "bottle__203"
+      ],
+      "baseline_reference_paths": [
+        "bottle/train/good/107.png",
+        "bottle/train/good/203.png"
+      ],
+      "baseline_evidence_sha256": "6d7aa2862c0596f0f146523b35acab891bb805a1b4e4eaae5cfc04b88929f6ad"
+    },
+    {
+      "category": "bottle",
+      "shot": 2,
+      "seed": 30,
+      "reference_ids": [
+        "bottle__179",
+        "bottle__080"
+      ],
+      "baseline_reference_paths": [
+        "bottle/train/good/179.png",
+        "bottle/train/good/080.png"
+      ],
+      "baseline_evidence_sha256": "d02a5dba14ec565108e200ac6337536e732d6d84d8353094d02eff1d1c8b6d45"
+    },
+    {
+      "category": "bottle",
+      "shot": 4,
+      "seed": 10,
+      "reference_ids": [
+        "bottle__010",
+        "bottle__111",
+        "bottle__046",
+        "bottle__200"
+      ],
+      "baseline_reference_paths": [
+        "bottle/train/good/010.png",
+        "bottle/train/good/111.png",
+        "bottle/train/good/046.png",
+        "bottle/train/good/200.png"
+      ],
+      "baseline_evidence_sha256": "380a4e2d5ded7d1ef50a262fbf60bd0105bb6d4366e7adf372242ab31721c2ae"
+    },
+    {
+      "category": "bottle",
+      "shot": 4,
+      "seed": 20,
+      "reference_ids": [
+        "bottle__107",
+        "bottle__203",
+        "bottle__068",
+        "bottle__044"
+      ],
+      "baseline_reference_paths": [
+        "bottle/train/good/107.png",
+        "bottle/train/good/203.png",
+        "bottle/train/good/068.png",
+        "bottle/train/good/044.png"
+      ],
+      "baseline_evidence_sha256": "b30db2fa56b5a4c624d99aa523a79961576bd3284b9d38c959e33fa09111f88f"
+    },
+    {
+      "category": "bottle",
+      "shot": 4,
+      "seed": 30,
+      "reference_ids": [
+        "bottle__179",
+        "bottle__080",
+        "bottle__000",
+        "bottle__080"
+      ],
+      "baseline_reference_paths": [
+        "bottle/train/good/179.png",
+        "bottle/train/good/080.png",
+        "bottle/train/good/000.png",
+        "bottle/train/good/080.png"
+      ],
+      "baseline_evidence_sha256": "449857e83b4938773df4a242836e6df0a7fbbbffd96b85ea02fddfa50380c884"
+    },
+    {
+      "category": "grid",
+      "shot": 2,
+      "seed": 10,
+      "reference_ids": [
+        "grid__065",
+        "grid__045"
+      ],
+      "baseline_reference_paths": [
+        "grid/train/good/065.png",
+        "grid/train/good/045.png"
+      ],
+      "baseline_evidence_sha256": "7043f3bd2eb5c1061cf85e13019f5d5bc180ff311c5fb8912a47c1f7d142f066"
+    },
+    {
+      "category": "grid",
+      "shot": 2,
+      "seed": 20,
+      "reference_ids": [
+        "grid__107",
+        "grid__082"
+      ],
+      "baseline_reference_paths": [
+        "grid/train/good/107.png",
+        "grid/train/good/082.png"
+      ],
+      "baseline_evidence_sha256": "4f0509e6c0c376f3089e0634e41947cdf2e7373a4b299633746e44c28e87ddc5"
+    },
+    {
+      "category": "grid",
+      "shot": 2,
+      "seed": 30,
+      "reference_ids": [
+        "grid__069",
+        "grid__157"
+      ],
+      "baseline_reference_paths": [
+        "grid/train/good/069.png",
+        "grid/train/good/157.png"
+      ],
+      "baseline_evidence_sha256": "3f9d6cd2a765fb8f140a79e25d583197ae9d08a8e5c806f8cf5248a19d087adb"
+    },
+    {
+      "category": "grid",
+      "shot": 4,
+      "seed": 10,
+      "reference_ids": [
+        "grid__065",
+        "grid__045",
+        "grid__156",
+        "grid__079"
+      ],
+      "baseline_reference_paths": [
+        "grid/train/good/065.png",
+        "grid/train/good/045.png",
+        "grid/train/good/156.png",
+        "grid/train/good/079.png"
+      ],
+      "baseline_evidence_sha256": "c494e4668107f306ffc2221162248ece8e53fea0c73c55b7eae778af3f2a8cff"
+    },
+    {
+      "category": "grid",
+      "shot": 4,
+      "seed": 20,
+      "reference_ids": [
+        "grid__107",
+        "grid__082",
+        "grid__255",
+        "grid__055"
+      ],
+      "baseline_reference_paths": [
+        "grid/train/good/107.png",
+        "grid/train/good/082.png",
+        "grid/train/good/255.png",
+        "grid/train/good/055.png"
+      ],
+      "baseline_evidence_sha256": "6d602cd53535c55a8e6d914b549d8c82fd891b2626e7a22b8fc58bd906b4e7b8"
+    },
+    {
+      "category": "grid",
+      "shot": 4,
+      "seed": 30,
+      "reference_ids": [
+        "grid__069",
+        "grid__157",
+        "grid__253",
+        "grid__069"
+      ],
+      "baseline_reference_paths": [
+        "grid/train/good/069.png",
+        "grid/train/good/157.png",
+        "grid/train/good/253.png",
+        "grid/train/good/069.png"
+      ],
+      "baseline_evidence_sha256": "9bb9d8e61a34fe91c9087beb0077e0879e5f09a01830b3adba3948a8b5e0f986"
+    }
+  ],
+  "references": {
+    "bottle__000": {
+      "id": "bottle__000",
+      "category": "bottle",
+      "image": "bottle/train/good/000.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 4,
+          "seed": 30,
+          "position": 3
+        }
+      ]
+    },
+    "bottle__010": {
+      "id": "bottle__010",
+      "category": "bottle",
+      "image": "bottle/train/good/010.png",
+      "reused_baseline_seed": 10,
+      "positions": [
+        {
+          "shot": 2,
+          "seed": 10,
+          "position": 1
+        },
+        {
+          "shot": 4,
+          "seed": 10,
+          "position": 1
+        }
+      ]
+    },
+    "bottle__044": {
+      "id": "bottle__044",
+      "category": "bottle",
+      "image": "bottle/train/good/044.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 4,
+          "seed": 20,
+          "position": 4
+        }
+      ]
+    },
+    "bottle__046": {
+      "id": "bottle__046",
+      "category": "bottle",
+      "image": "bottle/train/good/046.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 4,
+          "seed": 10,
+          "position": 3
+        }
+      ]
+    },
+    "bottle__068": {
+      "id": "bottle__068",
+      "category": "bottle",
+      "image": "bottle/train/good/068.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 4,
+          "seed": 20,
+          "position": 3
+        }
+      ]
+    },
+    "bottle__080": {
+      "id": "bottle__080",
+      "category": "bottle",
+      "image": "bottle/train/good/080.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 2,
+          "seed": 30,
+          "position": 2
+        },
+        {
+          "shot": 4,
+          "seed": 30,
+          "position": 2
+        },
+        {
+          "shot": 4,
+          "seed": 30,
+          "position": 4
+        }
+      ]
+    },
+    "bottle__107": {
+      "id": "bottle__107",
+      "category": "bottle",
+      "image": "bottle/train/good/107.png",
+      "reused_baseline_seed": 20,
+      "positions": [
+        {
+          "shot": 2,
+          "seed": 20,
+          "position": 1
+        },
+        {
+          "shot": 4,
+          "seed": 20,
+          "position": 1
+        }
+      ]
+    },
+    "bottle__111": {
+      "id": "bottle__111",
+      "category": "bottle",
+      "image": "bottle/train/good/111.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 2,
+          "seed": 10,
+          "position": 2
+        },
+        {
+          "shot": 4,
+          "seed": 10,
+          "position": 2
+        }
+      ]
+    },
+    "bottle__179": {
+      "id": "bottle__179",
+      "category": "bottle",
+      "image": "bottle/train/good/179.png",
+      "reused_baseline_seed": 30,
+      "positions": [
+        {
+          "shot": 2,
+          "seed": 30,
+          "position": 1
+        },
+        {
+          "shot": 4,
+          "seed": 30,
+          "position": 1
+        }
+      ]
+    },
+    "bottle__200": {
+      "id": "bottle__200",
+      "category": "bottle",
+      "image": "bottle/train/good/200.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 4,
+          "seed": 10,
+          "position": 4
+        }
+      ]
+    },
+    "bottle__203": {
+      "id": "bottle__203",
+      "category": "bottle",
+      "image": "bottle/train/good/203.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 2,
+          "seed": 20,
+          "position": 2
+        },
+        {
+          "shot": 4,
+          "seed": 20,
+          "position": 2
+        }
+      ]
+    },
+    "grid__045": {
+      "id": "grid__045",
+      "category": "grid",
+      "image": "grid/train/good/045.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 2,
+          "seed": 10,
+          "position": 2
+        },
+        {
+          "shot": 4,
+          "seed": 10,
+          "position": 2
+        }
+      ]
+    },
+    "grid__055": {
+      "id": "grid__055",
+      "category": "grid",
+      "image": "grid/train/good/055.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 4,
+          "seed": 20,
+          "position": 4
+        }
+      ]
+    },
+    "grid__065": {
+      "id": "grid__065",
+      "category": "grid",
+      "image": "grid/train/good/065.png",
+      "reused_baseline_seed": 10,
+      "positions": [
+        {
+          "shot": 2,
+          "seed": 10,
+          "position": 1
+        },
+        {
+          "shot": 4,
+          "seed": 10,
+          "position": 1
+        }
+      ]
+    },
+    "grid__069": {
+      "id": "grid__069",
+      "category": "grid",
+      "image": "grid/train/good/069.png",
+      "reused_baseline_seed": 30,
+      "positions": [
+        {
+          "shot": 2,
+          "seed": 30,
+          "position": 1
+        },
+        {
+          "shot": 4,
+          "seed": 30,
+          "position": 1
+        },
+        {
+          "shot": 4,
+          "seed": 30,
+          "position": 4
+        }
+      ]
+    },
+    "grid__079": {
+      "id": "grid__079",
+      "category": "grid",
+      "image": "grid/train/good/079.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 4,
+          "seed": 10,
+          "position": 4
+        }
+      ]
+    },
+    "grid__082": {
+      "id": "grid__082",
+      "category": "grid",
+      "image": "grid/train/good/082.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 2,
+          "seed": 20,
+          "position": 2
+        },
+        {
+          "shot": 4,
+          "seed": 20,
+          "position": 2
+        }
+      ]
+    },
+    "grid__107": {
+      "id": "grid__107",
+      "category": "grid",
+      "image": "grid/train/good/107.png",
+      "reused_baseline_seed": 20,
+      "positions": [
+        {
+          "shot": 2,
+          "seed": 20,
+          "position": 1
+        },
+        {
+          "shot": 4,
+          "seed": 20,
+          "position": 1
+        }
+      ]
+    },
+    "grid__156": {
+      "id": "grid__156",
+      "category": "grid",
+      "image": "grid/train/good/156.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 4,
+          "seed": 10,
+          "position": 3
+        }
+      ]
+    },
+    "grid__157": {
+      "id": "grid__157",
+      "category": "grid",
+      "image": "grid/train/good/157.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 2,
+          "seed": 30,
+          "position": 2
+        },
+        {
+          "shot": 4,
+          "seed": 30,
+          "position": 2
+        }
+      ]
+    },
+    "grid__253": {
+      "id": "grid__253",
+      "category": "grid",
+      "image": "grid/train/good/253.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 4,
+          "seed": 30,
+          "position": 3
+        }
+      ]
+    },
+    "grid__255": {
+      "id": "grid__255",
+      "category": "grid",
+      "image": "grid/train/good/255.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 4,
+          "seed": 20,
+          "position": 3
+        }
+      ]
+    },
+    "screw__037": {
+      "id": "screw__037",
+      "category": "screw",
+      "image": "screw/train/good/037.png",
+      "reused_baseline_seed": 30,
+      "positions": [
+        {
+          "shot": 2,
+          "seed": 30,
+          "position": 1
+        },
+        {
+          "shot": 2,
+          "seed": 30,
+          "position": 2
+        },
+        {
+          "shot": 4,
+          "seed": 30,
+          "position": 1
+        },
+        {
+          "shot": 4,
+          "seed": 30,
+          "position": 2
+        }
+      ]
+    },
+    "screw__090": {
+      "id": "screw__090",
+      "category": "screw",
+      "image": "screw/train/good/090.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 2,
+          "seed": 20,
+          "position": 2
+        },
+        {
+          "shot": 4,
+          "seed": 20,
+          "position": 2
+        }
+      ]
+    },
+    "screw__125": {
+      "id": "screw__125",
+      "category": "screw",
+      "image": "screw/train/good/125.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 2,
+          "seed": 10,
+          "position": 2
+        },
+        {
+          "shot": 4,
+          "seed": 10,
+          "position": 2
+        }
+      ]
+    },
+    "screw__137": {
+      "id": "screw__137",
+      "category": "screw",
+      "image": "screw/train/good/137.png",
+      "reused_baseline_seed": 10,
+      "positions": [
+        {
+          "shot": 2,
+          "seed": 10,
+          "position": 1
+        },
+        {
+          "shot": 4,
+          "seed": 10,
+          "position": 1
+        }
+      ]
+    },
+    "screw__173": {
+      "id": "screw__173",
+      "category": "screw",
+      "image": "screw/train/good/173.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 4,
+          "seed": 30,
+          "position": 4
+        }
+      ]
+    },
+    "screw__207": {
+      "id": "screw__207",
+      "category": "screw",
+      "image": "screw/train/good/207.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 4,
+          "seed": 10,
+          "position": 4
+        },
+        {
+          "shot": 4,
+          "seed": 20,
+          "position": 3
+        }
+      ]
+    },
+    "screw__223": {
+      "id": "screw__223",
+      "category": "screw",
+      "image": "screw/train/good/223.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 4,
+          "seed": 20,
+          "position": 4
+        }
+      ]
+    },
+    "screw__237": {
+      "id": "screw__237",
+      "category": "screw",
+      "image": "screw/train/good/237.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 4,
+          "seed": 30,
+          "position": 3
+        }
+      ]
+    },
+    "screw__291": {
+      "id": "screw__291",
+      "category": "screw",
+      "image": "screw/train/good/291.png",
+      "reused_baseline_seed": 20,
+      "positions": [
+        {
+          "shot": 2,
+          "seed": 20,
+          "position": 1
+        },
+        {
+          "shot": 4,
+          "seed": 20,
+          "position": 1
+        }
+      ]
+    },
+    "screw__292": {
+      "id": "screw__292",
+      "category": "screw",
+      "image": "screw/train/good/292.png",
+      "reused_baseline_seed": null,
+      "positions": [
+        {
+          "shot": 4,
+          "seed": 10,
+          "position": 3
+        }
+      ]
+    }
+  },
+  "pilot": {
+    "category": "screw",
+    "shot": 4,
+    "seed": 10,
+    "reference_ids": [
+      "screw__137",
+      "screw__125",
+      "screw__292",
+      "screw__207"
+    ],
+    "baseline_reference_paths": [
+      "screw/train/good/137.png",
+      "screw/train/good/125.png",
+      "screw/train/good/292.png",
+      "screw/train/good/207.png"
+    ],
+    "baseline_evidence_sha256": "11da23afea9f5b60be9e2be9f0fd5a98838b372a580420405670cb48495eab34"
+  },
+  "counts": {
+    "screw": {
+      "queries": 160,
+      "unique_references": 10,
+      "reuse": 3,
+      "new": 7,
+      "new_query_reference_pairs": 1120,
+      "new_heatmap_payload_bytes": 1202091520
+    },
+    "bottle": {
+      "queries": 83,
+      "unique_references": 11,
+      "reuse": 3,
+      "new": 8,
+      "new_query_reference_pairs": 664,
+      "new_heatmap_payload_bytes": 712668544
+    },
+    "grid": {
+      "queries": 78,
+      "unique_references": 11,
+      "reuse": 3,
+      "new": 8,
+      "new_query_reference_pairs": 624,
+      "new_heatmap_payload_bytes": 669736704
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# Preserve the exact plan bytes used for the server runs and their hashes.
+/records/reference_plan.json -text whitespace=cr-at-eol
+*.py text eol=lf
+*.sh text eol=lf

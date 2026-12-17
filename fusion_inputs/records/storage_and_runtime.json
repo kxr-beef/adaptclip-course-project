@@ -1,0 +1,27 @@
+{
+  "data": "/home/sc/adaptclip-reproduction/data/mvtec",
+  "inference_project": "/home/sc/adaptclip-reproduction/AdaptCLIP",
+  "inference_python": "/home/sc/adaptclip-reproduction/env/bin/python",
+  "baseline_read_only_inputs": "/home/sc/adaptclip-reproduction/results/v1",
+  "existing_unified_results": "/home/sc/adaptclip-reproduction/unified-evaluation/all_30_v2",
+  "existing_unified_csv_sha256": "5b923c1abd02dff3e29333e44747a68badc7b11bf99053e0643be807eda3ff54",
+  "baseline_complete_groups": 30,
+  "new_predictions": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single",
+  "query_order": "/home/sc/adaptclip-reproduction/fusion-stage/v1/query_order",
+  "endpoint_examples": "/home/sc/adaptclip-reproduction/fusion-stage/v1/fixed_endpoint_examples",
+  "new_prediction_array_bytes": 2585270688,
+  "cache_location": "One process, CPU RAM per category; reload unchanged model for each reference; no persistent cache files.",
+  "cache_peak_tensor_payload_bytes": 2694021120,
+  "cache_hit_queries_total": 2087,
+  "remaining_stage_free_bytes": 25764208640,
+  "code_hashes": {
+    "describe.py": "f757ad3524320ba9b0ca6b3f76d37ccefa0a9c4bb0291e00338eb08b49acdec7",
+    "fixed_fuse.py": "d7a611c25afd93631f4737bf25dee385b9b305de939c3495bf70eb7626707738",
+    "plan.py": "0de4c9af5ad74720f8d7a39b060d51b6b3cd6f6e6d4da89f601298c8dd352376",
+    "predict.py": "7b3a942cdb5baddc9806dc6e15fc131f8aca6fd03a6b5191634e5493190110a2"
+  },
+  "run_stage_shell_sha256": "45309463de37e0abae5bb950a8283b15a3291d45cd6c70f0b13599558131bebc",
+  "cuda_gpu": "NVIDIA GeForce RTX 3090, 535.261.03, 24576 MiB",
+  "nvidia_visible_device_during_inference": 1,
+  "serialized_endpoint_examples": "Byte-for-byte .npy SHA-256 matches the baseline at both weights."
+}

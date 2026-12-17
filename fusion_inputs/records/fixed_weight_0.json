@@ -1,0 +1,31 @@
+{
+  "image_weight": 0.0,
+  "pixel_weight": 0.0,
+  "zero_source": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official",
+  "few_source": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official",
+  "plan_sha256": "b08623bd0f0744193b1707806fe35a6d429e9131d503b8926cc6f5328fdc3adc",
+  "code_sha256": "d7a611c25afd93631f4737bf25dee385b9b305de939c3495bf70eb7626707738",
+  "arrays": {
+    "pr_anomalys": {
+      "shape": [
+        160
+      ],
+      "sha256": "3929ce4aa706393eaa8994027239f19161028c8fa49a5e70a1bf112116cb562b"
+    },
+    "pr_masks": {
+      "shape": [
+        160,
+        518,
+        518
+      ],
+      "sha256": "7d395fb839f84c7097a8aef75179687133b7b6055b71f1dd1a8345c64b856041"
+    },
+    "query_paths": {
+      "shape": [
+        160
+      ],
+      "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a"
+    }
+  },
+  "no_target_labels_accessed": true
+}
