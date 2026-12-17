@@ -10,6 +10,8 @@
 
 服务器已完成 MVTec AD screw、bottle、grid 的 30 组基线（作者有放回抽样），并用统一评测实现复算保存的预测。见[服务器基线报告](server_baselines/README.md)和[30 组指标及差值 CSV](server_baselines/run/per_group.csv)。该结果不与上述五种子 CPU 实验混合统计。
 
+服务器交付材料：[先读摘要](server_baselines/00_先读.md) · [文件结构与内容索引](server_baselines/01_文件结构与内容索引.md)。
+
 ## 文件
 
 - adaptcliplib、dataset、metrics、tools、train.py、test.py、scripts 来自原实现或本地复现版本。
