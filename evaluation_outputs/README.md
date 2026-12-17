@@ -46,6 +46,18 @@
 
 [逐组 CSV](run/per_group.csv) · [逐组 JSON](run/per_group.json) · [汇总 CSV](run/summary.csv) · [汇总 JSON](run/summary.json) · [制表输入](run/results.json)
 
+每组独立 JSON 的 `row` 字段与 `results.json` 中对应记录一致，`key` 用于校验断点续跑时的输入清单与脚本版本。
+
+零样本见 [zero_shot.json](run/zero_shot.json)。少样本按种子和参考图数量列出。
+
+| 种子 | 1-shot | 2-shot | 4-shot |
+|---:|---|---|---|
+| 10 | [seed10_1shot.json](run/seed10_1shot.json) | [seed10_2shot.json](run/seed10_2shot.json) | [seed10_4shot.json](run/seed10_4shot.json) |
+| 20 | [seed20_1shot.json](run/seed20_1shot.json) | [seed20_2shot.json](run/seed20_2shot.json) | [seed20_4shot.json](run/seed20_4shot.json) |
+| 30 | [seed30_1shot.json](run/seed30_1shot.json) | [seed30_2shot.json](run/seed30_2shot.json) | [seed30_4shot.json](run/seed30_4shot.json) |
+| 40 | [seed40_1shot.json](run/seed40_1shot.json) | [seed40_2shot.json](run/seed40_2shot.json) | [seed40_4shot.json](run/seed40_4shot.json) |
+| 50 | [seed50_1shot.json](run/seed50_1shot.json) | [seed50_2shot.json](run/seed50_2shot.json) | [seed50_4shot.json](run/seed50_4shot.json) |
+
 以下均值以 % 表示，± 后为五个种子的样本标准差，分母 n−1 = 4（ddof=1），单位为百分点。零样本只运行一组，不计入五种子汇总。
 
 | 参考数 | I-AUROC | I-AUPR | P-AUROC | P-AUPR |
