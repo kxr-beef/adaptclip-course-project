@@ -1,0 +1,352 @@
+{
+  "passed": true,
+  "endpoint_groups": 18,
+  "groups": [
+    {
+      "category": "screw",
+      "shot": 2,
+      "seed": 10,
+      "zero_source": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official",
+      "few_source": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_10/official",
+      "bitwise_equal": {
+        "0": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        },
+        "1": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        }
+      }
+    },
+    {
+      "category": "screw",
+      "shot": 2,
+      "seed": 20,
+      "zero_source": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official",
+      "few_source": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_20/official",
+      "bitwise_equal": {
+        "0": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        },
+        "1": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        }
+      }
+    },
+    {
+      "category": "screw",
+      "shot": 2,
+      "seed": 30,
+      "zero_source": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official",
+      "few_source": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_30/official",
+      "bitwise_equal": {
+        "0": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        },
+        "1": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        }
+      }
+    },
+    {
+      "category": "screw",
+      "shot": 4,
+      "seed": 10,
+      "zero_source": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official",
+      "few_source": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official",
+      "bitwise_equal": {
+        "0": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        },
+        "1": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        }
+      }
+    },
+    {
+      "category": "screw",
+      "shot": 4,
+      "seed": 20,
+      "zero_source": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official",
+      "few_source": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_20/official",
+      "bitwise_equal": {
+        "0": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        },
+        "1": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        }
+      }
+    },
+    {
+      "category": "screw",
+      "shot": 4,
+      "seed": 30,
+      "zero_source": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official",
+      "few_source": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_30/official",
+      "bitwise_equal": {
+        "0": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        },
+        "1": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        }
+      }
+    },
+    {
+      "category": "bottle",
+      "shot": 2,
+      "seed": 10,
+      "zero_source": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/official",
+      "few_source": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_10/official",
+      "bitwise_equal": {
+        "0": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        },
+        "1": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        }
+      }
+    },
+    {
+      "category": "bottle",
+      "shot": 2,
+      "seed": 20,
+      "zero_source": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/official",
+      "few_source": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_20/official",
+      "bitwise_equal": {
+        "0": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        },
+        "1": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        }
+      }
+    },
+    {
+      "category": "bottle",
+      "shot": 2,
+      "seed": 30,
+      "zero_source": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/official",
+      "few_source": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_30/official",
+      "bitwise_equal": {
+        "0": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        },
+        "1": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        }
+      }
+    },
+    {
+      "category": "bottle",
+      "shot": 4,
+      "seed": 10,
+      "zero_source": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/official",
+      "few_source": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_10/official",
+      "bitwise_equal": {
+        "0": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        },
+        "1": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        }
+      }
+    },
+    {
+      "category": "bottle",
+      "shot": 4,
+      "seed": 20,
+      "zero_source": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/official",
+      "few_source": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_20/official",
+      "bitwise_equal": {
+        "0": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        },
+        "1": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        }
+      }
+    },
+    {
+      "category": "bottle",
+      "shot": 4,
+      "seed": 30,
+      "zero_source": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/official",
+      "few_source": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_30/official",
+      "bitwise_equal": {
+        "0": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        },
+        "1": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        }
+      }
+    },
+    {
+      "category": "grid",
+      "shot": 2,
+      "seed": 10,
+      "zero_source": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/official",
+      "few_source": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_10/official",
+      "bitwise_equal": {
+        "0": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        },
+        "1": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        }
+      }
+    },
+    {
+      "category": "grid",
+      "shot": 2,
+      "seed": 20,
+      "zero_source": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/official",
+      "few_source": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_20/official",
+      "bitwise_equal": {
+        "0": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        },
+        "1": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        }
+      }
+    },
+    {
+      "category": "grid",
+      "shot": 2,
+      "seed": 30,
+      "zero_source": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/official",
+      "few_source": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_30/official",
+      "bitwise_equal": {
+        "0": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        },
+        "1": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        }
+      }
+    },
+    {
+      "category": "grid",
+      "shot": 4,
+      "seed": 10,
+      "zero_source": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/official",
+      "few_source": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_10/official",
+      "bitwise_equal": {
+        "0": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        },
+        "1": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        }
+      }
+    },
+    {
+      "category": "grid",
+      "shot": 4,
+      "seed": 20,
+      "zero_source": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/official",
+      "few_source": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_20/official",
+      "bitwise_equal": {
+        "0": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        },
+        "1": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        }
+      }
+    },
+    {
+      "category": "grid",
+      "shot": 4,
+      "seed": 30,
+      "zero_source": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/official",
+      "few_source": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_30/official",
+      "bitwise_equal": {
+        "0": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        },
+        "1": {
+          "pr_anomalys": true,
+          "pr_masks": true,
+          "query_paths": true
+        }
+      }
+    }
+  ],
+  "plan_sha256": "b08623bd0f0744193b1707806fe35a6d429e9131d503b8926cc6f5328fdc3adc",
+  "code_sha256": "d7a611c25afd93631f4737bf25dee385b9b305de939c3495bf70eb7626707738",
+  "no_target_labels_accessed": true,
+  "interior_weights_evaluated": false
+}

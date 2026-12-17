@@ -1,0 +1,10 @@
+{
+  "image_and_per_query_heatmap_max_quantiles": "exact NumPy linear quantiles",
+  "pooled_pixel_quantiles": "midpoints of cumulative histogram bins on [0,1]",
+  "histogram_bins": 4096,
+  "pooled_pixel_bin_width": 0.000244140625,
+  "sd": "population SD of descriptive scores, not the baseline across-seed metric SD",
+  "pairs": "distinct reference IDs; repeated slots preserved in groups, no artificial self-pairs",
+  "target_labels_used": false,
+  "calibrator_fitted": false
+}

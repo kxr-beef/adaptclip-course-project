@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "phase": "pilot",
+  "chosen_references": [
+    "screw__137",
+    "screw__125",
+    "screw__292",
+    "screw__207"
+  ],
+  "count": 4,
+  "seconds": 63.12153545161709,
+  "model": "NVIDIA GeForce RTX 3090",
+  "cache_location": "process CPU RAM, one class at a time; released on completion, no disk cache",
+  "predict_command": [
+    "/home/sc/adaptclip-reproduction/env/bin/python",
+    "/home/sc/adaptclip-reproduction/fusion-stage/v1/code/predict.py",
+    "pilot",
+    "--project",
+    "/home/sc/adaptclip-reproduction/AdaptCLIP",
+    "--baseline",
+    "/home/sc/adaptclip-reproduction/results/v1",
+    "--data",
+    "/home/sc/adaptclip-reproduction/data/mvtec",
+    "--out",
+    "/home/sc/adaptclip-reproduction/fusion-stage/v1",
+    "--plan",
+    "/home/sc/adaptclip-reproduction/fusion-stage/v1/records/reference_plan.json"
+  ],
+  "project": "/home/sc/adaptclip-reproduction/AdaptCLIP",
+  "data": "/home/sc/adaptclip-reproduction/data/mvtec",
+  "baseline": "/home/sc/adaptclip-reproduction/results/v1",
+  "outputs": "/home/sc/adaptclip-reproduction/fusion-stage/v1",
+  "new_selected_npy_bytes": 515336832,
+  "test_labels_used_for_selection": false
+}

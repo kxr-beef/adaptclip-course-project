@@ -1,0 +1,376 @@
+[
+  {
+    "category": "screw",
+    "shot": 2,
+    "seed": 10,
+    "slot_count": 2,
+    "unique_refs": 2,
+    "pair_count": 1,
+    "repeat_slots": 0,
+    "ordering": [
+      "screw__137",
+      "screw__125"
+    ],
+    "multiplicity": {
+      "screw__137": 1,
+      "screw__125": 1
+    },
+    "mean_pair_image_score_mae": 0.04243836710229516,
+    "mean_pair_heatmap_pixel_mae": 0.007515063770029619
+  },
+  {
+    "category": "screw",
+    "shot": 2,
+    "seed": 20,
+    "slot_count": 2,
+    "unique_refs": 2,
+    "pair_count": 1,
+    "repeat_slots": 0,
+    "ordering": [
+      "screw__291",
+      "screw__090"
+    ],
+    "multiplicity": {
+      "screw__291": 1,
+      "screw__090": 1
+    },
+    "mean_pair_image_score_mae": 0.04283200250938535,
+    "mean_pair_heatmap_pixel_mae": 0.0076961693658245695
+  },
+  {
+    "category": "screw",
+    "shot": 2,
+    "seed": 30,
+    "slot_count": 2,
+    "unique_refs": 1,
+    "pair_count": 0,
+    "repeat_slots": 1,
+    "ordering": [
+      "screw__037",
+      "screw__037"
+    ],
+    "multiplicity": {
+      "screw__037": 2
+    },
+    "mean_pair_image_score_mae": null,
+    "mean_pair_heatmap_pixel_mae": null
+  },
+  {
+    "category": "screw",
+    "shot": 4,
+    "seed": 10,
+    "slot_count": 4,
+    "unique_refs": 4,
+    "pair_count": 6,
+    "repeat_slots": 0,
+    "ordering": [
+      "screw__137",
+      "screw__125",
+      "screw__292",
+      "screw__207"
+    ],
+    "multiplicity": {
+      "screw__137": 1,
+      "screw__125": 1,
+      "screw__292": 1,
+      "screw__207": 1
+    },
+    "mean_pair_image_score_mae": 0.033528153769051036,
+    "mean_pair_heatmap_pixel_mae": 0.005596086523384394
+  },
+  {
+    "category": "screw",
+    "shot": 4,
+    "seed": 20,
+    "slot_count": 4,
+    "unique_refs": 4,
+    "pair_count": 6,
+    "repeat_slots": 0,
+    "ordering": [
+      "screw__291",
+      "screw__090",
+      "screw__207",
+      "screw__223"
+    ],
+    "multiplicity": {
+      "screw__291": 1,
+      "screw__090": 1,
+      "screw__207": 1,
+      "screw__223": 1
+    },
+    "mean_pair_image_score_mae": 0.03331031991789738,
+    "mean_pair_heatmap_pixel_mae": 0.005740422226980552
+  },
+  {
+    "category": "screw",
+    "shot": 4,
+    "seed": 30,
+    "slot_count": 4,
+    "unique_refs": 3,
+    "pair_count": 3,
+    "repeat_slots": 1,
+    "ordering": [
+      "screw__037",
+      "screw__037",
+      "screw__237",
+      "screw__173"
+    ],
+    "multiplicity": {
+      "screw__037": 2,
+      "screw__237": 1,
+      "screw__173": 1
+    },
+    "mean_pair_image_score_mae": 0.032607938162982464,
+    "mean_pair_heatmap_pixel_mae": 0.006187793645988812
+  },
+  {
+    "category": "bottle",
+    "shot": 2,
+    "seed": 10,
+    "slot_count": 2,
+    "unique_refs": 2,
+    "pair_count": 1,
+    "repeat_slots": 0,
+    "ordering": [
+      "bottle__010",
+      "bottle__111"
+    ],
+    "multiplicity": {
+      "bottle__010": 1,
+      "bottle__111": 1
+    },
+    "mean_pair_image_score_mae": 0.016829030161880584,
+    "mean_pair_heatmap_pixel_mae": 0.0028101492129481128
+  },
+  {
+    "category": "bottle",
+    "shot": 2,
+    "seed": 20,
+    "slot_count": 2,
+    "unique_refs": 2,
+    "pair_count": 1,
+    "repeat_slots": 0,
+    "ordering": [
+      "bottle__107",
+      "bottle__203"
+    ],
+    "multiplicity": {
+      "bottle__107": 1,
+      "bottle__203": 1
+    },
+    "mean_pair_image_score_mae": 0.009709483169647584,
+    "mean_pair_heatmap_pixel_mae": 0.0027621478720874456
+  },
+  {
+    "category": "bottle",
+    "shot": 2,
+    "seed": 30,
+    "slot_count": 2,
+    "unique_refs": 2,
+    "pair_count": 1,
+    "repeat_slots": 0,
+    "ordering": [
+      "bottle__179",
+      "bottle__080"
+    ],
+    "multiplicity": {
+      "bottle__179": 1,
+      "bottle__080": 1
+    },
+    "mean_pair_image_score_mae": 0.01257135027862457,
+    "mean_pair_heatmap_pixel_mae": 0.0027871542438025277
+  },
+  {
+    "category": "bottle",
+    "shot": 4,
+    "seed": 10,
+    "slot_count": 4,
+    "unique_refs": 4,
+    "pair_count": 6,
+    "repeat_slots": 0,
+    "ordering": [
+      "bottle__010",
+      "bottle__111",
+      "bottle__046",
+      "bottle__200"
+    ],
+    "multiplicity": {
+      "bottle__010": 1,
+      "bottle__111": 1,
+      "bottle__046": 1,
+      "bottle__200": 1
+    },
+    "mean_pair_image_score_mae": 0.013250015676021576,
+    "mean_pair_heatmap_pixel_mae": 0.002643357941311378
+  },
+  {
+    "category": "bottle",
+    "shot": 4,
+    "seed": 20,
+    "slot_count": 4,
+    "unique_refs": 4,
+    "pair_count": 6,
+    "repeat_slots": 0,
+    "ordering": [
+      "bottle__107",
+      "bottle__203",
+      "bottle__068",
+      "bottle__044"
+    ],
+    "multiplicity": {
+      "bottle__107": 1,
+      "bottle__203": 1,
+      "bottle__068": 1,
+      "bottle__044": 1
+    },
+    "mean_pair_image_score_mae": 0.011591857516143216,
+    "mean_pair_heatmap_pixel_mae": 0.002862264464784636
+  },
+  {
+    "category": "bottle",
+    "shot": 4,
+    "seed": 30,
+    "slot_count": 4,
+    "unique_refs": 3,
+    "pair_count": 3,
+    "repeat_slots": 1,
+    "ordering": [
+      "bottle__179",
+      "bottle__080",
+      "bottle__000",
+      "bottle__080"
+    ],
+    "multiplicity": {
+      "bottle__179": 1,
+      "bottle__080": 2,
+      "bottle__000": 1
+    },
+    "mean_pair_image_score_mae": 0.01642575907898715,
+    "mean_pair_heatmap_pixel_mae": 0.0034881983414092933
+  },
+  {
+    "category": "grid",
+    "shot": 2,
+    "seed": 10,
+    "slot_count": 2,
+    "unique_refs": 2,
+    "pair_count": 1,
+    "repeat_slots": 0,
+    "ordering": [
+      "grid__065",
+      "grid__045"
+    ],
+    "multiplicity": {
+      "grid__065": 1,
+      "grid__045": 1
+    },
+    "mean_pair_image_score_mae": 0.028561781470974285,
+    "mean_pair_heatmap_pixel_mae": 0.010417278409328452
+  },
+  {
+    "category": "grid",
+    "shot": 2,
+    "seed": 20,
+    "slot_count": 2,
+    "unique_refs": 2,
+    "pair_count": 1,
+    "repeat_slots": 0,
+    "ordering": [
+      "grid__107",
+      "grid__082"
+    ],
+    "multiplicity": {
+      "grid__107": 1,
+      "grid__082": 1
+    },
+    "mean_pair_image_score_mae": 0.03812471681680435,
+    "mean_pair_heatmap_pixel_mae": 0.006989422194005954
+  },
+  {
+    "category": "grid",
+    "shot": 2,
+    "seed": 30,
+    "slot_count": 2,
+    "unique_refs": 2,
+    "pair_count": 1,
+    "repeat_slots": 0,
+    "ordering": [
+      "grid__069",
+      "grid__157"
+    ],
+    "multiplicity": {
+      "grid__069": 1,
+      "grid__157": 1
+    },
+    "mean_pair_image_score_mae": 0.024627697868989065,
+    "mean_pair_heatmap_pixel_mae": 0.007775340305652493
+  },
+  {
+    "category": "grid",
+    "shot": 4,
+    "seed": 10,
+    "slot_count": 4,
+    "unique_refs": 4,
+    "pair_count": 6,
+    "repeat_slots": 0,
+    "ordering": [
+      "grid__065",
+      "grid__045",
+      "grid__156",
+      "grid__079"
+    ],
+    "multiplicity": {
+      "grid__065": 1,
+      "grid__045": 1,
+      "grid__156": 1,
+      "grid__079": 1
+    },
+    "mean_pair_image_score_mae": 0.029912699133348767,
+    "mean_pair_heatmap_pixel_mae": 0.008952589039188328
+  },
+  {
+    "category": "grid",
+    "shot": 4,
+    "seed": 20,
+    "slot_count": 4,
+    "unique_refs": 4,
+    "pair_count": 6,
+    "repeat_slots": 0,
+    "ordering": [
+      "grid__107",
+      "grid__082",
+      "grid__255",
+      "grid__055"
+    ],
+    "multiplicity": {
+      "grid__107": 1,
+      "grid__082": 1,
+      "grid__255": 1,
+      "grid__055": 1
+    },
+    "mean_pair_image_score_mae": 0.0339211228932453,
+    "mean_pair_heatmap_pixel_mae": 0.006190250425011542
+  },
+  {
+    "category": "grid",
+    "shot": 4,
+    "seed": 30,
+    "slot_count": 4,
+    "unique_refs": 3,
+    "pair_count": 3,
+    "repeat_slots": 1,
+    "ordering": [
+      "grid__069",
+      "grid__157",
+      "grid__253",
+      "grid__069"
+    ],
+    "multiplicity": {
+      "grid__069": 2,
+      "grid__157": 1,
+      "grid__253": 1
+    },
+    "mean_pair_image_score_mae": 0.02175859062590151,
+    "mean_pair_heatmap_pixel_mae": 0.0072329254609738505
+  }
+]
