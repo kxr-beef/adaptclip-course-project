@@ -1,0 +1,49 @@
+{
+  "I-AUPR": {
+    "official_pct": 87.66367435455322,
+    "unified_pct": 87.6737507168148,
+    "torchmetrics_cpu_reorder_true_pct": 87.66367435455322,
+    "torchmetrics_cpu_threshold_order_pct": 87.67375349998474,
+    "torchmetrics_double_reorder_true_pct": 87.66367012987699,
+    "torchmetrics_double_threshold_order_pct": 87.67375077734576,
+    "torchmetrics_sorted_minus_official_pp": 0.0,
+    "torchmetrics_threshold_minus_unified_pp": 2.783169950060227e-06,
+    "equal_recall_intervals": 41,
+    "pr_curve_points": 161
+  },
+  "P-AUPR": {
+    "official_pct": 14.701232314109802,
+    "unified_pct": 14.701232527873545,
+    "torchmetrics_cpu_reorder_true_pct": 14.701233804225922,
+    "torchmetrics_cpu_threshold_order_pct": 14.701230823993683,
+    "torchmetrics_double_reorder_true_pct": 14.701232407881987,
+    "torchmetrics_double_threshold_order_pct": 14.70123252339934,
+    "torchmetrics_sorted_minus_official_pp": 1.4901161193847656e-06,
+    "torchmetrics_threshold_minus_unified_pp": -1.7038798622026619e-06,
+    "equal_recall_intervals": 16082918,
+    "pr_curve_points": 16189306
+  }
+}
+	Command being timed: "/home/sc/adaptclip-reproduction/env/bin/python -B tools/diagnose_curve.py --crosscheck crosscheck_v1/screw_1shot_seed10.json --all-unified all_30_v1 --out diagnostic_v1"
+	User time (seconds): 17.21
+	System time (seconds): 3.23
+	Percent of CPU this job got: 136%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.95
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3071260
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 2229482
+	Voluntary context switches: 101
+	Involuntary context switches: 145
+	Swaps: 0
+	File system inputs: 160
+	File system outputs: 48
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

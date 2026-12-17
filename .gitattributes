@@ -1,0 +1,12 @@
+# Exact byte hashes are recorded for these files; preserve their Linux LF form.
+/README.md text eol=lf
+/evaluation_outputs/evaluate.py text eol=lf
+/server_baselines/**/*.csv text eol=lf
+/server_baselines/*.py text eol=lf
+/server_baselines/provenance/*.py text eol=lf
+/server_baselines/provenance/*.sh text eol=lf
+/server_baselines/provenance/*.txt text eol=lf
+/server_baselines/provenance/meta.json text eol=lf
+/server_baselines/diagnostics/legacy_handoff_control.json text eol=lf
+/server_baselines/provenance/weights_sha256.json -text whitespace=cr-at-eol
+/server_baselines/provenance/inference_overrides/** -text -whitespace

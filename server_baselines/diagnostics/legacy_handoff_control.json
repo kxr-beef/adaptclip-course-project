@@ -1,0 +1,49 @@
+{
+  "manifest_sha256": "f7111c5e922799a240824e710fc8e92454e05c374a3d313b5de281a5e1c646da",
+  "versions": {
+    "python": "3.13.9",
+    "numpy": "2.5.4",
+    "pillow": "12.3.0",
+    "sklearn": "1.9.1"
+  },
+  "notes": "Unchanged upstream evaluate.py with Windows resource import shim (peak RSS only); all file hashes verified by upstream prepare(), scoring limit 2.",
+  "matches_main_csv": {
+    "zero_shot": {
+      "percent": {
+        "I_AUROC": 85.85775773724123,
+        "I_AUPR": 93.83893408989832,
+        "P_AUROC": 97.89542545715135,
+        "P_AUPR": 28.752152116479706
+      },
+      "delta_pp": {
+        "I_AUROC": 0.0,
+        "I_AUPR": 0.0,
+        "P_AUROC": 0.0,
+        "P_AUPR": 5.551115123125783e-15
+      }
+    },
+    "seed10_1shot": {
+      "percent": {
+        "I_AUROC": 74.37999590079936,
+        "I_AUPR": 88.70427152205275,
+        "P_AUROC": 97.39480031419747,
+        "P_AUPR": 23.94799619391249
+      },
+      "delta_pp": {
+        "I_AUROC": 0.0,
+        "I_AUPR": 0.0,
+        "P_AUROC": 0.0,
+        "P_AUPR": 8.326672684688674e-15
+      }
+    }
+  },
+  "input_validation": {
+    "files": 341,
+    "bytes": 2899395060,
+    "official_diff": 0,
+    "nearest_diff": 0,
+    "changed": 1378,
+    "positives": 107041,
+    "old_positives": 107119
+  }
+}

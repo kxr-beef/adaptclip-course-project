@@ -1,0 +1,17 @@
+{
+  "command_argv": [
+    "/home/sc/adaptclip-reproduction/unified-evaluation/env/bin/python",
+    "tools/v2/replay_saved.py",
+    "--out",
+    "all_30_v2",
+    "--results",
+    "/home/sc/adaptclip-reproduction/results/v1",
+    "--data",
+    "/home/sc/adaptclip-reproduction/data/mvtec",
+    "--upstream-evaluator",
+    "tools/v2/main_evaluate.py",
+    "--eval-env-record",
+    "environment.txt"
+  ],
+  "cwd": "/home/sc/adaptclip-reproduction/unified-evaluation"
+}

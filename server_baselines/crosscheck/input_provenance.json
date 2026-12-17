@@ -1,0 +1,69 @@
+{
+  "experiment": {
+    "category": "screw",
+    "shot": 1,
+    "seed": 10
+  },
+  "run_dir": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10",
+  "dataset_root": "/home/sc/adaptclip-reproduction/data/mvtec",
+  "meta_sha256": "05f8d57da8c147d1183e9dab005922f6960c22be567602ce10afdbb59698e322",
+  "inference_versions": {
+    "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+    "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+    "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+    "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68"
+  },
+  "original_inference_command": "/usr/bin/time -v -o /home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10/time.txt /home/sc/adaptclip-reproduction/env/bin/python server_baseline.py --data /home/sc/adaptclip-reproduction/data/mvtec --output /home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10/official --category screw --shot 1 --seed 10 --batch-size 1",
+  "references": {
+    "paths": [
+      "screw/train/good/137.png"
+    ],
+    "with_replacement": true
+  },
+  "arrays": {
+    "query_paths": {
+      "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10/official/query_paths.npy",
+      "shape": [
+        160
+      ],
+      "dtype": "<U79",
+      "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a"
+    },
+    "gt_anomalys": {
+      "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10/official/gt_anomalys.npy",
+      "shape": [
+        160
+      ],
+      "dtype": "int32",
+      "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba"
+    },
+    "pr_anomalys": {
+      "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10/official/pr_anomalys.npy",
+      "shape": [
+        160
+      ],
+      "dtype": "float32",
+      "sha256": "2f418dadc586fb50a68f77a522b6de471626a1b2813c7419b304e5f44558ab3f"
+    },
+    "gt_masks": {
+      "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10/official/gt_masks.npy",
+      "shape": [
+        160,
+        518,
+        518
+      ],
+      "dtype": "int32",
+      "sha256": "b5c366553f20c5ac1facbe4f55c0c932caad28be4cab50259a9af56054a46f57"
+    },
+    "pr_masks": {
+      "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10/official/pr_masks.npy",
+      "shape": [
+        160,
+        518,
+        518
+      ],
+      "dtype": "float32",
+      "sha256": "ebe8eca77bf00e63e9cbb7b76dbbbc616a9c75463d638127567e2501ce098271"
+    }
+  }
+}

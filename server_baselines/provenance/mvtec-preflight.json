@@ -1,0 +1,74 @@
+{
+  "meta_sha256": "05f8d57da8c147d1183e9dab005922f6960c22be567602ce10afdbb59698e322",
+  "root": "/home/sc/adaptclip-reproduction/data/mvtec",
+  "image_contents_checked": true,
+  "classes": {
+    "screw": {
+      "train": {
+        "total": 320,
+        "normal": 320,
+        "anomalous": 0,
+        "defect_type_counts": {
+          "good": 320
+        }
+      },
+      "test": {
+        "total": 160,
+        "normal": 41,
+        "anomalous": 119,
+        "defect_type_counts": {
+          "good": 41,
+          "manipulated_front": 24,
+          "scratch_head": 24,
+          "scratch_neck": 25,
+          "thread_side": 23,
+          "thread_top": 23
+        }
+      }
+    },
+    "bottle": {
+      "train": {
+        "total": 209,
+        "normal": 209,
+        "anomalous": 0,
+        "defect_type_counts": {
+          "good": 209
+        }
+      },
+      "test": {
+        "total": 83,
+        "normal": 20,
+        "anomalous": 63,
+        "defect_type_counts": {
+          "broken_large": 20,
+          "broken_small": 22,
+          "contamination": 21,
+          "good": 20
+        }
+      }
+    },
+    "grid": {
+      "train": {
+        "total": 264,
+        "normal": 264,
+        "anomalous": 0,
+        "defect_type_counts": {
+          "good": 264
+        }
+      },
+      "test": {
+        "total": 78,
+        "normal": 21,
+        "anomalous": 57,
+        "defect_type_counts": {
+          "bent": 12,
+          "broken": 12,
+          "glue": 11,
+          "good": 21,
+          "metal_contamination": 11,
+          "thread": 11
+        }
+      }
+    }
+  }
+}

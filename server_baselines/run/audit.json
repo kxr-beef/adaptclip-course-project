@@ -1,0 +1,13 @@
+{
+  "groups": 30,
+  "images_with_changed_masks_counted_across_groups": 0,
+  "mask_changed_pixels_counted_across_groups": 0,
+  "max_absolute_delta_pp": {
+    "I-AUROC": 9.12944272402072e-06,
+    "I-AUPR": 0.16682504612345328,
+    "P-AUROC": 9.984487769898465e-06,
+    "P-AUPR": 0.0003469305694614455
+  },
+  "sample_standard_deviation_ddof": 1,
+  "zero_shot_has_no_standard_deviation": true
+}

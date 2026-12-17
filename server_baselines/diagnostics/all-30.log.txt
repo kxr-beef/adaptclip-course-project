@@ -1,0 +1,53 @@
+screw_0shot_seed10 mask_diff 0 deltas_pp {'I-AUROC': -9.12944272402072e-06, 'I-AUPR': -2.0005710421600043e-06, 'P-AUROC': 4.980782453145594e-07, 'P-AUPR': 2.184954889239421e-06}
+screw_1shot_seed10 mask_diff 0 deltas_pp {'I-AUROC': -3.1616482987217864e-06, 'I-AUPR': 0.010076362261568494, 'P-AUROC': 3.2215941470070675e-06, 'P-AUPR': 2.1376374281789623e-07}
+screw_1shot_seed20 mask_diff 0 deltas_pp {'I-AUROC': 6.560298082547433e-07, 'I-AUPR': 0.01008104892534778, 'P-AUROC': 3.6273798076358332e-06, 'P-AUPR': 6.463948820645271e-07}
+screw_1shot_seed30 mask_diff 0 deltas_pp {'I-AUROC': -2.719408476181684e-06, 'I-AUPR': 0.01217796250296832, 'P-AUROC': 5.684503978642397e-07, 'P-AUPR': 2.6727973528872795e-06}
+screw_2shot_seed10 mask_diff 0 deltas_pp {'I-AUROC': 3.6332079011991425e-06, 'I-AUPR': 0.018627981032626195, 'P-AUROC': 4.9667233548156275e-06, 'P-AUPR': 4.673215092676486e-07}
+screw_2shot_seed20 mask_diff 0 deltas_pp {'I-AUROC': 3.090792199955672e-06, 'I-AUPR': 0.0019678129036693193, 'P-AUROC': 4.075176118778501e-06, 'P-AUPR': 1.4400427544858374e-06}
+screw_2shot_seed30 mask_diff 0 deltas_pp {'I-AUROC': -2.719408476181684e-06, 'I-AUPR': 0.01217796250296832, 'P-AUROC': 5.684503978642397e-07, 'P-AUPR': 2.6727973528872795e-06}
+screw_4shot_seed10 mask_diff 0 deltas_pp {'I-AUROC': 5.15539255729891e-07, 'I-AUPR': 0.018621679501396038, 'P-AUROC': 2.872515048046864e-06, 'P-AUPR': 1.5550455645385597e-06}
+screw_4shot_seed20 mask_diff 0 deltas_pp {'I-AUROC': -3.027266026744968e-06, 'I-AUPR': 0.003958386881097731, 'P-AUROC': 2.9429829573324184e-06, 'P-AUPR': 4.766824990287688e-07}
+screw_4shot_seed30 mask_diff 0 deltas_pp {'I-AUROC': -7.354374997881052e-07, 'I-AUPR': 0.02307585849816718, 'P-AUROC': 8.839401655080792e-07, 'P-AUPR': 2.1334133515349407e-06}
+bottle_0shot_seed10 mask_diff 0 deltas_pp {'I-AUROC': -2.0435878211877423e-06, 'I-AUPR': 0.022593088820066498, 'P-AUROC': -8.596312550679386e-08, 'P-AUPR': -4.0054582428616925e-06}
+bottle_1shot_seed10 mask_diff 0 deltas_pp {'I-AUROC': 2.932926967957883e-06, 'I-AUPR': 0.1668221619303134, 'P-AUROC': -4.088738592145091e-06, 'P-AUPR': -6.892513115808185e-07}
+bottle_1shot_seed20 mask_diff 0 deltas_pp {'I-AUROC': 2.9140048596332235e-06, 'I-AUPR': 0.1438577248314088, 'P-AUROC': -4.825868704649849e-07, 'P-AUPR': 6.643746652823523e-06}
+bottle_1shot_seed30 mask_diff 0 deltas_pp {'I-AUROC': -4.52238415604711e-06, 'I-AUPR': 0.1551704148631705, 'P-AUROC': 3.362910161452959e-06, 'P-AUPR': -1.6470763641862618e-06}
+bottle_2shot_seed10 mask_diff 0 deltas_pp {'I-AUROC': -4.52238415604711e-06, 'I-AUPR': 0.12223450019231974, 'P-AUROC': -1.050686115888766e-06, 'P-AUPR': 1.916578196148322e-06}
+bottle_2shot_seed20 mask_diff 0 deltas_pp {'I-AUROC': 2.9518490762825422e-06, 'I-AUPR': 0.16682504612345328, 'P-AUROC': 2.904219964516841e-06, 'P-AUPR': -1.3531908815700433e-06}
+bottle_2shot_seed30 mask_diff 0 deltas_pp {'I-AUROC': -5.6766324973978044e-08, 'I-AUPR': 0.1438612361886027, 'P-AUROC': -2.467852200371823e-06, 'P-AUPR': 1.2076334710009462e-06}
+bottle_4shot_seed10 mask_diff 0 deltas_pp {'I-AUROC': 4.427773614423813e-06, 'I-AUPR': 0.15517560766790117, 'P-AUROC': -1.3821820354920078e-07, 'P-AUPR': 2.9024561309931585e-06}
+bottle_4shot_seed20 mask_diff 0 deltas_pp {'I-AUROC': 5.941542369214403e-06, 'I-AUPR': 0.1668237556237684, 'P-AUROC': -2.3731726916942364e-06, 'P-AUPR': 4.520476248881522e-06}
+bottle_4shot_seed30 mask_diff 0 deltas_pp {'I-AUROC': -3.7844216649318696e-08, 'I-AUPR': 0.15517185389385402, 'P-AUROC': 3.1593386795591982e-06, 'P-AUPR': 8.562712205950618e-07}
+grid_0shot_seed10 mask_diff 0 deltas_pp {'I-AUROC': 1.8175184024471491e-06, 'I-AUPR': 0.14022457589247805, 'P-AUROC': -3.6731040320425734e-06, 'P-AUPR': -0.00034376987574913365}
+grid_1shot_seed10 mask_diff 0 deltas_pp {'I-AUROC': -7.070893537353129e-06, 'I-AUPR': 0.06319973408508428, 'P-AUROC': 9.984487769898465e-06, 'P-AUPR': -0.0003469305694614455}
+grid_1shot_seed20 mask_diff 0 deltas_pp {'I-AUROC': -1.0158185070885395e-06, 'I-AUPR': 0.08361186056293768, 'P-AUROC': -2.282356237337524e-06, 'P-AUPR': -1.2605182730940356e-06}
+grid_1shot_seed30 mask_diff 0 deltas_pp {'I-AUROC': -3.9786224870219655e-06, 'I-AUPR': 0.053413443346095324, 'P-AUROC': -1.3581633040438135e-06, 'P-AUPR': -3.6063119157603296e-08}
+grid_2shot_seed10 mask_diff 0 deltas_pp {'I-AUROC': 2.300530144161428e-06, 'I-AUPR': 0.06319815054847133, 'P-AUROC': -2.5069341380579147e-06, 'P-AUPR': 1.7245710637325828e-06}
+grid_2shot_seed20 mask_diff 0 deltas_pp {'I-AUROC': -4.23755661671521e-06, 'I-AUPR': 0.1165560063321025, 'P-AUROC': -2.0904256103904117e-08, 'P-AUPR': -1.6613582731750398e-06}
+grid_2shot_seed30 mask_diff 0 deltas_pp {'I-AUROC': 1.663153836872766e-06, 'I-AUPR': 0.05341337956683567, 'P-AUROC': -4.5119712299701575e-06, 'P-AUPR': -2.308241875415007e-07}
+grid_4shot_seed10 mask_diff 0 deltas_pp {'I-AUROC': -2.420038214268061e-06, 'I-AUPR': 0.0732616039537004, 'P-AUROC': -3.140283844071945e-06, 'P-AUPR': 5.5468635240529807e-08}
+grid_4shot_seed20 mask_diff 0 deltas_pp {'I-AUROC': 4.481552240420683e-07, 'I-AUPR': 0.12819964701433761, 'P-AUROC': -1.8206597118819445e-06, 'P-AUPR': 3.351491428826847e-06}
+grid_4shot_seed30 mask_diff 0 deltas_pp {'I-AUROC': -7.070893537353129e-06, 'I-AUPR': 0.05342178135238074, 'P-AUROC': 7.134982005219115e-06, 'P-AUPR': 1.8527864242834369e-06}
+	Command being timed: "env/bin/python -B tools/replay_saved.py --results /home/sc/adaptclip-reproduction/results/v1 --data /home/sc/adaptclip-reproduction/data/mvtec --upstream-evaluator tools/main_evaluate.py --eval-env-record environment.txt --out all_30_v1"
+	User time (seconds): 58.48
+	System time (seconds): 1.08
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:59.59
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 680548
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 356045
+	Voluntary context switches: 5
+	Involuntary context switches: 383
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 344
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

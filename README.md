@@ -8,6 +8,8 @@
 
 另有1/2/4-shot各5组的本地参考敏感性实验，使用Python无放回嵌套采样，旧像素结果为最近邻mask及非插值AP。已按双线性 mask 和梯形 AUPR 完成 15 组重算，详见[复算报告与复现命令](evaluation_outputs/README.md)及[五种子汇总](evaluation_outputs/run/summary.csv)。该实验与官方少样本采样不同，详见docs。当前发布使用作者权重的推理复现记录，后续参考可靠度自适应融合仍处于设计阶段。
 
+服务器已完成 MVTec AD screw、bottle、grid 的 30 组基线（作者有放回抽样），并用统一评测实现复算保存的预测。见[服务器基线报告](server_baselines/README.md)和[30 组指标及差值 CSV](server_baselines/run/per_group.csv)。该结果不与上述五种子 CPU 实验混合统计。
+
 ## 文件
 
 - adaptcliplib、dataset、metrics、tools、train.py、test.py、scripts 来自原实现或本地复现版本。
