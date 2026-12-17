@@ -1,0 +1,263 @@
+{
+  "files": 341,
+  "bytes": 2899395060,
+  "sha256": "f7111c5e922799a240824e710fc8e92454e05c374a3d313b5de281a5e1c646da",
+  "normal": 41,
+  "abnormal": 119,
+  "groups": {
+    "zero_shot": {
+      "refs": [],
+      "score_range": [
+        0.7557041347026825,
+        0.9667509198188782
+      ],
+      "map_range": [
+        0.01295299082994461,
+        0.9415959715843201
+      ],
+      "order": "manifest only"
+    },
+    "seed10_1shot": {
+      "refs": [
+        "data/data_44/178-12.png"
+      ],
+      "score_range": [
+        0.20809736847877502,
+        0.43094074726104736
+      ],
+      "map_range": [
+        0.009685286320745945,
+        0.28332841396331787
+      ],
+      "order": "id+defect"
+    },
+    "seed10_2shot": {
+      "refs": [
+        "data/data_44/178-12.png",
+        "data/data_41/028-18.png"
+      ],
+      "score_range": [
+        0.19461658596992493,
+        0.3979760706424713
+      ],
+      "map_range": [
+        0.009685026481747627,
+        0.2602654695510864
+      ],
+      "order": "id+defect"
+    },
+    "seed10_4shot": {
+      "refs": [
+        "data/data_44/178-12.png",
+        "data/data_41/028-18.png",
+        "data/data_43/181-12.png",
+        "data/data_43/283-2.png"
+      ],
+      "score_range": [
+        0.1823294311761856,
+        0.3806941509246826
+      ],
+      "map_range": [
+        0.009684823453426361,
+        0.24455443024635315
+      ],
+      "order": "id+defect"
+    },
+    "seed20_1shot": {
+      "refs": [
+        "data/data_42/070-12.png"
+      ],
+      "score_range": [
+        0.22740942239761353,
+        0.43101778626441956
+      ],
+      "map_range": [
+        0.010020283982157707,
+        0.28379082679748535
+      ],
+      "order": "id+defect"
+    },
+    "seed20_2shot": {
+      "refs": [
+        "data/data_42/070-12.png",
+        "data/data_42/273-3.png"
+      ],
+      "score_range": [
+        0.21823221445083618,
+        0.42482224106788635
+      ],
+      "map_range": [
+        0.009876055642962456,
+        0.2787018120288849
+      ],
+      "order": "id+defect"
+    },
+    "seed20_4shot": {
+      "refs": [
+        "data/data_42/070-12.png",
+        "data/data_42/273-3.png",
+        "data/data_41/211-12.png",
+        "data/data_43/042-14.png"
+      ],
+      "score_range": [
+        0.21201665699481964,
+        0.4001660943031311
+      ],
+      "map_range": [
+        0.009868546389043331,
+        0.25749513506889343
+      ],
+      "order": "id+defect"
+    },
+    "seed30_1shot": {
+      "refs": [
+        "data/data_44/034-15.png"
+      ],
+      "score_range": [
+        0.22626987099647522,
+        0.4211916923522949
+      ],
+      "map_range": [
+        0.01026605162769556,
+        0.27677223086357117
+      ],
+      "order": "id+defect"
+    },
+    "seed30_2shot": {
+      "refs": [
+        "data/data_44/034-15.png",
+        "data/data_42/302-2.png"
+      ],
+      "score_range": [
+        0.21865837275981903,
+        0.3990170955657959
+      ],
+      "map_range": [
+        0.010247650556266308,
+        0.266489714384079
+      ],
+      "order": "id+defect"
+    },
+    "seed30_4shot": {
+      "refs": [
+        "data/data_44/034-15.png",
+        "data/data_42/302-2.png",
+        "data/data_44/226-8.png",
+        "data/data_41/017-50.png"
+      ],
+      "score_range": [
+        0.19998081028461456,
+        0.3995126485824585
+      ],
+      "map_range": [
+        0.009912029840052128,
+        0.26512864232063293
+      ],
+      "order": "id+defect"
+    },
+    "seed40_1shot": {
+      "refs": [
+        "data/data_43/247-4.png"
+      ],
+      "score_range": [
+        0.25540515780448914,
+        0.4258410632610321
+      ],
+      "map_range": [
+        0.010432388633489609,
+        0.27427178621292114
+      ],
+      "order": "id+defect"
+    },
+    "seed40_2shot": {
+      "refs": [
+        "data/data_43/247-4.png",
+        "data/data_44/184-12.png"
+      ],
+      "score_range": [
+        0.23556925356388092,
+        0.39412546157836914
+      ],
+      "map_range": [
+        0.009876815602183342,
+        0.2508637309074402
+      ],
+      "order": "id+defect"
+    },
+    "seed40_4shot": {
+      "refs": [
+        "data/data_43/247-4.png",
+        "data/data_44/184-12.png",
+        "data/data_44/024-23.png",
+        "data/data_41/028-18.png"
+      ],
+      "score_range": [
+        0.20959438383579254,
+        0.3858921527862549
+      ],
+      "map_range": [
+        0.009838755242526531,
+        0.2448391318321228
+      ],
+      "order": "id+defect"
+    },
+    "seed50_1shot": {
+      "refs": [
+        "data/data_43/292-2.png"
+      ],
+      "score_range": [
+        0.23826301097869873,
+        0.436523973941803
+      ],
+      "map_range": [
+        0.009831994771957397,
+        0.28795957565307617
+      ],
+      "order": "id+defect"
+    },
+    "seed50_2shot": {
+      "refs": [
+        "data/data_43/292-2.png",
+        "data/data_42/276-3.png"
+      ],
+      "score_range": [
+        0.21375352144241333,
+        0.41846737265586853
+      ],
+      "map_range": [
+        0.009831994771957397,
+        0.2720746099948883
+      ],
+      "order": "id+defect"
+    },
+    "seed50_4shot": {
+      "refs": [
+        "data/data_43/292-2.png",
+        "data/data_42/276-3.png",
+        "data/data_43/084-12.png",
+        "data/data_42/262-4.png"
+      ],
+      "score_range": [
+        0.21360620856285095,
+        0.39204204082489014
+      ],
+      "map_range": [
+        0.00975537858903408,
+        0.25055158138275146
+      ],
+      "order": "id+defect"
+    }
+  },
+  "pixels": 42931840,
+  "positives": 107041,
+  "old_positives": 107119,
+  "nearest_diff": 0,
+  "official_diff": 0,
+  "changed": 1378,
+  "toy": {
+    "AUROC": 0.875,
+    "AUPR": 0.9166666666666666,
+    "AP": 0.8333333333333333
+  },
+  "prep_seconds": 9.942551131360233
+}

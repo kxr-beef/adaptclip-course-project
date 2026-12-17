@@ -1,0 +1,2 @@
+CSV/JSON, means, sample SD and original summaries OK
+sklearn vs NumPy, first full map in each of 16 groups, max absolute error: 1.1102230246251565e-16

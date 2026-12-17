@@ -6,7 +6,7 @@
 
 使用官方 VisA 训练适配器权重，在 CPU 上评测 MVTec AD screw 全部160张测试图（41正常、119异常）。零样本 I-AUROC/I-AUPR/P-AUROC/P-AUPR 分别为85.8578%/93.8389%/97.8954%/28.7522%，在论文报告精度下与螺丝单类结果一致。
 
-另有1/2/4-shot各5组的本地参考敏感性实验，使用Python无放回嵌套采样，旧像素结果为最近邻mask及非插值AP。统一官方mask/AUPR的15组重算待完成。该实验与官方少样本采样不同，详见docs。当前发布使用作者权重的推理复现记录，后续参考可靠度自适应融合仍处于设计阶段。
+另有1/2/4-shot各5组的本地参考敏感性实验，使用Python无放回嵌套采样，旧像素结果为最近邻mask及非插值AP。已按双线性 mask 和梯形 AUPR 完成 15 组重算，详见[复算报告与复现命令](evaluation_outputs/README.md)及[五种子汇总](evaluation_outputs/run/summary.csv)。该实验与官方少样本采样不同，详见docs。当前发布使用作者权重的推理复现记录，后续参考可靠度自适应融合仍处于设计阶段。
 
 ## 文件
 
@@ -31,7 +31,7 @@ python cpu_demo.py --image /path/to/screw.png --checkpoint /path/to/epoch_15.pth
 
 MVTec AD官方来源 https://www.mvtec.com/company/research/datasets/mvtec-ad ，VisA官方来源 https://github.com/amazon-science/spot-diff 。已有螺丝实验采用Voxel51镜像，尚未与官方压缩包逐文件校验。数据使用遵循其原始许可。
 
-数据集、权重、特征缓存、批量热图通过组内云盘交接。评测交接包为2458932237字节，SHA256为99a09c52ebe751604d6e616e023fae8dafe242a6c641450794d7d0fb06410047，云盘位置由组长补充。解压后按提示词进行口径统一。预测按清单顺序存储，勿重新排序。
+数据集、权重、特征缓存、批量热图通过组内云盘交接。评测交接包为2458932237字节，SHA256为99a09c52ebe751604d6e616e023fae8dafe242a6c641450794d7d0fb06410047，云盘位置由组长补充。解压后按复算报告中的命令运行。预测按清单顺序存储，勿重新排序。
 
 ## 协作
 

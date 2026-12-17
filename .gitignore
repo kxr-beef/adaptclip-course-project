@@ -21,3 +21,4 @@ results/
 *.log
 *.egg-info/
 .DS_Store
+/AdaptCLIP_评测交接包/
