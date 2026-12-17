@@ -1,0 +1,307 @@
+[
+  {
+    "seed": 10,
+    "shot": 1,
+    "I_AUROC": 0.7437999590079934,
+    "I_AP": 0.8878295873639676,
+    "P_AUROC": 0.9739432029723041,
+    "P_AP": 0.23952465584139113,
+    "seconds": 99.36850214004517,
+    "references": [
+      {
+        "source": "data/data_44/178-12.png",
+        "image": "ref_178-12.png"
+      }
+    ]
+  },
+  {
+    "seed": 10,
+    "shot": 2,
+    "I_AUROC": 0.6782127485140398,
+    "I_AP": 0.8553878818641004,
+    "P_AUROC": 0.9756180338775741,
+    "P_AP": 0.2317706143123171,
+    "seconds": 122.84012579917908,
+    "references": [
+      {
+        "source": "data/data_44/178-12.png",
+        "image": "ref_178-12.png"
+      },
+      {
+        "source": "data/data_41/028-18.png",
+        "image": "ref_028-18.png"
+      }
+    ]
+  },
+  {
+    "seed": 10,
+    "shot": 4,
+    "I_AUROC": 0.7624513219922116,
+    "I_AP": 0.8956406425679588,
+    "P_AUROC": 0.9793604203775542,
+    "P_AP": 0.26879509088981507,
+    "seconds": 154.2691764831543,
+    "references": [
+      {
+        "source": "data/data_44/178-12.png",
+        "image": "ref_178-12.png"
+      },
+      {
+        "source": "data/data_41/028-18.png",
+        "image": "ref_028-18.png"
+      },
+      {
+        "source": "data/data_43/181-12.png",
+        "image": "ref_181-12.png"
+      },
+      {
+        "source": "data/data_43/283-2.png",
+        "image": "ref_283-2.png"
+      }
+    ]
+  },
+  {
+    "seed": 20,
+    "shot": 1,
+    "I_AUROC": 0.7552777208444352,
+    "I_AP": 0.9009166151124646,
+    "P_AUROC": 0.975622791611658,
+    "P_AP": 0.27591033355521677,
+    "seconds": 104.48704600334167,
+    "references": [
+      {
+        "source": "data/data_42/070-12.png",
+        "image": "ref_070-12.png"
+      }
+    ]
+  },
+  {
+    "seed": 20,
+    "shot": 2,
+    "I_AUROC": 0.7366263578602172,
+    "I_AP": 0.8957191390744563,
+    "P_AUROC": 0.9745933041453488,
+    "P_AP": 0.26325285340949306,
+    "seconds": 120.26150918006897,
+    "references": [
+      {
+        "source": "data/data_42/070-12.png",
+        "image": "ref_070-12.png"
+      },
+      {
+        "source": "data/data_42/273-3.png",
+        "image": "ref_273-3.png"
+      }
+    ]
+  },
+  {
+    "seed": 20,
+    "shot": 4,
+    "I_AUROC": 0.7358065177290427,
+    "I_AP": 0.8886261081264718,
+    "P_AUROC": 0.9764899271801861,
+    "P_AP": 0.26769432379634317,
+    "seconds": 153.94304156303406,
+    "references": [
+      {
+        "source": "data/data_42/070-12.png",
+        "image": "ref_070-12.png"
+      },
+      {
+        "source": "data/data_42/273-3.png",
+        "image": "ref_273-3.png"
+      },
+      {
+        "source": "data/data_41/211-12.png",
+        "image": "ref_211-12.png"
+      },
+      {
+        "source": "data/data_43/042-14.png",
+        "image": "ref_042-14.png"
+      }
+    ]
+  },
+  {
+    "seed": 30,
+    "shot": 1,
+    "I_AUROC": 0.680672268907563,
+    "I_AP": 0.8510565291607081,
+    "P_AUROC": 0.9756266285414593,
+    "P_AP": 0.23767520368536313,
+    "seconds": 102.79756951332092,
+    "references": [
+      {
+        "source": "data/data_44/034-15.png",
+        "image": "ref_034-15.png"
+      }
+    ]
+  },
+  {
+    "seed": 30,
+    "shot": 2,
+    "I_AUROC": 0.7007583521213363,
+    "I_AP": 0.858176126013835,
+    "P_AUROC": 0.9769272536546503,
+    "P_AP": 0.2545296797974531,
+    "seconds": 118.23926305770874,
+    "references": [
+      {
+        "source": "data/data_44/034-15.png",
+        "image": "ref_034-15.png"
+      },
+      {
+        "source": "data/data_42/302-2.png",
+        "image": "ref_302-2.png"
+      }
+    ]
+  },
+  {
+    "seed": 30,
+    "shot": 4,
+    "I_AUROC": 0.7589670014347202,
+    "I_AP": 0.8933841123904125,
+    "P_AUROC": 0.9785096862657218,
+    "P_AP": 0.2743686295568139,
+    "seconds": 152.9480059146881,
+    "references": [
+      {
+        "source": "data/data_44/034-15.png",
+        "image": "ref_034-15.png"
+      },
+      {
+        "source": "data/data_42/302-2.png",
+        "image": "ref_302-2.png"
+      },
+      {
+        "source": "data/data_44/226-8.png",
+        "image": "ref_226-8.png"
+      },
+      {
+        "source": "data/data_41/017-50.png",
+        "image": "ref_017-50.png"
+      }
+    ]
+  },
+  {
+    "seed": 40,
+    "shot": 1,
+    "I_AUROC": 0.7552777208444353,
+    "I_AP": 0.9035710744597619,
+    "P_AUROC": 0.9764907363534676,
+    "P_AP": 0.1877546681747889,
+    "seconds": 103.3688063621521,
+    "references": [
+      {
+        "source": "data/data_43/247-4.png",
+        "image": "ref_247-4.png"
+      }
+    ]
+  },
+  {
+    "seed": 40,
+    "shot": 2,
+    "I_AUROC": 0.7786431645829064,
+    "I_AP": 0.9078461629367199,
+    "P_AUROC": 0.9803468164151772,
+    "P_AP": 0.2686723580428412,
+    "seconds": 121.36413049697876,
+    "references": [
+      {
+        "source": "data/data_43/247-4.png",
+        "image": "ref_247-4.png"
+      },
+      {
+        "source": "data/data_44/184-12.png",
+        "image": "ref_184-12.png"
+      }
+    ]
+  },
+  {
+    "seed": 40,
+    "shot": 4,
+    "I_AUROC": 0.7679852428776389,
+    "I_AP": 0.9025647327966669,
+    "P_AUROC": 0.9810208180373267,
+    "P_AP": 0.2928254635551304,
+    "seconds": 153.77209424972534,
+    "references": [
+      {
+        "source": "data/data_43/247-4.png",
+        "image": "ref_247-4.png"
+      },
+      {
+        "source": "data/data_44/184-12.png",
+        "image": "ref_184-12.png"
+      },
+      {
+        "source": "data/data_44/024-23.png",
+        "image": "ref_024-23.png"
+      },
+      {
+        "source": "data/data_41/028-18.png",
+        "image": "ref_028-18.png"
+      }
+    ]
+  },
+  {
+    "seed": 50,
+    "shot": 1,
+    "I_AUROC": 0.7204345152695225,
+    "I_AP": 0.8833358548897833,
+    "P_AUROC": 0.977049344200622,
+    "P_AP": 0.1908476209015566,
+    "seconds": 98.33642435073853,
+    "references": [
+      {
+        "source": "data/data_43/292-2.png",
+        "image": "ref_292-2.png"
+      }
+    ]
+  },
+  {
+    "seed": 50,
+    "shot": 2,
+    "I_AUROC": 0.7358065177290429,
+    "I_AP": 0.9000795673971207,
+    "P_AUROC": 0.9767539108559727,
+    "P_AP": 0.23862877527006146,
+    "seconds": 115.81714057922363,
+    "references": [
+      {
+        "source": "data/data_43/292-2.png",
+        "image": "ref_292-2.png"
+      },
+      {
+        "source": "data/data_42/276-3.png",
+        "image": "ref_276-3.png"
+      }
+    ]
+  },
+  {
+    "seed": 50,
+    "shot": 4,
+    "I_AUROC": 0.7679852428776388,
+    "I_AP": 0.9128360457229922,
+    "P_AUROC": 0.9789119709364743,
+    "P_AP": 0.2510973190522362,
+    "seconds": 151.53590893745422,
+    "references": [
+      {
+        "source": "data/data_43/292-2.png",
+        "image": "ref_292-2.png"
+      },
+      {
+        "source": "data/data_42/276-3.png",
+        "image": "ref_276-3.png"
+      },
+      {
+        "source": "data/data_43/084-12.png",
+        "image": "ref_084-12.png"
+      },
+      {
+        "source": "data/data_42/262-4.png",
+        "image": "ref_262-4.png"
+      }
+    ]
+  }
+]
