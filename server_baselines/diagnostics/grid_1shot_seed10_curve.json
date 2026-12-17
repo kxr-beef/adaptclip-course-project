@@ -1,0 +1,26 @@
+{
+  "I-AUPR": {
+    "official_pct": 97.26077318191528,
+    "unified_pct": 97.32397291600037,
+    "torchmetrics_cpu_reorder_true_pct": 97.26077318191528,
+    "torchmetrics_cpu_threshold_order_pct": 97.32397794723511,
+    "torchmetrics_double_reorder_true_pct": 97.26077329403697,
+    "torchmetrics_double_threshold_order_pct": 97.32397290898635,
+    "torchmetrics_sorted_minus_official_pp": 0.0,
+    "torchmetrics_threshold_minus_unified_pp": 5.031234739938384e-06,
+    "equal_recall_intervals": 21,
+    "pr_curve_points": 79
+  },
+  "P-AUPR": {
+    "official_pct": 35.75672209262848,
+    "unified_pct": 35.756375162059015,
+    "torchmetrics_cpu_reorder_true_pct": 35.75672209262848,
+    "torchmetrics_cpu_threshold_order_pct": 35.75637638568878,
+    "torchmetrics_double_reorder_true_pct": 35.75672031234512,
+    "torchmetrics_double_threshold_order_pct": 35.75637516490741,
+    "torchmetrics_sorted_minus_official_pp": 0.0,
+    "torchmetrics_threshold_minus_unified_pp": 1.2236297641798899e-06,
+    "equal_recall_intervals": 8046619,
+    "pr_curve_points": 8190487
+  }
+}

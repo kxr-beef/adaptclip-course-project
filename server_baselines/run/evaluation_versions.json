@@ -1,0 +1,12 @@
+{
+  "source_commit": "8e01b307a0cd9d4ad8163ee54256a8f2ea0535da",
+  "evaluate_py_git_blob_sha256": "e31e89e30bd9aa2b9ba8e87aeb43b2796f896019ced862033fae0f3a2dd0b4a8",
+  "evaluate_py_sha256": "e31e89e30bd9aa2b9ba8e87aeb43b2796f896019ced862033fae0f3a2dd0b4a8",
+  "adapter_sha256": "485345cddaa1157d67b6e21c6e760bac2fdc504aef6cc5013b816b077fc5d7e3",
+  "input_builder_sha256": "503b938707c670a347cad489b4e39caf088837c9969c0c821b85d3bbfe49c203",
+  "evaluation_environment_sha256": "0a6fc210b42b68ea562c6d3282bef6a762d8f3365e915a7035bcc262249e829d",
+  "python": "3.10.22",
+  "numpy": "1.26.4",
+  "pillow": "10.4.0",
+  "scikit_learn": "1.5.1"
+}

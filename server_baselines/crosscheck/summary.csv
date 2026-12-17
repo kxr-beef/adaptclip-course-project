@@ -1,0 +1,2 @@
+category,shot,n,I-AUROC_mean_pct,I-AUROC_sd_pp,I-AUPR_mean_pct,I-AUPR_sd_pp,P-AUROC_mean_pct,P-AUROC_sd_pp,P-AUPR_mean_pct,P-AUPR_sd_pp
+screw,1,1,73.7856118056979,,87.6737507168148,,97.4286290436614,,14.701232527873545,
