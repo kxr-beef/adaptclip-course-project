@@ -1,8 +1,9 @@
 """Extract only the requested cases, with one heatmap scale for all panels."""
 import argparse
-import csv
 from pathlib import Path, PurePosixPath
+import re
 import shutil
+import sys
 
 import matplotlib
 matplotlib.use("Agg")
@@ -29,6 +30,7 @@ def main():
         parser.add_argument("--"+n,type=Path,required=True)
     parser.add_argument("--source-main",required=True)
     a=parser.parse_args()
+    require(re.fullmatch(r"[0-9a-f]{40}",a.source_main), "Provide full source main commit")
     server=a.server.resolve(strict=True)
     out=a.out.resolve()
     data=server/"data/mvtec"
@@ -51,7 +53,8 @@ def main():
                 official=run/"official"
                 cfg=read(run/"run.json")
                 require((run/"SUCCESS").is_file() and (official/"SUCCESS").is_file()
-                        and cfg["meta_sha256"]==mh,"Invalid source run")
+                        and (cfg["category"],cfg["shot"],cfg["seed"],cfg["meta_sha256"])==
+                        (c,s,10,mh),"Invalid source run")
                 paths={k:official/f"{k}.npy" for k in ("query_paths","gt_anomalys","pr_anomalys","pr_masks")}
                 path_checked(paths["query_paths"],expected)
                 require(np.array_equal(array(paths["gt_anomalys"]),labels),"Label mismatch")
@@ -59,7 +62,9 @@ def main():
                 require(scores.shape==(len(rows),) and maps.shape==(len(rows),518,518)
                         and maps.dtype==np.float32, "Wrong array dimensions")
                 group_data.append((scores,maps,{k:receipt(p) for k,p in paths.items()} |
-                    {"run":receipt(run/"run.json"),"references":receipt(run/"references.json")}))
+                    {"run":receipt(run/"run.json"),"references":receipt(run/"references.json"),
+                     "versions":{field:cfg[field] for field in ("source_sha256","runner_sha256",
+                         "weights_manifest_sha256","environment_sha256","meta_sha256")}}))
             sources[c]=({q["query_id"]:(i,q) for i,q in enumerate(rows)},group_data)
         ids,groups=sources[c]
         i,q=ids[r["query_id"]]
@@ -75,6 +80,7 @@ def main():
     require(vmax>0,"No nonzero pixel in B cases")
     shared_scale=Normalize(vmin=0,vmax=vmax,clip=False)
     out.mkdir(parents=True,exist_ok=False,mode=0o700)
+    audited=[]
     for r,i,q,(z,k) in found:
         c,shot,seed=key(r)
         qid=r["query_id"]
@@ -111,6 +117,34 @@ def main():
         fig.savefig(folder/"comparison.png",dpi=150)
         plt.close(fig)
         source= sources[c][1]
+        # Verify every materialized artifact against its corresponding source row.
+        require(sha(copied)==sha(original),"Copied input is not byte-identical")
+        with Image.open(copied) as im:
+            require(im.size==rgb.size,"Output image has wrong dimensions")
+            im.verify()
+        with Image.open(mask_path) as im:
+            im.load()
+            actual=np.asarray(im)
+            require(im.size==rgb.size and im.mode=="L" and np.array_equal(actual,np.asarray(mask)),
+                    "Saved mask differs from native labels or native dimensions")
+            require(bool(actual.any())==bool(q["label"]),"Normal mask is not all-zero or defect mask is empty")
+        for name, expected_map, group in (("zero",z,source[0]),("few",k,source[1])):
+            saved=array(folder/f"{name}_heatmap.npy")
+            require(saved.shape==(518,518) and saved.dtype==np.float32 and
+                    np.array_equal(saved,expected_map) and np.array_equal(saved,group[1][i]),
+                    f"Saved {name} heatmap does not equal the identified baseline row")
+        with Image.open(folder/"comparison.png") as im:
+            preview_size=im.size
+            require(preview_size==(1950,540),"Wrong preview dimensions")
+            im.verify()
+        outputs={"original":copied,"mask":mask_path,"zero_heatmap":folder/"zero_heatmap.npy",
+                 "few_heatmap":folder/"few_heatmap.npy","comparison":folder/"comparison.png"}
+        require(set(folder.iterdir())==set(outputs.values()), "Wrong per-case file inventory")
+        audited.append({"query_id":qid,"original_size_wh":list(rgb.size),"mask_size_wh":list(rgb.size),
+                        "nonzero_mask_pixels":int(np.count_nonzero(actual)),
+                        "both_heatmaps_shape":[518,518],"both_heatmaps_dtype":"float32",
+                        "both_heatmaps_equal_source_row":True,"preview_size_wh":list(preview_size),
+                        "files":{name:receipt(path) for name,path in outputs.items()}})
         cases.append({"category":c,"shot":shot,"seed":seed,"query_id":qid,
             "query_relative_path":q["query_relative_path"],"query_index_0based":i,"label":q["label"],
             "reason":r["reason"],"zero_score_01":r["zero_score_01"],"few_score_01":r["few_score_01"],
@@ -123,13 +157,32 @@ def main():
             "server_zero_array":str(folder/"zero_heatmap.npy"),"server_few_array":str(folder/"few_heatmap.npy"),
             "server_comparison":str(folder/"comparison.png"),
             "baseline_zero_array_sha256":source[0][2]["pr_masks"]["sha256"],
-            "baseline_few_array_sha256":source[1][2]["pr_masks"]["sha256"]})
+            "baseline_few_array_sha256":source[1][2]["pr_masks"]["sha256"],
+            "baseline_zero_run":str(Path(source[0][2]["run"]["path"]).parent),
+            "baseline_few_run":str(Path(source[1][2]["run"]["path"]).parent),
+            "source_main_commit":a.source_main,"meta_sha256":mh,
+            "zero_inference_source_sha256":source[0][2]["versions"]["source_sha256"],
+            "few_inference_source_sha256":source[1][2]["versions"]["source_sha256"],
+            "image_width":rgb.width,"image_height":rgb.height,"heatmap_width":518,"heatmap_height":518,
+            "private_bundle":str(out.with_suffix(".tar.gz")),
+            "private_bundle_subdirectory":f"{out.name}/{qid}"})
+    expected_ids=[r["query_id"] for r in requests]
+    require([r["query_id"] for r in cases]==expected_ids and
+            {f.name for f in out.iterdir()}==set(expected_ids),"Missing or extra case directory")
     target=out/"manifest.csv"
     csvfile(target,cases)
+    require(read_csv(target)==[{k:str(v) for k,v in r.items()} for r in cases],"CSV round-trip changed")
     write_json(out/"checks.json",{"passed":True,"case_count":len(cases),"source_main_commit":a.source_main,
+        "command_argv":[sys.executable,*sys.argv],
         "exporter":receipt(Path(__file__)),"requests":receipt(a.requests),"data_meta":receipt(meta_path),
+        "versions":{"python":sys.version.split()[0],"numpy":np.__version__,
+                    "pillow":Image.__version__,"matplotlib":matplotlib.__version__},
         "baseline_sources":{c:{str(s):row[2] for s,row in zip((0,4),v[1])} for c,v in sources.items()},
         "query_ids_scores_labels_and_order_verified":True,"target_inference_performed":False,
+        "counts":{"originals":len(cases),"masks":len(cases),"heatmap_arrays":2*len(cases),
+                  "previews":len(cases),"all_zero_normal_masks":sum(r["label"]==0 for r in cases),
+                  "nonempty_defect_masks":sum(r["label"]==1 for r in cases)},
+        "read_after_write_verified":True,"per_case_assets":audited,
         "color_scale":{"vmin":0,"vmax":vmax,"cmap":"magma","normalization":"one shared linear scale for all panels"},
         "manifest":receipt(target),"assets":"Not published; restricted to the team."})
     print(f"{len(cases)} cases saved on server; common display scale 0 to {vmax}",flush=True)
