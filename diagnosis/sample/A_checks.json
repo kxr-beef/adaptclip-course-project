@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "hash_normalization": "CRLF to LF for Git text checkout",
+  "hashes": {
+    "image_scores.csv": "732543b0b0a3fb250697089214298f095806446d47c50869438d5cae18b368f4",
+    "single_reference_scores.csv": "0ab7d7d11123420cd3e09b551516f656507c13a6800be347710569b4782824d7"
+  },
+  "baseline_results": [
+    {
+      "shot": 0,
+      "count": 160,
+      "normal": 41,
+      "abnormal": 119,
+      "I_AUROC_pct": 85.85775773724123,
+      "I_AUPR_pct": 93.83893408989834,
+      "differences_pp": {
+        "I_AUROC_pp": 0.0,
+        "I_AUPR_pp": 2.220446049250313e-14
+      }
+    },
+    {
+      "shot": 4,
+      "count": 160,
+      "normal": 41,
+      "abnormal": 119,
+      "I_AUROC_pct": 84.25906948145112,
+      "I_AUPR_pct": 93.38110804195867,
+      "differences_pp": {
+        "I_AUROC_pp": 0.0,
+        "I_AUPR_pp": 0.0
+      }
+    }
+  ],
+  "reference_rows": 640,
+  "reference_ids": [
+    "screw__137",
+    "screw__125",
+    "screw__292",
+    "screw__207"
+  ],
+  "scope": "CSV values and exporter code reviewed; raw server arrays not independently recalculated"
+}
