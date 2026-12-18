@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="124" viewBox="0 0 820 124">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" font-size="14" fill="#15334a">
+<text x="16" y="23">Mean per-image rank change (pp) by reference SD</text>
+<circle cx="380" cy="18" r="5" fill="#087669"/><text x="390" y="23">low</text>
+<circle cx="470" cy="18" r="5" fill="#b65a00"/><text x="480" y="23">mid</text>
+<circle cx="560" cy="18" r="5" fill="#654bad"/><text x="570" y="23">high</text>
+<circle cx="650" cy="18" r="5" fill="#666"/><text x="660" y="23">missing</text>
+<path d="M222 55V106" stroke="#8ea1ad"/><text x="222" y="49" text-anchor="middle">-5</text>
+<path d="M486 55V106" stroke="#8ea1ad"/><text x="486" y="49" text-anchor="middle">+0</text>
+<path d="M750 55V106" stroke="#8ea1ad"/><text x="750" y="49" text-anchor="middle">+5</text>
+<text x="16" y="78">screw · 4-shot · seed 10</text>
+<circle cx="702.60" cy="65" r="4" fill="#087669"><title>+4.102 pp, n=54</title></circle>
+<circle cx="244.53" cy="74" r="4" fill="#b65a00"><title>-4.573 pp, n=53</title></circle>
+<circle cx="251.96" cy="83" r="4" fill="#654bad"><title>-4.433 pp, n=53</title></circle>
+</g></svg>
