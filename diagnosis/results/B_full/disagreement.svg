@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="702" viewBox="0 0 820 702">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="sans-serif" font-size="14" fill="#15334a">
+<text x="16" y="23">Mean per-image rank change (pp) by reference SD</text>
+<circle cx="380" cy="18" r="5" fill="#087669"/><text x="390" y="23">low</text>
+<circle cx="470" cy="18" r="5" fill="#b65a00"/><text x="480" y="23">mid</text>
+<circle cx="560" cy="18" r="5" fill="#654bad"/><text x="570" y="23">high</text>
+<circle cx="650" cy="18" r="5" fill="#666"/><text x="660" y="23">missing</text>
+<path d="M222 55V684" stroke="#8ea1ad"/><text x="222" y="49" text-anchor="middle">-14</text>
+<path d="M486 55V684" stroke="#8ea1ad"/><text x="486" y="49" text-anchor="middle">+0</text>
+<path d="M750 55V684" stroke="#8ea1ad"/><text x="750" y="49" text-anchor="middle">+14</text>
+<text x="16" y="78">bottle · 2-shot · seed 10</text>
+<circle cx="714.12" cy="65" r="4" fill="#087669"><title>+12.098 pp, n=28</title></circle>
+<circle cx="655.06" cy="74" r="4" fill="#b65a00"><title>+8.965 pp, n=28</title></circle>
+<circle cx="561.77" cy="83" r="4" fill="#654bad"><title>+4.018 pp, n=27</title></circle>
+<text x="16" y="112">bottle · 2-shot · seed 20</text>
+<circle cx="736.20" cy="99" r="4" fill="#087669"><title>+13.268 pp, n=28</title></circle>
+<circle cx="606.10" cy="108" r="4" fill="#b65a00"><title>+6.369 pp, n=28</title></circle>
+<circle cx="612.66" cy="117" r="4" fill="#654bad"><title>+6.717 pp, n=27</title></circle>
+<text x="16" y="146">bottle · 2-shot · seed 30</text>
+<circle cx="687.83" cy="133" r="4" fill="#087669"><title>+10.703 pp, n=28</title></circle>
+<circle cx="563.98" cy="142" r="4" fill="#b65a00"><title>+4.135 pp, n=28</title></circle>
+<circle cx="678.89" cy="151" r="4" fill="#654bad"><title>+10.229 pp, n=27</title></circle>
+<text x="16" y="180">bottle · 4-shot · seed 10</text>
+<circle cx="711.13" cy="167" r="4" fill="#087669"><title>+11.939 pp, n=28</title></circle>
+<circle cx="645.55" cy="176" r="4" fill="#b65a00"><title>+8.461 pp, n=28</title></circle>
+<circle cx="583.94" cy="185" r="4" fill="#654bad"><title>+5.194 pp, n=27</title></circle>
+<text x="16" y="214">bottle · 4-shot · seed 20</text>
+<circle cx="715.83" cy="201" r="4" fill="#087669"><title>+12.188 pp, n=28</title></circle>
+<circle cx="623.58" cy="210" r="4" fill="#b65a00"><title>+7.296 pp, n=28</title></circle>
+<circle cx="624.85" cy="219" r="4" fill="#654bad"><title>+7.363 pp, n=27</title></circle>
+<text x="16" y="248">bottle · 4-shot · seed 30</text>
+<circle cx="677.94" cy="235" r="4" fill="#087669"><title>+10.179 pp, n=28</title></circle>
+<circle cx="573.18" cy="244" r="4" fill="#b65a00"><title>+4.623 pp, n=28</title></circle>
+<circle cx="698.02" cy="253" r="4" fill="#654bad"><title>+11.243 pp, n=27</title></circle>
+<text x="16" y="282">grid · 2-shot · seed 10</text>
+<circle cx="373.30" cy="269" r="4" fill="#087669"><title>-5.976 pp, n=26</title></circle>
+<circle cx="324.95" cy="278" r="4" fill="#b65a00"><title>-8.541 pp, n=26</title></circle>
+<circle cx="324.95" cy="287" r="4" fill="#654bad"><title>-8.541 pp, n=26</title></circle>
+<text x="16" y="316">grid · 2-shot · seed 20</text>
+<circle cx="452.74" cy="303" r="4" fill="#087669"><title>-1.764 pp, n=26</title></circle>
+<circle cx="430.74" cy="312" r="4" fill="#b65a00"><title>-2.930 pp, n=26</title></circle>
+<circle cx="484.73" cy="321" r="4" fill="#654bad"><title>-0.067 pp, n=26</title></circle>
+<text x="16" y="350">grid · 2-shot · seed 30</text>
+<circle cx="283.50" cy="337" r="4" fill="#087669"><title>-10.738 pp, n=26</title></circle>
+<circle cx="389.66" cy="346" r="4" fill="#b65a00"><title>-5.109 pp, n=26</title></circle>
+<circle cx="340.58" cy="355" r="4" fill="#654bad"><title>-7.712 pp, n=26</title></circle>
+<text x="16" y="384">grid · 4-shot · seed 10</text>
+<circle cx="386.21" cy="371" r="4" fill="#087669"><title>-5.292 pp, n=26</title></circle>
+<circle cx="444.74" cy="380" r="4" fill="#b65a00"><title>-2.188 pp, n=26</title></circle>
+<circle cx="475.82" cy="389" r="4" fill="#654bad"><title>-0.540 pp, n=26</title></circle>
+<text x="16" y="418">grid · 4-shot · seed 20</text>
+<circle cx="428.01" cy="405" r="4" fill="#087669"><title>-3.075 pp, n=26</title></circle>
+<circle cx="434.01" cy="414" r="4" fill="#b65a00"><title>-2.757 pp, n=26</title></circle>
+<circle cx="487.27" cy="423" r="4" fill="#654bad"><title>+0.067 pp, n=26</title></circle>
+<text x="16" y="452">grid · 4-shot · seed 30</text>
+<circle cx="304.41" cy="439" r="4" fill="#087669"><title>-9.630 pp, n=26</title></circle>
+<circle cx="409.11" cy="448" r="4" fill="#b65a00"><title>-4.078 pp, n=26</title></circle>
+<circle cx="347.49" cy="457" r="4" fill="#654bad"><title>-7.345 pp, n=26</title></circle>
+<text x="16" y="486">screw · 2-shot · seed 10</text>
+<circle cx="495.57" cy="473" r="4" fill="#087669"><title>+0.507 pp, n=54</title></circle>
+<circle cx="488.48" cy="482" r="4" fill="#b65a00"><title>+0.131 pp, n=53</title></circle>
+<circle cx="305.75" cy="491" r="4" fill="#654bad"><title>-9.558 pp, n=53</title></circle>
+<text x="16" y="520">screw · 2-shot · seed 20</text>
+<circle cx="350.68" cy="507" r="4" fill="#087669"><title>-7.176 pp, n=54</title></circle>
+<circle cx="328.94" cy="516" r="4" fill="#b65a00"><title>-8.329 pp, n=53</title></circle>
+<circle cx="233.72" cy="525" r="4" fill="#654bad"><title>-13.378 pp, n=53</title></circle>
+<text x="16" y="554">screw · 2-shot · seed 30</text>
+<circle cx="352.27" cy="550" r="4" fill="#666"><title>-7.092 pp, n=160</title></circle>
+<text x="16" y="588">screw · 4-shot · seed 10</text>
+<circle cx="563.36" cy="575" r="4" fill="#087669"><title>+4.102 pp, n=54</title></circle>
+<circle cx="399.76" cy="584" r="4" fill="#b65a00"><title>-4.573 pp, n=53</title></circle>
+<circle cx="402.41" cy="593" r="4" fill="#654bad"><title>-4.433 pp, n=53</title></circle>
+<text x="16" y="622">screw · 4-shot · seed 20</text>
+<circle cx="585.29" cy="609" r="4" fill="#087669"><title>+5.265 pp, n=54</title></circle>
+<circle cx="494.17" cy="618" r="4" fill="#b65a00"><title>+0.434 pp, n=53</title></circle>
+<circle cx="373.17" cy="627" r="4" fill="#654bad"><title>-5.984 pp, n=53</title></circle>
+<text x="16" y="656">screw · 4-shot · seed 30</text>
+<circle cx="392.46" cy="643" r="4" fill="#087669"><title>-4.960 pp, n=54</title></circle>
+<circle cx="351.75" cy="652" r="4" fill="#b65a00"><title>-7.119 pp, n=53</title></circle>
+<circle cx="262.85" cy="661" r="4" fill="#654bad"><title>-11.834 pp, n=53</title></circle>
+</g></svg>

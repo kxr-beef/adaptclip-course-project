@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="444" viewBox="0 0 920 444">
+<rect width="920" height="444" fill="#fafbf9"/>
+<g font-family="sans-serif" fill="#193149" font-size="15">
+<text x="28" y="38" font-size="23" font-weight="bold">参考分歧与逐图排序退化率</text>
+<text x="28" y="68">每档按图次计算，分母为该类别、标签和分歧档的记录数。仅含可计算分歧的 17 组。</text>
+<text x="28" y="144">screw · 正常</text>
+<text x="190" y="105" font-weight="bold">低分歧</text>
+<text x="190" y="144">85.7%  (42/49)</text>
+<rect x="190" y="150" width="194" height="6" fill="#dfe7e8"/>
+<rect x="190" y="150" width="166.29" height="6" fill="#11776d"/>
+<text x="428" y="105" font-weight="bold">中分歧</text>
+<text x="428" y="144">76.0%  (38/50)</text>
+<rect x="428" y="150" width="194" height="6" fill="#dfe7e8"/>
+<rect x="428" y="150" width="147.44" height="6" fill="#11776d"/>
+<text x="666" y="105" font-weight="bold">高分歧</text>
+<text x="666" y="144">31.1%  (33/106)</text>
+<rect x="666" y="150" width="194" height="6" fill="#dfe7e8"/>
+<rect x="666" y="150" width="60.40" height="6" fill="#11776d"/>
+<text x="28" y="189">screw · 异常</text>
+<text x="190" y="189">23.5%  (52/221)</text>
+<rect x="190" y="195" width="194" height="6" fill="#dfe7e8"/>
+<rect x="190" y="195" width="45.65" height="6" fill="#11776d"/>
+<text x="428" y="189">43.7%  (94/215)</text>
+<rect x="428" y="195" width="194" height="6" fill="#dfe7e8"/>
+<rect x="428" y="195" width="84.82" height="6" fill="#11776d"/>
+<text x="666" y="189">79.9%  (127/159)</text>
+<rect x="666" y="195" width="194" height="6" fill="#dfe7e8"/>
+<rect x="666" y="195" width="154.96" height="6" fill="#11776d"/>
+<text x="28" y="234">grid · 正常</text>
+<text x="190" y="234">56.2%  (27/48)</text>
+<rect x="190" y="240" width="194" height="6" fill="#dfe7e8"/>
+<rect x="190" y="240" width="109.12" height="6" fill="#11776d"/>
+<text x="428" y="234">58.1%  (25/43)</text>
+<rect x="428" y="240" width="194" height="6" fill="#dfe7e8"/>
+<rect x="428" y="240" width="112.79" height="6" fill="#11776d"/>
+<text x="666" y="234">37.1%  (13/35)</text>
+<rect x="666" y="240" width="194" height="6" fill="#dfe7e8"/>
+<rect x="666" y="240" width="72.06" height="6" fill="#11776d"/>
+<text x="28" y="279">grid · 异常</text>
+<text x="190" y="279">18.5%  (20/108)</text>
+<rect x="190" y="285" width="194" height="6" fill="#dfe7e8"/>
+<rect x="190" y="285" width="35.93" height="6" fill="#11776d"/>
+<text x="428" y="279">15.0%  (17/113)</text>
+<rect x="428" y="285" width="194" height="6" fill="#dfe7e8"/>
+<rect x="428" y="285" width="29.19" height="6" fill="#11776d"/>
+<text x="666" y="279">16.5%  (20/121)</text>
+<rect x="666" y="285" width="194" height="6" fill="#dfe7e8"/>
+<rect x="666" y="285" width="32.07" height="6" fill="#11776d"/>
+<text x="28" y="324">bottle · 正常</text>
+<text x="190" y="324">4.0%  (1/25)</text>
+<rect x="190" y="330" width="194" height="6" fill="#dfe7e8"/>
+<rect x="190" y="330" width="7.76" height="6" fill="#11776d"/>
+<text x="428" y="324">0.0%  (0/40)</text>
+<rect x="428" y="330" width="194" height="6" fill="#dfe7e8"/>
+<rect x="428" y="330" width="0.00" height="6" fill="#11776d"/>
+<text x="666" y="324">0.0%  (0/55)</text>
+<rect x="666" y="330" width="194" height="6" fill="#dfe7e8"/>
+<rect x="666" y="330" width="0.00" height="6" fill="#11776d"/>
+<text x="28" y="369">bottle · 异常</text>
+<text x="190" y="369">0.0%  (0/143)</text>
+<rect x="190" y="375" width="194" height="6" fill="#dfe7e8"/>
+<rect x="190" y="375" width="0.00" height="6" fill="#11776d"/>
+<text x="428" y="369">0.0%  (0/128)</text>
+<rect x="428" y="375" width="194" height="6" fill="#dfe7e8"/>
+<rect x="428" y="375" width="0.00" height="6" fill="#11776d"/>
+<text x="666" y="369">0.0%  (0/107)</text>
+<rect x="666" y="375" width="194" height="6" fill="#dfe7e8"/>
+<rect x="666" y="375" width="0.00" height="6" fill="#11776d"/>
+<text x="28" y="423" font-size="14">分歧档在每个实验组内划分。同一张图可出现多次，标签只用于诊断。</text></g></svg>
