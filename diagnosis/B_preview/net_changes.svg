@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="472" viewBox="0 0 840 472">
+<rect width="840" height="472" fill="#fafbf9"/>
+<g font-family="Arial,sans-serif" fill="#162c43" font-size="14">
+<text x="26" y="35" font-size="21" font-weight="bold">Image AUROC change vs. zero-shot</text>
+<text x="26" y="60">Bars: mean of 3 seeds (pp)    /    Dots: individual seeds 10, 20, 30</text>
+<path d="M244 96V444" stroke="#d9e2e6"/><text x="244" y="88" text-anchor="middle">-15</text>
+<path d="M344 96V444" stroke="#d9e2e6"/><text x="344" y="88" text-anchor="middle">-10</text>
+<path d="M444 96V444" stroke="#d9e2e6"/><text x="444" y="88" text-anchor="middle">-5</text>
+<path d="M544 96V444" stroke="#344c63"/><text x="544" y="88" text-anchor="middle">+0</text>
+<path d="M644 96V444" stroke="#d9e2e6"/><text x="644" y="88" text-anchor="middle">+5</text>
+<path d="M744 96V444" stroke="#d9e2e6"/><text x="744" y="88" text-anchor="middle">+10</text>
+<text x="26" y="155" font-weight="bold">screw</text>
+<text x="112" y="124">1-shot</text>
+<rect x="307.4761221561798" y="112" width="236.52387784382017" height="14" fill="#cb6843" rx="2"/>
+<text x="812" y="124" text-anchor="end" font-weight="bold">-11.83</text>
+<circle cx="302.55708136913336" cy="119" r="4" fill="#152d45" stroke="white"/>
+<circle cx="217.70362779258073" cy="119" r="4" fill="#152d45" stroke="white"/>
+<circle cx="402.16765730682533" cy="119" r="4" fill="#152d45" stroke="white"/>
+<text x="112" y="156">2-shot</text>
+<rect x="412.9622190339552" y="144" width="131.03778096604478" height="14" fill="#cb6843" rx="2"/>
+<text x="812" y="156" text-anchor="end" font-weight="bold">-6.55</text>
+<circle cx="484.97151055544174" cy="151" r="4" fill="#152d45" stroke="white"/>
+<circle cx="351.7474892395986" cy="151" r="4" fill="#152d45" stroke="white"/>
+<circle cx="402.16765730682533" cy="151" r="4" fill="#152d45" stroke="white"/>
+<text x="112" y="188">4-shot</text>
+<rect x="479.91582974653306" y="176" width="64.08417025346694" height="14" fill="#cb6843" rx="2"/>
+<text x="812" y="188" text-anchor="end" font-weight="bold">-3.20</text>
+<circle cx="512.0262348841978" cy="183" r="4" fill="#152d45" stroke="white"/>
+<circle cx="542.7702398032386" cy="183" r="4" fill="#152d45" stroke="white"/>
+<circle cx="384.9510145521628" cy="183" r="4" fill="#152d45" stroke="white"/>
+<text x="26" y="273" font-weight="bold">grid</text>
+<text x="112" y="242">1-shot</text>
+<rect x="409.21860206070727" y="230" width="134.78139793929273" height="14" fill="#cb6843" rx="2"/>
+<text x="812" y="242" text-anchor="end" font-weight="bold">-6.74</text>
+<circle cx="403.64912280701753" cy="237" r="4" fill="#152d45" stroke="white"/>
+<circle cx="435.39515455304917" cy="237" r="4" fill="#152d45" stroke="white"/>
+<circle cx="388.6115288220551" cy="237" r="4" fill="#152d45" stroke="white"/>
+<text x="112" y="274">2-shot</text>
+<rect x="429.82567529935943" y="262" width="114.17432470064057" height="14" fill="#cb6843" rx="2"/>
+<text x="812" y="274" text-anchor="end" font-weight="bold">-5.71</text>
+<circle cx="390.2823725981619" cy="269" r="4" fill="#152d45" stroke="white"/>
+<circle cx="512.2539682539681" cy="269" r="4" fill="#152d45" stroke="white"/>
+<circle cx="386.9406850459483" cy="269" r="4" fill="#152d45" stroke="white"/>
+<text x="112" y="306">4-shot</text>
+<rect x="466.58423837371197" y="294" width="77.41576162628803" height="14" fill="#cb6843" rx="2"/>
+<text x="812" y="306" text-anchor="end" font-weight="bold">-3.87</text>
+<circle cx="490.532999164578" cy="301" r="4" fill="#152d45" stroke="white"/>
+<circle cx="505.5705931495404" cy="301" r="4" fill="#152d45" stroke="white"/>
+<circle cx="403.64912280701753" cy="301" r="4" fill="#152d45" stroke="white"/>
+<text x="26" y="391" font-weight="bold">bottle</text>
+<text x="112" y="360">1-shot</text>
+<rect x="544" y="348" width="167.19576719576736" height="14" fill="#108578" rx="2"/>
+<text x="812" y="360" text-anchor="end" font-weight="bold">+8.36</text>
+<circle cx="713.8412698412701" cy="355" r="4" fill="#152d45" stroke="white"/>
+<circle cx="707.4920634920636" cy="355" r="4" fill="#152d45" stroke="white"/>
+<circle cx="712.2539682539684" cy="355" r="4" fill="#152d45" stroke="white"/>
+<text x="112" y="392">2-shot</text>
+<rect x="544" y="380" width="170.3703703703705" height="14" fill="#108578" rx="2"/>
+<text x="812" y="392" text-anchor="end" font-weight="bold">+8.52</text>
+<circle cx="712.2539682539684" cy="387" r="4" fill="#152d45" stroke="white"/>
+<circle cx="720.1904761904761" cy="387" r="4" fill="#152d45" stroke="white"/>
+<circle cx="710.6666666666669" cy="387" r="4" fill="#152d45" stroke="white"/>
+<text x="112" y="424">4-shot</text>
+<rect x="544" y="412" width="174.6031746031748" height="14" fill="#108578" rx="2"/>
+<text x="812" y="424" text-anchor="end" font-weight="bold">+8.73</text>
+<circle cx="715.4285714285717" cy="419" r="4" fill="#152d45" stroke="white"/>
+<circle cx="723.3650793650795" cy="419" r="4" fill="#152d45" stroke="white"/>
+<circle cx="717.0158730158732" cy="419" r="4" fill="#152d45" stroke="white"/>
+</g></svg>
