@@ -1,0 +1,12 @@
+{
+  "source_main_commit": "bfba8aeff2a212726791d8e998883a5cfbb8df66",
+  "python": "3.13.9",
+  "checks": "Read-only compatibility check using A and B input loaders; no ranking/ablation outputs generated.",
+  "A_read_groups": 30,
+  "B_read_groups": 30,
+  "B_test_reference_rows": 3371,
+  "B_distinct_references": 32,
+  "B_max_abs_original_metric_delta_pp": 7.105427357601002e-14,
+  "C_max_abs_original_metric_delta_pp": 1.1102230246251565e-14,
+  "passed": true
+}

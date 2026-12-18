@@ -1,0 +1,2337 @@
+{
+  "passed": true,
+  "schema": "adaptclip-diagnosis-v1",
+  "source_main_commit": "bfba8aeff2a212726791d8e998883a5cfbb8df66",
+  "exporter_sha256": "46303793b3b19691104fa09b3aa9a5bc75f7d5f435cd655717f624ed43165a7d",
+  "command_argv": [
+    "/home/sc/adaptclip-reproduction/unified-evaluation/env/bin/python",
+    "/home/sc/adaptclip-reproduction/diagnosis-stage/c-full-v1/code/export_inputs.py",
+    "--server",
+    "/home/sc/adaptclip-reproduction",
+    "--adapter-dir",
+    "/home/sc/adaptclip-reproduction/unified-evaluation/tools/v2",
+    "--evaluator",
+    "/home/sc/adaptclip-reproduction/unified-evaluation/tools/v2/main_evaluate.py",
+    "--scope",
+    "full",
+    "--accepted-sample",
+    "/home/sc/adaptclip-reproduction/diagnosis-stage/c-sample-v1/sample",
+    "--out",
+    "/home/sc/adaptclip-reproduction/diagnosis-stage/c-full-v1/data",
+    "--main-commit",
+    "bfba8aeff2a212726791d8e998883a5cfbb8df66"
+  ],
+  "cwd": "/home/sc/adaptclip-reproduction",
+  "python": "3.10.22",
+  "numpy": "1.26.4",
+  "evaluator": {
+    "path": "/home/sc/adaptclip-reproduction/unified-evaluation/tools/v2/main_evaluate.py",
+    "sha256": "e31e89e30bd9aa2b9ba8e87aeb43b2796f896019ced862033fae0f3a2dd0b4a8",
+    "bytes": 7953
+  },
+  "evaluator_adapter": {
+    "path": "/home/sc/adaptclip-reproduction/unified-evaluation/tools/v2/replay_saved.py",
+    "sha256": "485345cddaa1157d67b6e21c6e760bac2fdc504aef6cc5013b816b077fc5d7e3",
+    "bytes": 11184
+  },
+  "meta": {
+    "path": "/home/sc/adaptclip-reproduction/data/mvtec/meta.json",
+    "sha256": "05f8d57da8c147d1183e9dab005922f6960c22be567602ce10afdbb59698e322",
+    "bytes": 262046
+  },
+  "published_unified_csv": {
+    "path": "/home/sc/adaptclip-reproduction/unified-evaluation/all_30_v2/per_group.csv",
+    "sha256": "5b923c1abd02dff3e29333e44747a68badc7b11bf99053e0643be807eda3ff54",
+    "bytes": 16775
+  },
+  "pr5_reference_plan": {
+    "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/records/reference_plan.json",
+    "sha256": "b08623bd0f0744193b1707806fe35a6d429e9131d503b8926cc6f5328fdc3adc",
+    "bytes": 21344
+  },
+  "pr5_prediction_manifest": {
+    "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/records/distributions/prediction_manifest.json",
+    "sha256": "3d3fc3fb455fc66f691d944a79c5928325bc86e50e91b5fe1b8574278671aefd",
+    "bytes": 97108
+  },
+  "pr5_query_orders": {
+    "screw": {
+      "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/query_order/screw.json",
+      "sha256": "621e9dfbfe7a00f43423734b6af4a999bfa8433dafa2d579ce87a28c99f1c9bd",
+      "bytes": 12526
+    },
+    "bottle": {
+      "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/query_order/bottle.json",
+      "sha256": "7293656b551920591161b04071cea1f0f645ff412c8740cbf5830f0ad9232c57",
+      "bytes": 6587
+    },
+    "grid": {
+      "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/query_order/grid.json",
+      "sha256": "df037a4867d1fd440b2936b2689a8e9dc5cc0940fd849744db79a0dbf3ff9a35",
+      "bytes": 5752
+    }
+  },
+  "id_and_path_unique": true,
+  "labels_and_order_checked": true,
+  "scores_finite_and_in_unit_interval": true,
+  "csv_round_trip_checked": true,
+  "top_pixel_counts": {
+    "top_0p1_mean": 269,
+    "top_0p5_mean": 1342,
+    "top_1_mean": 2684
+  },
+  "metric_abs_tolerance_0_to_1": 1e-12,
+  "baseline_groups": [
+    {
+      "category": "screw",
+      "shot": 0,
+      "seed": 10,
+      "rows": 160,
+      "reference_relative_paths": [],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.8585775773724124,
+          "published": 0.8585775773724122,
+          "delta_pp": 1.1102230246251565e-14
+        },
+        "I-AUPR": {
+          "recomputed": 0.9383893408989832,
+          "published": 0.9383893408989832,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official/pr_anomalys.npy",
+          "sha256": "3929ce4aa706393eaa8994027239f19161028c8fa49a5e70a1bf112116cb562b",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official/pr_masks.npy",
+          "sha256": "7d395fb839f84c7097a8aef75179687133b7b6055b71f1dd1a8345c64b856041",
+          "bytes": 171727488
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/run.json",
+          "sha256": "89a75180cfc854b9d68d0cb67fac41c3c9471cd75e819b22d1ca12394d9befc1",
+          "bytes": 1501
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/references.json",
+          "sha256": "64b74c42f7010a99957718644d5898c38349c7cffac5e3be0f688e368ca5a2aa",
+          "bytes": 46
+        }
+      }
+    },
+    {
+      "category": "screw",
+      "shot": 1,
+      "seed": 10,
+      "rows": 160,
+      "reference_relative_paths": [
+        "screw/train/good/137.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.7378561180569789,
+          "published": 0.7378561180569789,
+          "delta_pp": 0.0
+        },
+        "I-AUPR": {
+          "recomputed": 0.8767375071681479,
+          "published": 0.8767375071681479,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10/official/pr_anomalys.npy",
+          "sha256": "2f418dadc586fb50a68f77a522b6de471626a1b2813c7419b304e5f44558ab3f",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10/official/pr_masks.npy",
+          "sha256": "ebe8eca77bf00e63e9cbb7b76dbbbc616a9c75463d638127567e2501ce098271",
+          "bytes": 171727488
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10/run.json",
+          "sha256": "67f3967769a5e0a1812ab1242ab6920ed645de41fab39acbf22a734084005b59",
+          "bytes": 1501
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10/references.json",
+          "sha256": "2be10ab2e7d8fa22ddfb48135a1662992f340a7683921095d764bce41e8e3b1e",
+          "bytes": 80
+        }
+      }
+    },
+    {
+      "category": "screw",
+      "shot": 1,
+      "seed": 20,
+      "rows": 160,
+      "reference_relative_paths": [
+        "screw/train/good/291.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.6954293912687026,
+          "published": 0.6954293912687026,
+          "delta_pp": 0.0
+        },
+        "I-AUPR": {
+          "recomputed": 0.8616985272975726,
+          "published": 0.8616985272975726,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_20/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_20/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_20/official/pr_anomalys.npy",
+          "sha256": "5da060b4c34ef811f7acd9818b772a2e89227d424103c3da79ed33b7574869c4",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_20/official/pr_masks.npy",
+          "sha256": "6d302afe69e1397a3ee7c62ec1b0cc4ce659625dfcb6bd96c67d2c3dc10d465e",
+          "bytes": 171727488
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_20/run.json",
+          "sha256": "474c97d393a3d8f88292a9916b6e0ff38c66a2a55b97f9b6ff531f2600c52c6b",
+          "bytes": 1501
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_20/references.json",
+          "sha256": "0068def1a5fba6afb68cfd59865c5f0a440e75bb18dc01e52ee625c09e681002",
+          "bytes": 80
+        }
+      }
+    },
+    {
+      "category": "screw",
+      "shot": 1,
+      "seed": 30,
+      "rows": 160,
+      "reference_relative_paths": [
+        "screw/train/good/037.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.7876614060258249,
+          "published": 0.7876614060258249,
+          "delta_pp": 0.0
+        },
+        "I-AUPR": {
+          "recomputed": 0.9083177520676566,
+          "published": 0.9083177520676567,
+          "delta_pp": -1.1102230246251565e-14
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_30/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_30/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_30/official/pr_anomalys.npy",
+          "sha256": "52749e7639b7458d88c1f942d7b23f8301dc6f714332cfd143df530ed401a941",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_30/official/pr_masks.npy",
+          "sha256": "fb8add20a437efefc4ff705ec6d33fd775584e60bf70b1a2e65c37ba56f08230",
+          "bytes": 171727488
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_30/run.json",
+          "sha256": "3e237af864537fcde11c6968be3dff05c2000908fe1ac23f297a3c994fdb0c62",
+          "bytes": 1501
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_30/references.json",
+          "sha256": "b4cf88af036a1f625239b6a542ee587aa8a22baeaf680a5ecd1e228775c492b3",
+          "bytes": 80
+        }
+      }
+    },
+    {
+      "category": "screw",
+      "shot": 2,
+      "seed": 10,
+      "rows": 160,
+      "reference_relative_paths": [
+        "screw/train/good/137.png",
+        "screw/train/good/125.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.8290633326501332,
+          "published": 0.8290633326501332,
+          "delta_pp": 0.0
+        },
+        "I-AUPR": {
+          "recomputed": 0.9308459315666129,
+          "published": 0.9308459315666129,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_10/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_10/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_10/official/pr_anomalys.npy",
+          "sha256": "548f4779cc1eeb8a383cdd648bdc8052da2cb3f2d8ac6e9d26ea163640ebaeb3",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_10/official/pr_masks.npy",
+          "sha256": "3dcbbe4bd12f5529f01d0d2e277c9b9b2d7f3c17e1cc2362849e838234f323be",
+          "bytes": 171727488
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_10/run.json",
+          "sha256": "ef8675bac6aaf982e5585e60fdbabcc06f5d3fef59ff253b6736871c3c630dda",
+          "bytes": 1501
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_10/references.json",
+          "sha256": "643bfbf3581492b80ca161d04ab22edb801e77ef6f417ed17a36f7328dd4d64b",
+          "bytes": 112
+        }
+      }
+    },
+    {
+      "category": "screw",
+      "shot": 2,
+      "seed": 20,
+      "rows": 160,
+      "reference_relative_paths": [
+        "screw/train/good/291.png",
+        "screw/train/good/090.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.7624513219922116,
+          "published": 0.7624513219922116,
+          "delta_pp": 0.0
+        },
+        "I-AUPR": {
+          "recomputed": 0.8948044862879112,
+          "published": 0.8948044862879112,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_20/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_20/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_20/official/pr_anomalys.npy",
+          "sha256": "230d077ebe28c51e2347a4e499a0a82d8c54dd6eba64609e903e06bfc36dc5ae",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_20/official/pr_masks.npy",
+          "sha256": "e4d465906cfd7f355574c887aede393d3bffe6a631090332833f4dfeb09c9826",
+          "bytes": 171727488
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_20/run.json",
+          "sha256": "f85a37afdcac8c6e7c2655a10ee67862d3db7b1838e3c3697cfcc2bf9a49e109",
+          "bytes": 1501
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_20/references.json",
+          "sha256": "625f0cd57628f14bec206f78459c502ebe41e44be8d0663ffa4edd1d1b57a796",
+          "bytes": 112
+        }
+      }
+    },
+    {
+      "category": "screw",
+      "shot": 2,
+      "seed": 30,
+      "rows": 160,
+      "reference_relative_paths": [
+        "screw/train/good/037.png",
+        "screw/train/good/037.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.7876614060258249,
+          "published": 0.7876614060258249,
+          "delta_pp": 0.0
+        },
+        "I-AUPR": {
+          "recomputed": 0.9083177520676566,
+          "published": 0.9083177520676567,
+          "delta_pp": -1.1102230246251565e-14
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_30/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_30/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_30/official/pr_anomalys.npy",
+          "sha256": "52749e7639b7458d88c1f942d7b23f8301dc6f714332cfd143df530ed401a941",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_30/official/pr_masks.npy",
+          "sha256": "fb8add20a437efefc4ff705ec6d33fd775584e60bf70b1a2e65c37ba56f08230",
+          "bytes": 171727488
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_30/run.json",
+          "sha256": "14a54c2733ac6aebbc254cfb461d4e5d52e3b7017f5c18a57362cb25d5d1f634",
+          "bytes": 1501
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_30/references.json",
+          "sha256": "5510a95c5f9a45400b8309f3c6a2d2cd9169f6cdae0c9202807f77d52aca8c6a",
+          "bytes": 112
+        }
+      }
+    },
+    {
+      "category": "screw",
+      "shot": 4,
+      "seed": 10,
+      "rows": 160,
+      "reference_relative_paths": [
+        "screw/train/good/137.png",
+        "screw/train/good/125.png",
+        "screw/train/good/292.png",
+        "screw/train/good/207.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.8425906948145112,
+          "published": 0.8425906948145112,
+          "delta_pp": 0.0
+        },
+        "I-AUPR": {
+          "recomputed": 0.9338110804195867,
+          "published": 0.9338110804195867,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official/pr_anomalys.npy",
+          "sha256": "fca79f80d9c690d59d2fb200d915705edab7e36886676765b9e6b2f466e184da",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official/pr_masks.npy",
+          "sha256": "9a83014d8af550d746ae8f52bac3b0ba3afd226e2cc18d70a8190b5cf58036c1",
+          "bytes": 171727488
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/run.json",
+          "sha256": "573602118def86be98669e40cc59c549d21929457a0ff817dd832a6bab833e01",
+          "bytes": 1501
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/references.json",
+          "sha256": "11675791c5e5a8b4df5e4c53fc597c5658b4e40a726f0c8b087ab53a60171ff7",
+          "bytes": 176
+        }
+      }
+    },
+    {
+      "category": "screw",
+      "shot": 4,
+      "seed": 20,
+      "rows": 160,
+      "reference_relative_paths": [
+        "screw/train/good/291.png",
+        "screw/train/good/090.png",
+        "screw/train/good/207.png",
+        "screw/train/good/223.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.8579626972740316,
+          "published": 0.8579626972740315,
+          "delta_pp": 1.1102230246251565e-14
+        },
+        "I-AUPR": {
+          "recomputed": 0.9491666619251464,
+          "published": 0.9491666619251464,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_20/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_20/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_20/official/pr_anomalys.npy",
+          "sha256": "264d58255f8d05435e675f2f41914766dfb0d38f6971d987ea249685e0b35c5d",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_20/official/pr_masks.npy",
+          "sha256": "e6685cd95038388dcb35daafa8a3b022b45a3f12364029cc3d37a8a031f3b8e9",
+          "bytes": 171727488
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_20/run.json",
+          "sha256": "0a8c7a3ff687b7f2bcf751290b97e7c2c6957de8830ac4d7f711c8f52a922b56",
+          "bytes": 1501
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_20/references.json",
+          "sha256": "0e4eacf94812ec14ebcc127bfbb687ebc18c7ba9bf1a9f9ae5079004dfcbe387",
+          "bytes": 176
+        }
+      }
+    },
+    {
+      "category": "screw",
+      "shot": 4,
+      "seed": 30,
+      "rows": 160,
+      "reference_relative_paths": [
+        "screw/train/good/037.png",
+        "screw/train/good/037.png",
+        "screw/train/good/237.png",
+        "screw/train/good/173.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.7790530846484937,
+          "published": 0.7790530846484937,
+          "delta_pp": 0.0
+        },
+        "I-AUPR": {
+          "recomputed": 0.9030732802524621,
+          "published": 0.9030732802524623,
+          "delta_pp": -1.1102230246251565e-14
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_30/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_30/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_30/official/pr_anomalys.npy",
+          "sha256": "d2e72dc0e02840892d8009e58bf779178cc85119ad33339d38879bdec33d7e93",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_30/official/pr_masks.npy",
+          "sha256": "94918d6e638642261aef54346eb961317a0fe83973d550a51ebf8992780e531a",
+          "bytes": 171727488
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_30/run.json",
+          "sha256": "290a4b854c8a675ae0952c913f8c3cb95c84307d0c88c94786b37c15ad88938a",
+          "bytes": 1501
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_30/references.json",
+          "sha256": "244e6989a3bf8ce97586f1ec83eaf2c316f504a07324f437c85646cd8c52d412",
+          "bytes": 176
+        }
+      }
+    },
+    {
+      "category": "bottle",
+      "shot": 0,
+      "seed": 10,
+      "rows": 83,
+      "reference_relative_paths": [],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.9071428571428571,
+          "published": 0.907142857142857,
+          "delta_pp": 1.1102230246251565e-14
+        },
+        "I-AUPR": {
+          "recomputed": 0.9711333210058459,
+          "published": 0.9711333210058458,
+          "delta_pp": 1.1102230246251565e-14
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/official/gt_anomalys.npy",
+          "sha256": "16302c0203cd82704e641accc3a95c40d0495e66c88eb98994b91fe6ce6bb490",
+          "bytes": 460
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/official/pr_anomalys.npy",
+          "sha256": "cb82205cefa0ef35ca2814112ca5baae0b1b03921131012cfb8bc0ae48142976",
+          "bytes": 460
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/official/pr_masks.npy",
+          "sha256": "0a6ce80f700b61c57eed99babf3771d7ac67e436e702c934cbcdc4342e25c5f2",
+          "bytes": 89083696
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/run.json",
+          "sha256": "02c3e5d9ab33af4e5ed76052b7c5e669899a9e57134aa43a3bdaf13cf8cecee0",
+          "bytes": 1505
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/references.json",
+          "sha256": "64b74c42f7010a99957718644d5898c38349c7cffac5e3be0f688e368ca5a2aa",
+          "bytes": 46
+        }
+      }
+    },
+    {
+      "category": "bottle",
+      "shot": 1,
+      "seed": 10,
+      "rows": 83,
+      "reference_relative_paths": [
+        "bottle/train/good/010.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.9920634920634921,
+          "published": 0.9920634920634922,
+          "delta_pp": -1.1102230246251565e-14
+        },
+        "I-AUPR": {
+          "recomputed": 0.9974454709555458,
+          "published": 0.9974454709555458,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_10/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_10/official/gt_anomalys.npy",
+          "sha256": "16302c0203cd82704e641accc3a95c40d0495e66c88eb98994b91fe6ce6bb490",
+          "bytes": 460
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_10/official/pr_anomalys.npy",
+          "sha256": "2937457176e22e3bbf78279e57049631ad29e8decd79f6a815826d71f40ac177",
+          "bytes": 460
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_10/official/pr_masks.npy",
+          "sha256": "208e2d3df611a7289e0cd034bdcd3205a4d342bd91fbae121820084d4b04c57b",
+          "bytes": 89083696
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_10/run.json",
+          "sha256": "82484221912d6bcb32cd328b2d96aa0f4d34bcb98f61c816db9b10db023e22c1",
+          "bytes": 1505
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_10/references.json",
+          "sha256": "8c7aa3f52acf211bf82d617880dbae7ee7730d76cefe146bcd02b61fbf029339",
+          "bytes": 81
+        }
+      }
+    },
+    {
+      "category": "bottle",
+      "shot": 1,
+      "seed": 20,
+      "rows": 83,
+      "reference_relative_paths": [
+        "bottle/train/good/107.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.9888888888888889,
+          "published": 0.9888888888888888,
+          "delta_pp": 1.1102230246251565e-14
+        },
+        "I-AUPR": {
+          "recomputed": 0.9964413238303453,
+          "published": 0.9964413238303453,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_20/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_20/official/gt_anomalys.npy",
+          "sha256": "16302c0203cd82704e641accc3a95c40d0495e66c88eb98994b91fe6ce6bb490",
+          "bytes": 460
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_20/official/pr_anomalys.npy",
+          "sha256": "26c3b9ecb3c7c156a491d8a5ce00bb63a14c90e142aceea1d18d82fe7bfbe2ec",
+          "bytes": 460
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_20/official/pr_masks.npy",
+          "sha256": "97668dd5474f0792cc60c69e94c29efaf2f1bf52fbd53483724f1ba086ae11ad",
+          "bytes": 89083696
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_20/run.json",
+          "sha256": "17225fc27f6a4180b166fab92e3b4933a44b864e386cc34a671979498510bba8",
+          "bytes": 1505
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_20/references.json",
+          "sha256": "cd9df79a8f12864ce4914923e9fe4e3a2d3ab8cde6648d192b5cf434036a3a6f",
+          "bytes": 81
+        }
+      }
+    },
+    {
+      "category": "bottle",
+      "shot": 1,
+      "seed": 30,
+      "rows": 83,
+      "reference_relative_paths": [
+        "bottle/train/good/179.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.9912698412698413,
+          "published": 0.9912698412698413,
+          "delta_pp": 0.0
+        },
+        "I-AUPR": {
+          "recomputed": 0.9971999094289357,
+          "published": 0.9971999094289355,
+          "delta_pp": 1.1102230246251565e-14
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_30/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_30/official/gt_anomalys.npy",
+          "sha256": "16302c0203cd82704e641accc3a95c40d0495e66c88eb98994b91fe6ce6bb490",
+          "bytes": 460
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_30/official/pr_anomalys.npy",
+          "sha256": "b5724f0117d304a5d74af0abe5b9cf345e0d06f75860b7222ac52814c8948460",
+          "bytes": 460
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_30/official/pr_masks.npy",
+          "sha256": "ae5c7dbd1ad7f2ab87180e13a67e352e7259e193c70326093a45208c6c23be30",
+          "bytes": 89083696
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_30/run.json",
+          "sha256": "2bb0b55f30114167db4d7224ff441507af89f77fc7695bfe6038a4f90b835d65",
+          "bytes": 1505
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_30/references.json",
+          "sha256": "60ba7aa4c2c184f5c8514d72709c47a0e5319a0568f71ed63725790a89d9ed45",
+          "bytes": 81
+        }
+      }
+    },
+    {
+      "category": "bottle",
+      "shot": 2,
+      "seed": 10,
+      "rows": 83,
+      "reference_relative_paths": [
+        "bottle/train/good/010.png",
+        "bottle/train/good/111.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.9912698412698413,
+          "published": 0.9912698412698413,
+          "delta_pp": 0.0
+        },
+        "I-AUPR": {
+          "recomputed": 0.9972969619109503,
+          "published": 0.9972969619109503,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_10/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_10/official/gt_anomalys.npy",
+          "sha256": "16302c0203cd82704e641accc3a95c40d0495e66c88eb98994b91fe6ce6bb490",
+          "bytes": 460
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_10/official/pr_anomalys.npy",
+          "sha256": "3be5bc5d9a9bf22e7364319c1de0e8e8ab423a7efed07568ac52f5dcb54b58b0",
+          "bytes": 460
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_10/official/pr_masks.npy",
+          "sha256": "1a174846bc56dfec7c506ca8262a699a89b49ac3c856fa411e0c89ef0737c1b2",
+          "bytes": 89083696
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_10/run.json",
+          "sha256": "41bad79ed974daaf3c3fdc590152c5d6f4515ab7c117107e5c77e3da27c332ad",
+          "bytes": 1505
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_10/references.json",
+          "sha256": "48755727617213246839883b1d2b6ab9fd9b8af7259d411e9bbce5a962e75933",
+          "bytes": 114
+        }
+      }
+    },
+    {
+      "category": "bottle",
+      "shot": 2,
+      "seed": 20,
+      "rows": 83,
+      "reference_relative_paths": [
+        "bottle/train/good/107.png",
+        "bottle/train/good/203.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.9952380952380953,
+          "published": 0.9952380952380951,
+          "delta_pp": 1.1102230246251565e-14
+        },
+        "I-AUPR": {
+          "recomputed": 0.9984998463589091,
+          "published": 0.9984998463589091,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_20/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_20/official/gt_anomalys.npy",
+          "sha256": "16302c0203cd82704e641accc3a95c40d0495e66c88eb98994b91fe6ce6bb490",
+          "bytes": 460
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_20/official/pr_anomalys.npy",
+          "sha256": "67126014f675bdcc0ca4d8299ed267dd9825ce3948c6f88b8a82cb90f363b682",
+          "bytes": 460
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_20/official/pr_masks.npy",
+          "sha256": "e6ddf68716892c667c5c2231e954a60693d5f6b5fbf2df5044a7824d54dff025",
+          "bytes": 89083696
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_20/run.json",
+          "sha256": "8aa6382de0be351210ee3e69a8c8fb17fb4fb9f8bc6ac5900e19102457cb34fe",
+          "bytes": 1505
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_20/references.json",
+          "sha256": "db5fb11dfa03303e08b0e9ea0b0683081612fce0c5fefd4c39b4e626177d556f",
+          "bytes": 114
+        }
+      }
+    },
+    {
+      "category": "bottle",
+      "shot": 2,
+      "seed": 30,
+      "rows": 83,
+      "reference_relative_paths": [
+        "bottle/train/good/179.png",
+        "bottle/train/good/080.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.9904761904761905,
+          "published": 0.9904761904761905,
+          "delta_pp": 0.0
+        },
+        "I-AUPR": {
+          "recomputed": 0.9969721383056421,
+          "published": 0.9969721383056421,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_30/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_30/official/gt_anomalys.npy",
+          "sha256": "16302c0203cd82704e641accc3a95c40d0495e66c88eb98994b91fe6ce6bb490",
+          "bytes": 460
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_30/official/pr_anomalys.npy",
+          "sha256": "fcbaa35221152fea7d2a66570cc79295b125972a2e1f51678a7d1fcb6eb494cc",
+          "bytes": 460
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_30/official/pr_masks.npy",
+          "sha256": "2365984bf2e761c606fdef85bff6c663661bdc19cc12c39a61514de311750bf2",
+          "bytes": 89083696
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_30/run.json",
+          "sha256": "86d09d33b0ccc700f5718e484337f87e4735ab9032f1ab150218bd623247f05a",
+          "bytes": 1505
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_30/references.json",
+          "sha256": "bf96074b0b165bbffe2fd5db76adb0b22a5754d8ecf2e2d4dda9c8f82bd5e529",
+          "bytes": 114
+        }
+      }
+    },
+    {
+      "category": "bottle",
+      "shot": 4,
+      "seed": 10,
+      "rows": 83,
+      "reference_relative_paths": [
+        "bottle/train/good/010.png",
+        "bottle/train/good/111.png",
+        "bottle/train/good/046.png",
+        "bottle/train/good/200.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.9928571428571429,
+          "published": 0.9928571428571429,
+          "delta_pp": 0.0
+        },
+        "I-AUPR": {
+          "recomputed": 0.997684249095783,
+          "published": 0.997684249095783,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_10/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_10/official/gt_anomalys.npy",
+          "sha256": "16302c0203cd82704e641accc3a95c40d0495e66c88eb98994b91fe6ce6bb490",
+          "bytes": 460
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_10/official/pr_anomalys.npy",
+          "sha256": "c9dd063ca7e46fed250c2a8040785f2a0792ae7920ded9002e442745acc197c4",
+          "bytes": 460
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_10/official/pr_masks.npy",
+          "sha256": "52fce370afc25ced1f9b5ea2d0ffbcb8d799b57c82414da46e826d5daaee0e6d",
+          "bytes": 89083696
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_10/run.json",
+          "sha256": "4a8b6530d211e32308326d07361bba5f3ea2e9f2764051cfa3663f06f79cc514",
+          "bytes": 1505
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_10/references.json",
+          "sha256": "7f5d4e82e4b4075b19aadd1e1fce81a6c649c87a189aaa473ab258c34de2a405",
+          "bytes": 180
+        }
+      }
+    },
+    {
+      "category": "bottle",
+      "shot": 4,
+      "seed": 20,
+      "rows": 83,
+      "reference_relative_paths": [
+        "bottle/train/good/107.png",
+        "bottle/train/good/203.png",
+        "bottle/train/good/068.png",
+        "bottle/train/good/044.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.9968253968253968,
+          "published": 0.9968253968253968,
+          "delta_pp": 0.0
+        },
+        "I-AUPR": {
+          "recomputed": 0.9989956844937987,
+          "published": 0.9989956844937987,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_20/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_20/official/gt_anomalys.npy",
+          "sha256": "16302c0203cd82704e641accc3a95c40d0495e66c88eb98994b91fe6ce6bb490",
+          "bytes": 460
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_20/official/pr_anomalys.npy",
+          "sha256": "cad4f717ef05e6ab30602c0059cf5777f3f300757ab56247c7264a4a954ef669",
+          "bytes": 460
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_20/official/pr_masks.npy",
+          "sha256": "01a441d3d8550c248c7b37402440d6a9c0ee5525487f6e3102680443d4ed0eaa",
+          "bytes": 89083696
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_20/run.json",
+          "sha256": "b475f86134bec59d19a015e7d8723711f477c1c78edcd45d17df234fc218f3c7",
+          "bytes": 1505
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_20/references.json",
+          "sha256": "8592b87f68bae9cbd2399894453e0ac2ba87865a4f2004e889d2b52c2f0a366c",
+          "bytes": 180
+        }
+      }
+    },
+    {
+      "category": "bottle",
+      "shot": 4,
+      "seed": 30,
+      "rows": 83,
+      "reference_relative_paths": [
+        "bottle/train/good/179.png",
+        "bottle/train/good/080.png",
+        "bottle/train/good/000.png",
+        "bottle/train/good/080.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.9936507936507937,
+          "published": 0.9936507936507937,
+          "delta_pp": 0.0
+        },
+        "I-AUPR": {
+          "recomputed": 0.9979856918513165,
+          "published": 0.9979856918513164,
+          "delta_pp": 1.1102230246251565e-14
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_30/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_30/official/gt_anomalys.npy",
+          "sha256": "16302c0203cd82704e641accc3a95c40d0495e66c88eb98994b91fe6ce6bb490",
+          "bytes": 460
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_30/official/pr_anomalys.npy",
+          "sha256": "ee96ca36896b2f3ca1ee485aa8637e4198b2f7ee4045d6db7f764ec052acfcc4",
+          "bytes": 460
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_30/official/pr_masks.npy",
+          "sha256": "6dbf786dab65d1bc5786cc9d1f81449fc21934ea42c8584079188a7958cc5d00",
+          "bytes": 89083696
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_30/run.json",
+          "sha256": "d4351b226a697ebca61d03b5e3accfac6fb618aa4b0a521b94662ed497cb9cea",
+          "bytes": 1505
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_30/references.json",
+          "sha256": "9ca0d99b4804de92dc332ca906c620d4c3d09418e660e19006cfdfe038f82df7",
+          "bytes": 180
+        }
+      }
+    },
+    {
+      "category": "grid",
+      "shot": 0,
+      "seed": 10,
+      "rows": 78,
+      "reference_relative_paths": [],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.9891395154553049,
+          "published": 0.989139515455305,
+          "delta_pp": -1.1102230246251565e-14
+        },
+        "I-AUPR": {
+          "recomputed": 0.9962653386582473,
+          "published": 0.9962653386582473,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/official/gt_anomalys.npy",
+          "sha256": "e671695d1377a7f8de72f599cf8d20e67edbdec60833a710b529b0fdb227dd62",
+          "bytes": 440
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/official/pr_anomalys.npy",
+          "sha256": "bd3d6b7a07dfcf662210c5ef943a30acef555875099e6bf20eaa3b36bb9a5784",
+          "bytes": 440
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/official/pr_masks.npy",
+          "sha256": "4ebf27bc23f1c56d841b67c617b72c84b2b998a8ef5653d8c128b9cf68a54198",
+          "bytes": 83717216
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/run.json",
+          "sha256": "395c5329ed1d57dcc53835532a3d3f00e754d9e643c727951f4d3fee101e47c1",
+          "bytes": 1497
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/references.json",
+          "sha256": "64b74c42f7010a99957718644d5898c38349c7cffac5e3be0f688e368ca5a2aa",
+          "bytes": 46
+        }
+      }
+    },
+    {
+      "category": "grid",
+      "shot": 1,
+      "seed": 10,
+      "rows": 78,
+      "reference_relative_paths": [
+        "grid/train/good/065.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.9189640768588136,
+          "published": 0.9189640768588138,
+          "delta_pp": -1.1102230246251565e-14
+        },
+        "I-AUPR": {
+          "recomputed": 0.9732397291600037,
+          "published": 0.9732397291600037,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_10/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_10/official/gt_anomalys.npy",
+          "sha256": "e671695d1377a7f8de72f599cf8d20e67edbdec60833a710b529b0fdb227dd62",
+          "bytes": 440
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_10/official/pr_anomalys.npy",
+          "sha256": "af4ba481a098dd488a768c549774d7be844d3a11b21290b5e74c47a6442ac400",
+          "bytes": 440
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_10/official/pr_masks.npy",
+          "sha256": "9b5a58f49e824d7e6f7162ced9c06578ae79cd60820c9b64c4a0e919a0145745",
+          "bytes": 83717216
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_10/run.json",
+          "sha256": "c1c8cc82a78c969f7552233429f62c860742ba58eb4b73aa6d160a622b051904",
+          "bytes": 1497
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_10/references.json",
+          "sha256": "428e8946e37505296f65ed04a99dc725791a4b3d9140c584515af65090defdb8",
+          "bytes": 79
+        }
+      }
+    },
+    {
+      "category": "grid",
+      "shot": 1,
+      "seed": 20,
+      "rows": 78,
+      "reference_relative_paths": [
+        "grid/train/good/107.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.9348370927318296,
+          "published": 0.9348370927318296,
+          "delta_pp": 0.0
+        },
+        "I-AUPR": {
+          "recomputed": 0.9781392659216084,
+          "published": 0.9781392659216084,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_20/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_20/official/gt_anomalys.npy",
+          "sha256": "e671695d1377a7f8de72f599cf8d20e67edbdec60833a710b529b0fdb227dd62",
+          "bytes": 440
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_20/official/pr_anomalys.npy",
+          "sha256": "cdc17ed36cf8006a389fbc3a411d1179515806a73028a3b13a4b47599677cd67",
+          "bytes": 440
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_20/official/pr_masks.npy",
+          "sha256": "58eb64ecb623433030c0a394b1468fc5daeb9ef09e0560f0195b73eb18dad179",
+          "bytes": 83717216
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_20/run.json",
+          "sha256": "c56c1f8f64201ca09e3bfb9df41b4baa7cbdd86d9c63f4d1ee81181f17df7cbd",
+          "bytes": 1497
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_20/references.json",
+          "sha256": "68075e5b145dd5a065ea15a44b63d22f9c61d7452d87bfdbe5054d86a7572feb",
+          "bytes": 79
+        }
+      }
+    },
+    {
+      "category": "grid",
+      "shot": 1,
+      "seed": 30,
+      "rows": 78,
+      "reference_relative_paths": [
+        "grid/train/good/069.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.9114452798663325,
+          "published": 0.9114452798663325,
+          "delta_pp": 0.0
+        },
+        "I-AUPR": {
+          "recomputed": 0.9702544980504043,
+          "published": 0.9702544980504044,
+          "delta_pp": -1.1102230246251565e-14
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_30/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_30/official/gt_anomalys.npy",
+          "sha256": "e671695d1377a7f8de72f599cf8d20e67edbdec60833a710b529b0fdb227dd62",
+          "bytes": 440
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_30/official/pr_anomalys.npy",
+          "sha256": "23c6d0693835248ab145df3a6805f46a0bed02ac29177ee71278b6374a6cd5e8",
+          "bytes": 440
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_30/official/pr_masks.npy",
+          "sha256": "262551f42268c68a8e6593f398336889905f96742ef7384da8be528a478862c2",
+          "bytes": 83717216
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_30/run.json",
+          "sha256": "bbe6c5b148b58a15ed668e74c7cf31effc9557710472f716673a6ad8ad1a2c97",
+          "bytes": 1497
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_30/references.json",
+          "sha256": "723193b4ed3b0df0582a7a64f0a473fddabb4757e96a1b87607fd847fb148405",
+          "bytes": 79
+        }
+      }
+    },
+    {
+      "category": "grid",
+      "shot": 2,
+      "seed": 10,
+      "rows": 78,
+      "reference_relative_paths": [
+        "grid/train/good/065.png",
+        "grid/train/good/045.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.9122807017543859,
+          "published": 0.9122807017543859,
+          "delta_pp": 0.0
+        },
+        "I-AUPR": {
+          "recomputed": 0.9709635311499549,
+          "published": 0.9709635311499549,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_10/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_10/official/gt_anomalys.npy",
+          "sha256": "e671695d1377a7f8de72f599cf8d20e67edbdec60833a710b529b0fdb227dd62",
+          "bytes": 440
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_10/official/pr_anomalys.npy",
+          "sha256": "c5df139288e9d1ac80cb28f22f2b8d54948982291c8a2445854c12b5ffd2972a",
+          "bytes": 440
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_10/official/pr_masks.npy",
+          "sha256": "de26661906500abeb61cf57181c1698cabfb6141c651e10226cf700dc00d2be7",
+          "bytes": 83717216
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_10/run.json",
+          "sha256": "0894647763ee0e063aa185d9d75d90fbfb99b6fd990e1d493d5a05a2515769ee",
+          "bytes": 1497
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_10/references.json",
+          "sha256": "04102b096581fc8fd6bf95e3afd6b1e7d863fb74dbb0139d1d4b1533a26e0fcb",
+          "bytes": 110
+        }
+      }
+    },
+    {
+      "category": "grid",
+      "shot": 2,
+      "seed": 20,
+      "rows": 78,
+      "reference_relative_paths": [
+        "grid/train/good/107.png",
+        "grid/train/good/082.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.9732664995822891,
+          "published": 0.973266499582289,
+          "delta_pp": 1.1102230246251565e-14
+        },
+        "I-AUPR": {
+          "recomputed": 0.9906000407304353,
+          "published": 0.9906000407304353,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_20/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_20/official/gt_anomalys.npy",
+          "sha256": "e671695d1377a7f8de72f599cf8d20e67edbdec60833a710b529b0fdb227dd62",
+          "bytes": 440
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_20/official/pr_anomalys.npy",
+          "sha256": "26929f9c1c06c636d5900626d7c0619d9b1812a9a012e397de8ab708654d2b54",
+          "bytes": 440
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_20/official/pr_masks.npy",
+          "sha256": "011b2cd86731ca6494990df91cd71e5b35297636aaf255be90dcc3b63b2a63e2",
+          "bytes": 83717216
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_20/run.json",
+          "sha256": "c60237d02cc0ae47c4e4f1151b38932fea0deffc9fd25c150ae1f96ccaed7b91",
+          "bytes": 1497
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_20/references.json",
+          "sha256": "2772a14b7e4601efbff382f1a1d40bd38c5220aefc42faa61bde1a25d914be70",
+          "bytes": 110
+        }
+      }
+    },
+    {
+      "category": "grid",
+      "shot": 2,
+      "seed": 30,
+      "rows": 78,
+      "reference_relative_paths": [
+        "grid/train/good/069.png",
+        "grid/train/good/157.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.9106098579782791,
+          "published": 0.9106098579782791,
+          "delta_pp": 0.0
+        },
+        "I-AUPR": {
+          "recomputed": 0.9698413180150287,
+          "published": 0.9698413180150287,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_30/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_30/official/gt_anomalys.npy",
+          "sha256": "e671695d1377a7f8de72f599cf8d20e67edbdec60833a710b529b0fdb227dd62",
+          "bytes": 440
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_30/official/pr_anomalys.npy",
+          "sha256": "4e4d6d645fe7ed824120934d08e0846d6e2f537b3dad117ba1c8afd9616c701e",
+          "bytes": 440
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_30/official/pr_masks.npy",
+          "sha256": "a6224cdd16f8e5755527fb9d54e05ac53bb9a49e63c414d1fb6f16e73bd6a4d9",
+          "bytes": 83717216
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_30/run.json",
+          "sha256": "0a8c76158538ce431c9dfd5b19022cb5fcb5531cfa0049b5a18ea77eaa8cf92b",
+          "bytes": 1497
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_30/references.json",
+          "sha256": "738ba3c6d7b5cdc70eef59049adae0e8ebb55fb9aff5241d571a526416e096f1",
+          "bytes": 110
+        }
+      }
+    },
+    {
+      "category": "grid",
+      "shot": 4,
+      "seed": 10,
+      "rows": 78,
+      "reference_relative_paths": [
+        "grid/train/good/065.png",
+        "grid/train/good/045.png",
+        "grid/train/good/156.png",
+        "grid/train/good/079.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.9624060150375939,
+          "published": 0.9624060150375939,
+          "delta_pp": 0.0
+        },
+        "I-AUPR": {
+          "recomputed": 0.9874296937906967,
+          "published": 0.9874296937906967,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_10/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_10/official/gt_anomalys.npy",
+          "sha256": "e671695d1377a7f8de72f599cf8d20e67edbdec60833a710b529b0fdb227dd62",
+          "bytes": 440
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_10/official/pr_anomalys.npy",
+          "sha256": "4e0aa4f615e54af0b5a61a61b96e238a1ae9a10e38369b544a901f5860bbaa05",
+          "bytes": 440
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_10/official/pr_masks.npy",
+          "sha256": "ddd8cd467d16e9855b629256ea45996df0a0eddf3b7ea9710d0eb9f0a0a86a93",
+          "bytes": 83717216
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_10/run.json",
+          "sha256": "ca7b7f585e39ca44ebf71034da33af89b807224c31331d0d69ce0a5a3fbc9b22",
+          "bytes": 1497
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_10/references.json",
+          "sha256": "bdbbff8244dbb83a3fd84ef1dfee879aae404d7272c96173920d6eeb771053d2",
+          "bytes": 172
+        }
+      }
+    },
+    {
+      "category": "grid",
+      "shot": 4,
+      "seed": 20,
+      "rows": 78,
+      "reference_relative_paths": [
+        "grid/train/good/107.png",
+        "grid/train/good/082.png",
+        "grid/train/good/255.png",
+        "grid/train/good/055.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.9699248120300752,
+          "published": 0.9699248120300752,
+          "delta_pp": 0.0
+        },
+        "I-AUPR": {
+          "recomputed": 0.9891444642359515,
+          "published": 0.9891444642359515,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_20/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_20/official/gt_anomalys.npy",
+          "sha256": "e671695d1377a7f8de72f599cf8d20e67edbdec60833a710b529b0fdb227dd62",
+          "bytes": 440
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_20/official/pr_anomalys.npy",
+          "sha256": "3ee94b768464cb7dadf0fbc64b81aaf4e99f80b946089f54ae1d523fc93b67d0",
+          "bytes": 440
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_20/official/pr_masks.npy",
+          "sha256": "0ec32311f8592486564bce279f93aad6ba6c305845bb0af361ffa7d9755c12bc",
+          "bytes": 83717216
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_20/run.json",
+          "sha256": "2bf2a9df8d6e96c65cefd4c669441ee08cbe7602ff40a603fd863c7bce7d4ce0",
+          "bytes": 1497
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_20/references.json",
+          "sha256": "d18fd0bf6bc6857a8580b4b7d48db655642f985c5b5e3f8c2e19488d73a2d056",
+          "bytes": 172
+        }
+      }
+    },
+    {
+      "category": "grid",
+      "shot": 4,
+      "seed": 30,
+      "rows": 78,
+      "reference_relative_paths": [
+        "grid/train/good/069.png",
+        "grid/train/good/157.png",
+        "grid/train/good/253.png",
+        "grid/train/good/069.png"
+      ],
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.9189640768588136,
+          "published": 0.9189640768588138,
+          "delta_pp": -1.1102230246251565e-14
+        },
+        "I-AUPR": {
+          "recomputed": 0.972525935628923,
+          "published": 0.972525935628923,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_30/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_30/official/gt_anomalys.npy",
+          "sha256": "e671695d1377a7f8de72f599cf8d20e67edbdec60833a710b529b0fdb227dd62",
+          "bytes": 440
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_30/official/pr_anomalys.npy",
+          "sha256": "fac81f6501639d7561088ef9e187db0b33e5755a8c184f131a94da07e3e3a1dd",
+          "bytes": 440
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_30/official/pr_masks.npy",
+          "sha256": "234f100a985847a143876a012686086adb4ad4dadd950664626517f1d72ead45",
+          "bytes": 83717216
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_30/run.json",
+          "sha256": "eeeca7bd838af560720bcbc0b92b7cfb942041cdd6c7604b953b5ad58b74ca7b",
+          "bytes": 1497
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_30/references.json",
+          "sha256": "a490254b10f1f19b0ef76135591f7c5404973b3005e8b616bf9302f7b43789fe",
+          "bytes": 172
+        }
+      }
+    }
+  ],
+  "single_reference_inputs": [
+    {
+      "reference_id": "screw__137",
+      "category": "screw",
+      "relative_path": "screw/train/good/137.png",
+      "rows": 160,
+      "provenance": "baseline_reuse_no_copy",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10/official/pr_anomalys.npy",
+          "sha256": "2f418dadc586fb50a68f77a522b6de471626a1b2813c7419b304e5f44558ab3f",
+          "bytes": 768
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        }
+      }
+    },
+    {
+      "reference_id": "screw__125",
+      "category": "screw",
+      "relative_path": "screw/train/good/125.png",
+      "rows": 160,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/screw__125/pr_anomalys.npy",
+          "sha256": "a9549be98a9d0da4b1ad71d935cad28c2066181936eaa00e31fb8ba4e2698425",
+          "bytes": 768
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/screw__125/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        }
+      }
+    },
+    {
+      "reference_id": "screw__291",
+      "category": "screw",
+      "relative_path": "screw/train/good/291.png",
+      "rows": 160,
+      "provenance": "baseline_reuse_no_copy",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_20/official/pr_anomalys.npy",
+          "sha256": "5da060b4c34ef811f7acd9818b772a2e89227d424103c3da79ed33b7574869c4",
+          "bytes": 768
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_20/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        }
+      }
+    },
+    {
+      "reference_id": "screw__090",
+      "category": "screw",
+      "relative_path": "screw/train/good/090.png",
+      "rows": 160,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/screw__090/pr_anomalys.npy",
+          "sha256": "17b4dedd3ae999e2c635024856fe54ea94856660e290e757bdb8625dc6ed56d4",
+          "bytes": 768
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/screw__090/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        }
+      }
+    },
+    {
+      "reference_id": "screw__037",
+      "category": "screw",
+      "relative_path": "screw/train/good/037.png",
+      "rows": 160,
+      "provenance": "baseline_reuse_no_copy",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_30/official/pr_anomalys.npy",
+          "sha256": "52749e7639b7458d88c1f942d7b23f8301dc6f714332cfd143df530ed401a941",
+          "bytes": 768
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_30/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        }
+      }
+    },
+    {
+      "reference_id": "screw__292",
+      "category": "screw",
+      "relative_path": "screw/train/good/292.png",
+      "rows": 160,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/screw__292/pr_anomalys.npy",
+          "sha256": "8059a14c955159f01b7f2f824bdb17bd68b0fc6c1479d025f8fa6cda79a58c6c",
+          "bytes": 768
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/screw__292/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        }
+      }
+    },
+    {
+      "reference_id": "screw__207",
+      "category": "screw",
+      "relative_path": "screw/train/good/207.png",
+      "rows": 160,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/screw__207/pr_anomalys.npy",
+          "sha256": "9bd4089c787ccdc2f265753b87e1a473a3d5a54b27fc18c413e0504dc5066d59",
+          "bytes": 768
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/screw__207/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        }
+      }
+    },
+    {
+      "reference_id": "screw__223",
+      "category": "screw",
+      "relative_path": "screw/train/good/223.png",
+      "rows": 160,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/screw__223/pr_anomalys.npy",
+          "sha256": "0c0eacf4dfe53a1dd093976f06fed4f48999a398cd927ef000255259b01d0657",
+          "bytes": 768
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/screw__223/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        }
+      }
+    },
+    {
+      "reference_id": "screw__237",
+      "category": "screw",
+      "relative_path": "screw/train/good/237.png",
+      "rows": 160,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/screw__237/pr_anomalys.npy",
+          "sha256": "21c95e13047f7186cf66c7317c83ec0fc7de524dfb10c93c31eeaff5b7ace3a1",
+          "bytes": 768
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/screw__237/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        }
+      }
+    },
+    {
+      "reference_id": "screw__173",
+      "category": "screw",
+      "relative_path": "screw/train/good/173.png",
+      "rows": 160,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/screw__173/pr_anomalys.npy",
+          "sha256": "cb98e4408d9f185916be034e90c7a5ec6fd75fccb91bca44f98d509ee0a2762b",
+          "bytes": 768
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/screw__173/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        }
+      }
+    },
+    {
+      "reference_id": "bottle__010",
+      "category": "bottle",
+      "relative_path": "bottle/train/good/010.png",
+      "rows": 83,
+      "provenance": "baseline_reuse_no_copy",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_10/official/pr_anomalys.npy",
+          "sha256": "2937457176e22e3bbf78279e57049631ad29e8decd79f6a815826d71f40ac177",
+          "bytes": 460
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_10/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        }
+      }
+    },
+    {
+      "reference_id": "bottle__111",
+      "category": "bottle",
+      "relative_path": "bottle/train/good/111.png",
+      "rows": 83,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/bottle__111/pr_anomalys.npy",
+          "sha256": "a5bdbf45184fefd0520ebc91e3bcb07c6dda6df24c7c2c4730085d955dc18fc8",
+          "bytes": 460
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/bottle__111/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        }
+      }
+    },
+    {
+      "reference_id": "bottle__107",
+      "category": "bottle",
+      "relative_path": "bottle/train/good/107.png",
+      "rows": 83,
+      "provenance": "baseline_reuse_no_copy",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_20/official/pr_anomalys.npy",
+          "sha256": "26c3b9ecb3c7c156a491d8a5ce00bb63a14c90e142aceea1d18d82fe7bfbe2ec",
+          "bytes": 460
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_20/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        }
+      }
+    },
+    {
+      "reference_id": "bottle__203",
+      "category": "bottle",
+      "relative_path": "bottle/train/good/203.png",
+      "rows": 83,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/bottle__203/pr_anomalys.npy",
+          "sha256": "f74212db11821ff38e578c7f03374ad78dc713a55289070ebcd86479bc3dd565",
+          "bytes": 460
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/bottle__203/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        }
+      }
+    },
+    {
+      "reference_id": "bottle__179",
+      "category": "bottle",
+      "relative_path": "bottle/train/good/179.png",
+      "rows": 83,
+      "provenance": "baseline_reuse_no_copy",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_30/official/pr_anomalys.npy",
+          "sha256": "b5724f0117d304a5d74af0abe5b9cf345e0d06f75860b7222ac52814c8948460",
+          "bytes": 460
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_30/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        }
+      }
+    },
+    {
+      "reference_id": "bottle__080",
+      "category": "bottle",
+      "relative_path": "bottle/train/good/080.png",
+      "rows": 83,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/bottle__080/pr_anomalys.npy",
+          "sha256": "772a25e9585e8c68e7f4477209c33861715da900b2dea800ba592fff3c3455ae",
+          "bytes": 460
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/bottle__080/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        }
+      }
+    },
+    {
+      "reference_id": "bottle__046",
+      "category": "bottle",
+      "relative_path": "bottle/train/good/046.png",
+      "rows": 83,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/bottle__046/pr_anomalys.npy",
+          "sha256": "3c0ad6b940bd7976eaae6a44507b69274ded487114ce27c8e7adf712d3e8e2d1",
+          "bytes": 460
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/bottle__046/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        }
+      }
+    },
+    {
+      "reference_id": "bottle__200",
+      "category": "bottle",
+      "relative_path": "bottle/train/good/200.png",
+      "rows": 83,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/bottle__200/pr_anomalys.npy",
+          "sha256": "504b085c1ec04960ba233f2d596f730cf607063fbafccd056ac4e8b18ebbfa48",
+          "bytes": 460
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/bottle__200/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        }
+      }
+    },
+    {
+      "reference_id": "bottle__068",
+      "category": "bottle",
+      "relative_path": "bottle/train/good/068.png",
+      "rows": 83,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/bottle__068/pr_anomalys.npy",
+          "sha256": "8edb905bbbf4e95132fe3640fc95b02d690ab1f18fa3021a8dadaeecf80e211b",
+          "bytes": 460
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/bottle__068/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        }
+      }
+    },
+    {
+      "reference_id": "bottle__044",
+      "category": "bottle",
+      "relative_path": "bottle/train/good/044.png",
+      "rows": 83,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/bottle__044/pr_anomalys.npy",
+          "sha256": "405af7691a092f97022451f5b2eefbbf62b5639858dea62015083652193e3806",
+          "bytes": 460
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/bottle__044/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        }
+      }
+    },
+    {
+      "reference_id": "bottle__000",
+      "category": "bottle",
+      "relative_path": "bottle/train/good/000.png",
+      "rows": 83,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/bottle__000/pr_anomalys.npy",
+          "sha256": "aa894cf7dea5b79de1dfdc8ae81a5a70ca12e4cfc25a6d31ba7d7fe23aba1d7f",
+          "bytes": 460
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/bottle__000/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        }
+      }
+    },
+    {
+      "reference_id": "grid__065",
+      "category": "grid",
+      "relative_path": "grid/train/good/065.png",
+      "rows": 78,
+      "provenance": "baseline_reuse_no_copy",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_10/official/pr_anomalys.npy",
+          "sha256": "af4ba481a098dd488a768c549774d7be844d3a11b21290b5e74c47a6442ac400",
+          "bytes": 440
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_10/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        }
+      }
+    },
+    {
+      "reference_id": "grid__045",
+      "category": "grid",
+      "relative_path": "grid/train/good/045.png",
+      "rows": 78,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/grid__045/pr_anomalys.npy",
+          "sha256": "8acd5ef13ebec4574b74f7ddbb78e7e376d9bd537abc2cbc6f7629ffd5866e9b",
+          "bytes": 440
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/grid__045/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        }
+      }
+    },
+    {
+      "reference_id": "grid__107",
+      "category": "grid",
+      "relative_path": "grid/train/good/107.png",
+      "rows": 78,
+      "provenance": "baseline_reuse_no_copy",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_20/official/pr_anomalys.npy",
+          "sha256": "cdc17ed36cf8006a389fbc3a411d1179515806a73028a3b13a4b47599677cd67",
+          "bytes": 440
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_20/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        }
+      }
+    },
+    {
+      "reference_id": "grid__082",
+      "category": "grid",
+      "relative_path": "grid/train/good/082.png",
+      "rows": 78,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/grid__082/pr_anomalys.npy",
+          "sha256": "dbaa91996dde08415a32480bd58b52e3a429e10fae155e7d5b8c41e3c87f89d0",
+          "bytes": 440
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/grid__082/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        }
+      }
+    },
+    {
+      "reference_id": "grid__069",
+      "category": "grid",
+      "relative_path": "grid/train/good/069.png",
+      "rows": 78,
+      "provenance": "baseline_reuse_no_copy",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_30/official/pr_anomalys.npy",
+          "sha256": "23c6d0693835248ab145df3a6805f46a0bed02ac29177ee71278b6374a6cd5e8",
+          "bytes": 440
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_30/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        }
+      }
+    },
+    {
+      "reference_id": "grid__157",
+      "category": "grid",
+      "relative_path": "grid/train/good/157.png",
+      "rows": 78,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/grid__157/pr_anomalys.npy",
+          "sha256": "f62b84f653e983ad975470c5a6ea656396902d152aba7f61d931fe8eaf17982d",
+          "bytes": 440
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/grid__157/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        }
+      }
+    },
+    {
+      "reference_id": "grid__156",
+      "category": "grid",
+      "relative_path": "grid/train/good/156.png",
+      "rows": 78,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/grid__156/pr_anomalys.npy",
+          "sha256": "6c441da57df234e14c8a7cd866d57059fa28a200cccf94606bbf9fa9b5232684",
+          "bytes": 440
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/grid__156/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        }
+      }
+    },
+    {
+      "reference_id": "grid__079",
+      "category": "grid",
+      "relative_path": "grid/train/good/079.png",
+      "rows": 78,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/grid__079/pr_anomalys.npy",
+          "sha256": "b8bb073c6863a651226f908d6f63dd536926c43f555842b0104006565ba12d33",
+          "bytes": 440
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/grid__079/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        }
+      }
+    },
+    {
+      "reference_id": "grid__255",
+      "category": "grid",
+      "relative_path": "grid/train/good/255.png",
+      "rows": 78,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/grid__255/pr_anomalys.npy",
+          "sha256": "b2cb13552197fce9ede8e7944feac3269e6acbb11bb146e0c380674818587445",
+          "bytes": 440
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/grid__255/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        }
+      }
+    },
+    {
+      "reference_id": "grid__055",
+      "category": "grid",
+      "relative_path": "grid/train/good/055.png",
+      "rows": 78,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/grid__055/pr_anomalys.npy",
+          "sha256": "f080318663fca4d5b259cc6b76d42b12a8cf5d0cd402b782441571cf6030b5e9",
+          "bytes": 440
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/grid__055/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        }
+      }
+    },
+    {
+      "reference_id": "grid__253",
+      "category": "grid",
+      "relative_path": "grid/train/good/253.png",
+      "rows": 78,
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/grid__253/pr_anomalys.npy",
+          "sha256": "7684d7cda93f0988742bba45095dfd1f5d119e49c3e4c04e6550f222917a360b",
+          "bytes": 440
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/grid__253/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        }
+      }
+    }
+  ],
+  "output_rows": {
+    "image_scores.csv": 3210,
+    "single_reference_scores.csv": 3371
+  },
+  "output_files": {
+    "image_scores.csv": {
+      "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-full-v1/data/image_scores.csv",
+      "sha256": "9ad0b729121370d4c76319d134556481cec1b291ae9eb2bca2dec8ee4939d166",
+      "bytes": 522110
+    },
+    "single_reference_scores.csv": {
+      "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-full-v1/data/single_reference_scores.csv",
+      "sha256": "07265b2dc7c16e15c4ee8036b495cb02bac9d67a7e3aea014435029595df8052",
+      "bytes": 282766
+    }
+  },
+  "scope": "full",
+  "network_model_inference_performed": false,
+  "accepted_sample_exact_match": true,
+  "top_statistics_monotone": true,
+  "max_abs_metric_delta_pp": 1.1102230246251565e-14
+}
