@@ -1,0 +1,15 @@
+{
+  "input": "E:\\Codex\\2026-10-07\\d\\outputs\\AdaptCLIP_A\u5b8c\u6574\u8bca\u65ad\\diagnosis\\data\\image_scores.csv",
+  "input_sha256": "9ad0b729121370d4c76319d134556481cec1b291ae9eb2bca2dec8ee4939d166",
+  "script_sha256": "31e41a56eb5a9c779da29757965b277ee506d88ab75992aaa37076f5416c076f",
+  "groups": 30,
+  "methods": [
+    "original_score",
+    "map_max",
+    "top_0p1_mean",
+    "top_0p5_mean",
+    "top_1_mean"
+  ],
+  "metric": "threshold-ordered trapezoidal AUPR; ties grouped; sample SD",
+  "scope": "Development comparison; input validation does not prove source provenance"
+}
