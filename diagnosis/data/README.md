@@ -34,4 +34,4 @@ export LC_ALL=C OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
   --out "$X/data" --main-commit bfba8aeff2a212726791d8e998883a5cfbb8df66
 ```
 
-A 读取整图表比较评分方式；B 读取两张表与参考槽位，分析排序和分歧。C 到此暂停，不覆盖已有预测、不新增推理。
+A 读取整图表比较评分方式；B 读取两张表与参考槽位，分析排序和分歧。后续按需补充的证据单独保存在 [六组整图融合分量](components.md) 和 [B 案例索引](../cases/README.md)，不覆盖这里的完整小表和已有预测。
