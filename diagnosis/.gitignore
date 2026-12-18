@@ -1,0 +1,12 @@
+# Keep the repository-wide results exclusion except for small B deliverables.
+!/results/
+/results/*
+!/results/B_findings.md
+!/results/B_metric_checks.csv
+!/results/B_run.json
+!/results/pair_changes.csv
+!/results/reference_disagreement.csv
+!/results/disagreement_summary.csv
+!/results/disagreement.svg
+!/results/case_requests.csv
+pair_details.csv
