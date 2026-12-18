@@ -1,8 +1,8 @@
-# C 组服务器样例：字段说明与交接
+# C 组服务器导出：字段说明与交接
 
-本次仅导出 **screw 的 0-shot 与 4-shot / seed 10**，不重新推理、不改变基线、不对热图改分方案选参。样例提交至 C 独立分支；**等待 A、B 在 PR 中确认字段、顺序、单位与原指标后再生成三类完整表**。A 未提出分支中间分数需求、B 未给案例清单时，不补算分支也不提取图片。
+首批样例使用 **screw 的 0-shot 与 4-shot / seed 10**。收到 A、B 验收确认后，已按相同字段和算法在服务器导出[三个类别的完整小表](data/README.md)。不重新推理，不改动基线，不用目标标签选择汇总或融合参数；未补跑分支中间分数。
 
-## 输出
+## 已验收的样例
 
 | 文件 | 行数（不含表头） | 顺序 |
 | --- | ---: | --- |
@@ -20,7 +20,7 @@
 - **单参考表**：`reference_id` 形如 `screw__137`、带类别；`reference_relative_path` 是相对于数据根目录的参考图路径；`score` 是该参考单独推理所得的整图分数。每个参考与测试图组合只写一次。原多参考组到槽位的对应关系使用 [PR #5 参考位置表](../fusion_inputs/records/reference_positions.csv)，重复槽位仍保留；单参考分数不是原 k-shot 分数。
 - 两个 CSV 内的所有分数为 **0–1**，不是百分数；`checks.json` 中 `recomputed`、`published` 也为 0–1，`delta_pp` 是百分点。核验使用 `main` 的统一 AUROC／梯形 AUPR 实现，只读取标签核对原整图指标，不用标签选择汇总方案。
 
-## 服务器复跑命令
+## 样例复跑命令
 
 输入冻结在 `/home/sc/adaptclip-reproduction` 下：`data/mvtec`、`results/v1`、`fusion-stage/v1`、`unified-evaluation/all_30_v2`。本次输出在 `diagnosis-stage/c-sample-v1/sample`；大型数组不出服务器，提交中只包含脚本、小表和校验。
 
