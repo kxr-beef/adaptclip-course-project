@@ -1,0 +1,262 @@
+{
+  "passed": true,
+  "schema": "adaptclip-diagnosis-v1",
+  "source_main_commit": "d6491b32c0296c210c929e9355be49a5e7f45ec3",
+  "exporter_sha256": "4932c4b55ab7cb9b3655663121586e50efcf5ea2bc7e4dc5a95bae94d202bbe1",
+  "command_argv": [
+    "/home/sc/adaptclip-reproduction/unified-evaluation/env/bin/python",
+    "/home/sc/adaptclip-reproduction/diagnosis-stage/c-sample-v1/code/export_inputs.py",
+    "--server",
+    "/home/sc/adaptclip-reproduction",
+    "--adapter-dir",
+    "/home/sc/adaptclip-reproduction/unified-evaluation/tools/v2",
+    "--evaluator",
+    "/home/sc/adaptclip-reproduction/unified-evaluation/tools/v2/main_evaluate.py",
+    "--out",
+    "/home/sc/adaptclip-reproduction/diagnosis-stage/c-sample-v1/sample",
+    "--main-commit",
+    "d6491b32c0296c210c929e9355be49a5e7f45ec3"
+  ],
+  "cwd": "/home/sc/adaptclip-reproduction",
+  "python": "3.10.22",
+  "numpy": "1.26.4",
+  "evaluator": {
+    "path": "/home/sc/adaptclip-reproduction/unified-evaluation/tools/v2/main_evaluate.py",
+    "sha256": "e31e89e30bd9aa2b9ba8e87aeb43b2796f896019ced862033fae0f3a2dd0b4a8",
+    "bytes": 7953
+  },
+  "meta": {
+    "path": "/home/sc/adaptclip-reproduction/data/mvtec/meta.json",
+    "sha256": "05f8d57da8c147d1183e9dab005922f6960c22be567602ce10afdbb59698e322",
+    "bytes": 262046
+  },
+  "published_unified_csv": {
+    "path": "/home/sc/adaptclip-reproduction/unified-evaluation/all_30_v2/per_group.csv",
+    "sha256": "5b923c1abd02dff3e29333e44747a68badc7b11bf99053e0643be807eda3ff54",
+    "bytes": 16775
+  },
+  "pr5_reference_plan": {
+    "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/records/reference_plan.json",
+    "sha256": "b08623bd0f0744193b1707806fe35a6d429e9131d503b8926cc6f5328fdc3adc",
+    "bytes": 21344
+  },
+  "pr5_prediction_manifest": {
+    "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/records/distributions/prediction_manifest.json",
+    "sha256": "3d3fc3fb455fc66f691d944a79c5928325bc86e50e91b5fe1b8574278671aefd",
+    "bytes": 97108
+  },
+  "pr5_query_order": {
+    "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/query_order/screw.json",
+    "sha256": "621e9dfbfe7a00f43423734b6af4a999bfa8433dafa2d579ce87a28c99f1c9bd",
+    "bytes": 12526
+  },
+  "query_count": 160,
+  "normal": 41,
+  "anomalous": 119,
+  "id_and_path_unique": true,
+  "labels_and_order_checked": true,
+  "scores_finite_and_in_unit_interval": true,
+  "csv_round_trip_checked": true,
+  "top_pixel_counts": {
+    "top_0p1_mean": 269,
+    "top_0p5_mean": 1342,
+    "top_1_mean": 2684
+  },
+  "metric_abs_tolerance_0_to_1": 1e-12,
+  "baseline_groups": [
+    {
+      "category": "screw",
+      "shot": 0,
+      "seed": 10,
+      "rows": 160,
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.8585775773724124,
+          "published": 0.8585775773724122,
+          "delta_pp": 1.1102230246251565e-14
+        },
+        "I-AUPR": {
+          "recomputed": 0.9383893408989832,
+          "published": 0.9383893408989832,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official/pr_anomalys.npy",
+          "sha256": "3929ce4aa706393eaa8994027239f19161028c8fa49a5e70a1bf112116cb562b",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official/pr_masks.npy",
+          "sha256": "7d395fb839f84c7097a8aef75179687133b7b6055b71f1dd1a8345c64b856041",
+          "bytes": 171727488
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/run.json",
+          "sha256": "89a75180cfc854b9d68d0cb67fac41c3c9471cd75e819b22d1ca12394d9befc1",
+          "bytes": 1501
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/references.json",
+          "sha256": "64b74c42f7010a99957718644d5898c38349c7cffac5e3be0f688e368ca5a2aa",
+          "bytes": 46
+        }
+      }
+    },
+    {
+      "category": "screw",
+      "shot": 4,
+      "seed": 10,
+      "rows": 160,
+      "metrics_0_to_1": {
+        "I-AUROC": {
+          "recomputed": 0.8425906948145112,
+          "published": 0.8425906948145112,
+          "delta_pp": 0.0
+        },
+        "I-AUPR": {
+          "recomputed": 0.9338110804195867,
+          "published": 0.9338110804195867,
+          "delta_pp": 0.0
+        }
+      },
+      "inputs": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official/pr_anomalys.npy",
+          "sha256": "fca79f80d9c690d59d2fb200d915705edab7e36886676765b9e6b2f466e184da",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official/pr_masks.npy",
+          "sha256": "9a83014d8af550d746ae8f52bac3b0ba3afd226e2cc18d70a8190b5cf58036c1",
+          "bytes": 171727488
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/run.json",
+          "sha256": "573602118def86be98669e40cc59c549d21929457a0ff817dd832a6bab833e01",
+          "bytes": 1501
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/references.json",
+          "sha256": "11675791c5e5a8b4df5e4c53fc597c5658b4e40a726f0c8b087ab53a60171ff7",
+          "bytes": 176
+        }
+      }
+    }
+  ],
+  "ordered_reference_slots": [
+    "screw__137",
+    "screw__125",
+    "screw__292",
+    "screw__207"
+  ],
+  "single_reference_inputs": [
+    {
+      "reference_id": "screw__137",
+      "relative_path": "screw/train/good/137.png",
+      "provenance": "baseline_reuse_no_copy",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10/official/pr_anomalys.npy",
+          "sha256": "2f418dadc586fb50a68f77a522b6de471626a1b2813c7419b304e5f44558ab3f",
+          "bytes": 768
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        }
+      }
+    },
+    {
+      "reference_id": "screw__125",
+      "relative_path": "screw/train/good/125.png",
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/screw__125/pr_anomalys.npy",
+          "sha256": "a9549be98a9d0da4b1ad71d935cad28c2066181936eaa00e31fb8ba4e2698425",
+          "bytes": 768
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/screw__125/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        }
+      }
+    },
+    {
+      "reference_id": "screw__292",
+      "relative_path": "screw/train/good/292.png",
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/screw__292/pr_anomalys.npy",
+          "sha256": "8059a14c955159f01b7f2f824bdb17bd68b0fc6c1479d025f8fa6cda79a58c6c",
+          "bytes": 768
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/screw__292/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        }
+      }
+    },
+    {
+      "reference_id": "screw__207",
+      "relative_path": "screw/train/good/207.png",
+      "provenance": "explicit_single_reference",
+      "inputs": {
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/screw__207/pr_anomalys.npy",
+          "sha256": "9bd4089c787ccdc2f265753b87e1a473a3d5a54b27fc18c413e0504dc5066d59",
+          "bytes": 768
+        },
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/fusion-stage/v1/single/screw__207/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        }
+      }
+    }
+  ],
+  "output_rows": {
+    "image_scores.csv": 320,
+    "single_reference_scores.csv": 640
+  },
+  "output_files": {
+    "image_scores.csv": {
+      "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-sample-v1/sample/image_scores.csv",
+      "sha256": "732543b0b0a3fb250697089214298f095806446d47c50869438d5cae18b368f4",
+      "bytes": 52337
+    },
+    "single_reference_scores.csv": {
+      "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-sample-v1/sample/single_reference_scores.csv",
+      "sha256": "0ab7d7d11123420cd3e09b551516f656507c13a6800be347710569b4782824d7",
+      "bytes": 54248
+    }
+  },
+  "network_model_inference_performed": false,
+  "full_export_gate": "Hold until A and B confirm the sample."
+}
