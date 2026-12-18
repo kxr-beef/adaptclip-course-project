@@ -1,0 +1,2 @@
+category,shot,seed,pairs,improved,degraded,unchanged,half_up,half_down,gain_credit,loss_credit,delta_pp,identity_error_pp
+screw,4,10,4879,556,634,3689,0,0,556.0,634.0,-1.598688255790121,-1.2656542480726785e-14

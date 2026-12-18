@@ -1,0 +1,23 @@
+{
+  "mode": "sample",
+  "command": "python3 diagnosis/analyze_reference.py sample --out diagnosis/B_sample",
+  "version": "bfba8aeff2a212726791d8e998883a5cfbb8df66",
+  "tolerance_pp": 1e-06,
+  "shortfalls": {
+    "screw": []
+  },
+  "case_count": 6,
+  "image_rows": 160,
+  "few_groups": 1,
+  "sha256": {
+    "server_baselines/run/per_group.csv": "779a56e14cbe4a8146a3ab20f7781be9b1015424fdf27ddd31dce7bb07a39f0d",
+    "fusion_inputs/records/reference_positions.csv": "350e15fac94b06533d86aeb9f3fcab7483e839efa6a38162382f20cb1e5dbd76",
+    "fusion_inputs/records/distributions/group_reference_disagreement.json": "511931a6270e5223a20a2058f3566525e4c4456a252d0a0fc35b77dc934f40bb",
+    "diagnosis/analyze_reference.py": "f193027e4842b816c1b26c3171f1a9628f9620165a1c627231921598bed1bfd1",
+    "diagnosis/sample/image_scores.csv": "732543b0b0a3fb250697089214298f095806446d47c50869438d5cae18b368f4",
+    "diagnosis/sample/single_reference_scores.csv": "0ab7d7d11123420cd3e09b551516f656507c13a6800be347710569b4782824d7",
+    "server_baselines/provenance/meta.json": "05f8d57da8c147d1183e9dab005922f6960c22be567602ce10afdbb59698e322",
+    "fusion_inputs/query_order/screw.json": "621e9dfbfe7a00f43423734b6af4a999bfa8433dafa2d579ce87a28c99f1c9bd",
+    "diagnosis/sample/checks.json": "6432614a50ba3e5422ec5088cf89498baf2f528794db894eb5c8d07629e4fad0"
+  }
+}
