@@ -1,0 +1,234 @@
+{
+  "passed": true,
+  "case_count": 14,
+  "source_main_commit": "101fa97a85488a6173c0ddd8627e86ca0f3a0d15",
+  "exporter": {
+    "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-components-v1/code/export_cases.py",
+    "sha256": "fd81bdfce84172b8c529e1b5b6029df4cba594cab634221da98ba4b493bf80ab",
+    "bytes": 7386
+  },
+  "requests": {
+    "path": "code/case_requests.csv",
+    "sha256": "612659f7c9bd39deeff5be3ed6e2c38504308542852afd49cbdc1f20d8ffa157",
+    "bytes": 2439
+  },
+  "data_meta": {
+    "path": "/home/sc/adaptclip-reproduction/data/mvtec/meta.json",
+    "sha256": "05f8d57da8c147d1183e9dab005922f6960c22be567602ce10afdbb59698e322",
+    "bytes": 262046
+  },
+  "baseline_sources": {
+    "bottle": {
+      "0": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/official/gt_anomalys.npy",
+          "sha256": "16302c0203cd82704e641accc3a95c40d0495e66c88eb98994b91fe6ce6bb490",
+          "bytes": 460
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/official/pr_anomalys.npy",
+          "sha256": "cb82205cefa0ef35ca2814112ca5baae0b1b03921131012cfb8bc0ae48142976",
+          "bytes": 460
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/official/pr_masks.npy",
+          "sha256": "0a6ce80f700b61c57eed99babf3771d7ac67e436e702c934cbcdc4342e25c5f2",
+          "bytes": 89083696
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/run.json",
+          "sha256": "02c3e5d9ab33af4e5ed76052b7c5e669899a9e57134aa43a3bdaf13cf8cecee0",
+          "bytes": 1505
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/references.json",
+          "sha256": "64b74c42f7010a99957718644d5898c38349c7cffac5e3be0f688e368ca5a2aa",
+          "bytes": 46
+        }
+      },
+      "4": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_10/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_10/official/gt_anomalys.npy",
+          "sha256": "16302c0203cd82704e641accc3a95c40d0495e66c88eb98994b91fe6ce6bb490",
+          "bytes": 460
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_10/official/pr_anomalys.npy",
+          "sha256": "c9dd063ca7e46fed250c2a8040785f2a0792ae7920ded9002e442745acc197c4",
+          "bytes": 460
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_10/official/pr_masks.npy",
+          "sha256": "52fce370afc25ced1f9b5ea2d0ffbcb8d799b57c82414da46e826d5daaee0e6d",
+          "bytes": 89083696
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_10/run.json",
+          "sha256": "4a8b6530d211e32308326d07361bba5f3ea2e9f2764051cfa3663f06f79cc514",
+          "bytes": 1505
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_10/references.json",
+          "sha256": "7f5d4e82e4b4075b19aadd1e1fce81a6c649c87a189aaa473ab258c34de2a405",
+          "bytes": 180
+        }
+      }
+    },
+    "grid": {
+      "0": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/official/gt_anomalys.npy",
+          "sha256": "e671695d1377a7f8de72f599cf8d20e67edbdec60833a710b529b0fdb227dd62",
+          "bytes": 440
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/official/pr_anomalys.npy",
+          "sha256": "bd3d6b7a07dfcf662210c5ef943a30acef555875099e6bf20eaa3b36bb9a5784",
+          "bytes": 440
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/official/pr_masks.npy",
+          "sha256": "4ebf27bc23f1c56d841b67c617b72c84b2b998a8ef5653d8c128b9cf68a54198",
+          "bytes": 83717216
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/run.json",
+          "sha256": "395c5329ed1d57dcc53835532a3d3f00e754d9e643c727951f4d3fee101e47c1",
+          "bytes": 1497
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/references.json",
+          "sha256": "64b74c42f7010a99957718644d5898c38349c7cffac5e3be0f688e368ca5a2aa",
+          "bytes": 46
+        }
+      },
+      "4": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_10/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_10/official/gt_anomalys.npy",
+          "sha256": "e671695d1377a7f8de72f599cf8d20e67edbdec60833a710b529b0fdb227dd62",
+          "bytes": 440
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_10/official/pr_anomalys.npy",
+          "sha256": "4e0aa4f615e54af0b5a61a61b96e238a1ae9a10e38369b544a901f5860bbaa05",
+          "bytes": 440
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_10/official/pr_masks.npy",
+          "sha256": "ddd8cd467d16e9855b629256ea45996df0a0eddf3b7ea9710d0eb9f0a0a86a93",
+          "bytes": 83717216
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_10/run.json",
+          "sha256": "ca7b7f585e39ca44ebf71034da33af89b807224c31331d0d69ce0a5a3fbc9b22",
+          "bytes": 1497
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_10/references.json",
+          "sha256": "bdbbff8244dbb83a3fd84ef1dfee879aae404d7272c96173920d6eeb771053d2",
+          "bytes": 172
+        }
+      }
+    },
+    "screw": {
+      "0": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official/pr_anomalys.npy",
+          "sha256": "3929ce4aa706393eaa8994027239f19161028c8fa49a5e70a1bf112116cb562b",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official/pr_masks.npy",
+          "sha256": "7d395fb839f84c7097a8aef75179687133b7b6055b71f1dd1a8345c64b856041",
+          "bytes": 171727488
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/run.json",
+          "sha256": "89a75180cfc854b9d68d0cb67fac41c3c9471cd75e819b22d1ca12394d9befc1",
+          "bytes": 1501
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/references.json",
+          "sha256": "64b74c42f7010a99957718644d5898c38349c7cffac5e3be0f688e368ca5a2aa",
+          "bytes": 46
+        }
+      },
+      "4": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official/pr_anomalys.npy",
+          "sha256": "fca79f80d9c690d59d2fb200d915705edab7e36886676765b9e6b2f466e184da",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official/pr_masks.npy",
+          "sha256": "9a83014d8af550d746ae8f52bac3b0ba3afd226e2cc18d70a8190b5cf58036c1",
+          "bytes": 171727488
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/run.json",
+          "sha256": "573602118def86be98669e40cc59c549d21929457a0ff817dd832a6bab833e01",
+          "bytes": 1501
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/references.json",
+          "sha256": "11675791c5e5a8b4df5e4c53fc597c5658b4e40a726f0c8b087ab53a60171ff7",
+          "bytes": 176
+        }
+      }
+    }
+  },
+  "query_ids_scores_labels_and_order_verified": true,
+  "target_inference_performed": false,
+  "color_scale": {
+    "vmin": 0,
+    "vmax": 0.8912720680236816,
+    "cmap": "magma",
+    "normalization": "one shared linear scale for all panels"
+  },
+  "manifest": {
+    "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-components-v1/cases-private/manifest.csv",
+    "sha256": "58276d8b5b5f237c3f30a2b37eef4d303fe6acba5e8026da5813c2e769270f17",
+    "bytes": 15692
+  },
+  "assets": "Not published; restricted to the team."
+}

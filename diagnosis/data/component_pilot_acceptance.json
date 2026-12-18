@@ -1,0 +1,137 @@
+{
+  "passed": true,
+  "provenance": {
+    "exporter": {
+      "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-components-v1/code/export_components.py",
+      "sha256": "45b9968a94c64c04df39a28746573e76461467d33bb472a2b6b70d081d0827b4",
+      "bytes": 12865
+    },
+    "export_helpers": {
+      "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-components-v1/code/export_inputs.py",
+      "sha256": "46303793b3b19691104fa09b3aa9a5bc75f7d5f435cd655717f624ed43165a7d",
+      "bytes": 18515
+    },
+    "source_main_commit": "101fa97a85488a6173c0ddd8627e86ca0f3a0d15",
+    "frozen_inference_versions": {
+      "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+      "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+      "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+      "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+      "meta_sha256": "05f8d57da8c147d1183e9dab005922f6960c22be567602ce10afdbb59698e322"
+    },
+    "official_test": {
+      "path": "/home/sc/adaptclip-reproduction/AdaptCLIP/test.py",
+      "sha256": "38db93f811f860749f3fca105f6da9a77f8aa14e6ccc63c8179d097a5437d210",
+      "bytes": 18696
+    },
+    "argv": [
+      "/home/sc/adaptclip-reproduction/env/bin/python",
+      "/home/sc/adaptclip-reproduction/diagnosis-stage/c-components-v1/code/export_components.py",
+      "--project",
+      "/home/sc/adaptclip-reproduction/AdaptCLIP",
+      "--data",
+      "/home/sc/adaptclip-reproduction/data/mvtec",
+      "--baseline",
+      "/home/sc/adaptclip-reproduction/results/v1",
+      "--out",
+      "/home/sc/adaptclip-reproduction/diagnosis-stage/c-components-v1",
+      "--source-main",
+      "101fa97a85488a6173c0ddd8627e86ca0f3a0d15",
+      "--scope",
+      "pilot"
+    ],
+    "device": "NVIDIA GeForce RTX 3090",
+    "torch": "2.7.1+cu118",
+    "image_size": 518,
+    "feature_layers": [
+      6,
+      12,
+      18,
+      24
+    ],
+    "DPAM_layer": 20,
+    "pq_context": true,
+    "sigma": 4,
+    "batch_size": 1,
+    "fusion_type": "average_mean",
+    "formula": "H((visual_score+textual_score+pq_score)/3,map_max), H(a,b)=2/(1/a+1/b)",
+    "abs_tolerance_0_to_1": 2e-06,
+    "target_labels_used_for_tuning": false
+  },
+  "rows": 160,
+  "groups": [
+    {
+      "passed": true,
+      "category": "screw",
+      "shot": 4,
+      "seed": 10,
+      "rows": 160,
+      "reference_relative_paths": [
+        "screw/train/good/137.png",
+        "screw/train/good/125.png",
+        "screw/train/good/292.png",
+        "screw/train/good/207.png"
+      ],
+      "hook_before_line": 315,
+      "baseline_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official/pr_anomalys.npy",
+          "sha256": "fca79f80d9c690d59d2fb200d915705edab7e36886676765b9e6b2f466e184da",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official/pr_masks.npy",
+          "sha256": "9a83014d8af550d746ae8f52bac3b0ba3afd226e2cc18d70a8190b5cf58036c1",
+          "bytes": 171727488
+        },
+        "run": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/run.json",
+          "sha256": "573602118def86be98669e40cc59c549d21929457a0ff817dd832a6bab833e01",
+          "bytes": 1501
+        },
+        "references": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/references.json",
+          "sha256": "11675791c5e5a8b4df5e4c53fc597c5658b4e40a726f0c8b087ab53a60171ff7",
+          "bytes": 176
+        },
+        "prompt_order": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official/mvtec_10seed_4shot_test_prompts.txt",
+          "sha256": "9bace128500f9c94f3b9551d9b281609c5e07d2f93a6fa8a63c85b7f88b67d8d",
+          "bytes": 100
+        }
+      },
+      "replay_prompt_order": {
+        "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-components-v1/screw_4shot_seed10/mvtec_10seed_4shot_test_prompts.txt",
+        "sha256": "9bace128500f9c94f3b9551d9b281609c5e07d2f93a6fa8a63c85b7f88b67d8d",
+        "bytes": 100
+      },
+      "output": {
+        "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-components-v1/screw_4shot_seed10/component_scores.csv",
+        "sha256": "c9c8eadaa04ba5dfb97cddca43ed9990db03d08f3bf38a06f38d04063f9b39a8",
+        "bytes": 29178
+      },
+      "max_abs_float64_formula_vs_final": 3.4667612169858586e-08,
+      "max_abs_official_float32_formula_vs_final": 2.9802322387695312e-08,
+      "official_formula_bitwise_equal": false,
+      "max_abs_replay_final_vs_baseline": 0.0,
+      "final_bitwise_equal": true,
+      "max_abs_replay_map_max_vs_baseline": 0.0,
+      "map_max_bitwise_equal": true,
+      "max_abs_replay_heatmaps_vs_baseline": 0.0,
+      "heatmaps_bitwise_equal": true,
+      "labels_and_query_order_verified": true,
+      "wall_seconds": 27.82480593211949
+    }
+  ],
+  "elapsed_seconds": 28.01862563099712
+}
