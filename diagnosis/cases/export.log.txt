@@ -1,3 +1,25 @@
 14 cases saved on server; common display scale 0 to 0.8912720680236816
-59a3452b8df29e3b0903b3cb85fd9039b118a7516b829a6804195d0eaf6992a4  cases-private.tar.gz
-CASES_OK
+	Command being timed: "/home/sc/adaptclip-reproduction/env/bin/python -B code/export_cases.py --server /home/sc/adaptclip-reproduction --requests code/case_requests.csv --out /home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private --source-main aa8c557de6e04412ebadb926e01908e0e5f071f3"
+	User time (seconds): 4.11
+	System time (seconds): 0.10
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.23
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 236568
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 62008
+	Voluntary context switches: 2
+	Involuntary context switches: 21
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 79944
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+25e3171828bf2c4e705d3b71f6511f53db561540add4244a5ae27ca506d4a3b7  cases-private.tar.gz

@@ -1,11 +1,23 @@
 {
   "passed": true,
   "case_count": 14,
-  "source_main_commit": "101fa97a85488a6173c0ddd8627e86ca0f3a0d15",
+  "source_main_commit": "aa8c557de6e04412ebadb926e01908e0e5f071f3",
+  "command_argv": [
+    "/home/sc/adaptclip-reproduction/env/bin/python",
+    "code/export_cases.py",
+    "--server",
+    "/home/sc/adaptclip-reproduction",
+    "--requests",
+    "code/case_requests.csv",
+    "--out",
+    "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private",
+    "--source-main",
+    "aa8c557de6e04412ebadb926e01908e0e5f071f3"
+  ],
   "exporter": {
-    "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-components-v1/code/export_cases.py",
-    "sha256": "fd81bdfce84172b8c529e1b5b6029df4cba594cab634221da98ba4b493bf80ab",
-    "bytes": 7386
+    "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/code/export_cases.py",
+    "sha256": "1c81fdc5bef183cc8607fd712a3ea1f93e954f50d0cc13bf55742eb884d72d2e",
+    "bytes": 11267
   },
   "requests": {
     "path": "code/case_requests.csv",
@@ -16,6 +28,12 @@
     "path": "/home/sc/adaptclip-reproduction/data/mvtec/meta.json",
     "sha256": "05f8d57da8c147d1183e9dab005922f6960c22be567602ce10afdbb59698e322",
     "bytes": 262046
+  },
+  "versions": {
+    "python": "3.10.22",
+    "numpy": "1.26.2",
+    "pillow": "11.3.0",
+    "matplotlib": "3.9.0"
   },
   "baseline_sources": {
     "bottle": {
@@ -49,6 +67,13 @@
           "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/references.json",
           "sha256": "64b74c42f7010a99957718644d5898c38349c7cffac5e3be0f688e368ca5a2aa",
           "bytes": 46
+        },
+        "versions": {
+          "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+          "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+          "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+          "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+          "meta_sha256": "05f8d57da8c147d1183e9dab005922f6960c22be567602ce10afdbb59698e322"
         }
       },
       "4": {
@@ -81,6 +106,13 @@
           "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_10/references.json",
           "sha256": "7f5d4e82e4b4075b19aadd1e1fce81a6c649c87a189aaa473ab258c34de2a405",
           "bytes": 180
+        },
+        "versions": {
+          "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+          "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+          "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+          "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+          "meta_sha256": "05f8d57da8c147d1183e9dab005922f6960c22be567602ce10afdbb59698e322"
         }
       }
     },
@@ -115,6 +147,13 @@
           "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/references.json",
           "sha256": "64b74c42f7010a99957718644d5898c38349c7cffac5e3be0f688e368ca5a2aa",
           "bytes": 46
+        },
+        "versions": {
+          "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+          "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+          "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+          "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+          "meta_sha256": "05f8d57da8c147d1183e9dab005922f6960c22be567602ce10afdbb59698e322"
         }
       },
       "4": {
@@ -147,6 +186,13 @@
           "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_10/references.json",
           "sha256": "bdbbff8244dbb83a3fd84ef1dfee879aae404d7272c96173920d6eeb771053d2",
           "bytes": 172
+        },
+        "versions": {
+          "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+          "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+          "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+          "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+          "meta_sha256": "05f8d57da8c147d1183e9dab005922f6960c22be567602ce10afdbb59698e322"
         }
       }
     },
@@ -181,6 +227,13 @@
           "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/references.json",
           "sha256": "64b74c42f7010a99957718644d5898c38349c7cffac5e3be0f688e368ca5a2aa",
           "bytes": 46
+        },
+        "versions": {
+          "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+          "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+          "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+          "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+          "meta_sha256": "05f8d57da8c147d1183e9dab005922f6960c22be567602ce10afdbb59698e322"
         }
       },
       "4": {
@@ -213,12 +266,716 @@
           "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/references.json",
           "sha256": "11675791c5e5a8b4df5e4c53fc597c5658b4e40a726f0c8b087ab53a60171ff7",
           "bytes": 176
+        },
+        "versions": {
+          "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+          "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+          "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+          "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+          "meta_sha256": "05f8d57da8c147d1183e9dab005922f6960c22be567602ce10afdbb59698e322"
         }
       }
     }
   },
   "query_ids_scores_labels_and_order_verified": true,
   "target_inference_performed": false,
+  "counts": {
+    "originals": 14,
+    "masks": 14,
+    "heatmap_arrays": 28,
+    "previews": 14,
+    "all_zero_normal_masks": 7,
+    "nonempty_defect_masks": 7
+  },
+  "read_after_write_verified": true,
+  "per_case_assets": [
+    {
+      "query_id": "bottle__good__015",
+      "original_size_wh": [
+        900,
+        900
+      ],
+      "mask_size_wh": [
+        900,
+        900
+      ],
+      "nonzero_mask_pixels": 0,
+      "both_heatmaps_shape": [
+        518,
+        518
+      ],
+      "both_heatmaps_dtype": "float32",
+      "both_heatmaps_equal_source_row": true,
+      "preview_size_wh": [
+        1950,
+        540
+      ],
+      "files": {
+        "original": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/bottle__good__015/original.png",
+          "sha256": "179aecaca86a1964bdc3075782bb36dcd1c7b25266077711a157d2dd565cfffc",
+          "bytes": 535814
+        },
+        "mask": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/bottle__good__015/mask.png",
+          "sha256": "cd2375e20b86b3897bfcc820bbfd268c460699c9d76e96d2f27e6a1633a8cce2",
+          "bytes": 864
+        },
+        "zero_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/bottle__good__015/zero_heatmap.npy",
+          "sha256": "531c98d6e51cf9d1c4d91591146155cc3ed623febff935861414731f3af12199",
+          "bytes": 1073424
+        },
+        "few_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/bottle__good__015/few_heatmap.npy",
+          "sha256": "6c6a1f8c195a5185136ae2ba694942f182a0cf218e6252b9ce116437de61be41",
+          "bytes": 1073424
+        },
+        "comparison": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/bottle__good__015/comparison.png",
+          "sha256": "4b6207f6e434fed2bf8f0633a3dd08c0135a717f75944b6c3b9e597619a67cac",
+          "bytes": 459917
+        }
+      }
+    },
+    {
+      "query_id": "bottle__contamination__013",
+      "original_size_wh": [
+        900,
+        900
+      ],
+      "mask_size_wh": [
+        900,
+        900
+      ],
+      "nonzero_mask_pixels": 41319,
+      "both_heatmaps_shape": [
+        518,
+        518
+      ],
+      "both_heatmaps_dtype": "float32",
+      "both_heatmaps_equal_source_row": true,
+      "preview_size_wh": [
+        1950,
+        540
+      ],
+      "files": {
+        "original": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/bottle__contamination__013/original.png",
+          "sha256": "a8a05f265d400831973ae361c2773d5719f9469cc798bab1ec883274723d3165",
+          "bytes": 541285
+        },
+        "mask": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/bottle__contamination__013/mask.png",
+          "sha256": "e04c4152fd24161cb4e07a5135341f54c1ebc852d090f7fe8d32ef14f4b9159e",
+          "bytes": 1870
+        },
+        "zero_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/bottle__contamination__013/zero_heatmap.npy",
+          "sha256": "e2ba9c0b726886badfe0d8f8a4327f35074cd864007da346efb6ad83f065d4da",
+          "bytes": 1073424
+        },
+        "few_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/bottle__contamination__013/few_heatmap.npy",
+          "sha256": "106a50591f3460c3b70c420ad7136e6ddddf73e7e30e1e8da1fa7dc23c22e69f",
+          "bytes": 1073424
+        },
+        "comparison": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/bottle__contamination__013/comparison.png",
+          "sha256": "096389887401c497342bb2c952980702655ae4127ffcc045cce49628f7904121",
+          "bytes": 478368
+        }
+      }
+    },
+    {
+      "query_id": "grid__good__008",
+      "original_size_wh": [
+        1024,
+        1024
+      ],
+      "mask_size_wh": [
+        1024,
+        1024
+      ],
+      "nonzero_mask_pixels": 0,
+      "both_heatmaps_shape": [
+        518,
+        518
+      ],
+      "both_heatmaps_dtype": "float32",
+      "both_heatmaps_equal_source_row": true,
+      "preview_size_wh": [
+        1950,
+        540
+      ],
+      "files": {
+        "original": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__good__008/original.png",
+          "sha256": "ad894956b58c8e314c6a499034656fe8cf47595124106402f0b28ff6615d6e51",
+          "bytes": 442034
+        },
+        "mask": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__good__008/mask.png",
+          "sha256": "c8b6bb3e837f846489438b47ae42f3960b820a17095ea66df3c5fa00fcd60665",
+          "bytes": 1097
+        },
+        "zero_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__good__008/zero_heatmap.npy",
+          "sha256": "4f81bc244208013c0792b292216991cefc8f8ae5e399483f440bb355fa478041",
+          "bytes": 1073424
+        },
+        "few_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__good__008/few_heatmap.npy",
+          "sha256": "12dad00ed6fb28d4725f0b4f8de8753387361ef8eb7b3a34896c7c5174dba2c4",
+          "bytes": 1073424
+        },
+        "comparison": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__good__008/comparison.png",
+          "sha256": "601d95c0340601a95c475963a6a7455d0afb00da012716bdf5afac6e7306040b",
+          "bytes": 287499
+        }
+      }
+    },
+    {
+      "query_id": "grid__good__018",
+      "original_size_wh": [
+        1024,
+        1024
+      ],
+      "mask_size_wh": [
+        1024,
+        1024
+      ],
+      "nonzero_mask_pixels": 0,
+      "both_heatmaps_shape": [
+        518,
+        518
+      ],
+      "both_heatmaps_dtype": "float32",
+      "both_heatmaps_equal_source_row": true,
+      "preview_size_wh": [
+        1950,
+        540
+      ],
+      "files": {
+        "original": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__good__018/original.png",
+          "sha256": "4435fb5b88868adb2236571bdb06c3a1c61be28894bf912994f5e1a31d113c06",
+          "bytes": 471487
+        },
+        "mask": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__good__018/mask.png",
+          "sha256": "c8b6bb3e837f846489438b47ae42f3960b820a17095ea66df3c5fa00fcd60665",
+          "bytes": 1097
+        },
+        "zero_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__good__018/zero_heatmap.npy",
+          "sha256": "2138bd8d7ed27d50fd9eee31bac7dd8abbd1047daf1b6fc297eae83ac8747899",
+          "bytes": 1073424
+        },
+        "few_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__good__018/few_heatmap.npy",
+          "sha256": "0514cecd1ecab6c55618b155d8468238ab8a6f0c3d591cc889bdba87061e51fb",
+          "bytes": 1073424
+        },
+        "comparison": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__good__018/comparison.png",
+          "sha256": "bb4e1d33843660af7c8ce448a3aec779c5002c70d7f5418595efc15364704941",
+          "bytes": 299531
+        }
+      }
+    },
+    {
+      "query_id": "grid__good__002",
+      "original_size_wh": [
+        1024,
+        1024
+      ],
+      "mask_size_wh": [
+        1024,
+        1024
+      ],
+      "nonzero_mask_pixels": 0,
+      "both_heatmaps_shape": [
+        518,
+        518
+      ],
+      "both_heatmaps_dtype": "float32",
+      "both_heatmaps_equal_source_row": true,
+      "preview_size_wh": [
+        1950,
+        540
+      ],
+      "files": {
+        "original": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__good__002/original.png",
+          "sha256": "c82787d6c5eae2eb7178ab40d4256de834d9eebd16125aac927c4d49d466fc60",
+          "bytes": 439449
+        },
+        "mask": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__good__002/mask.png",
+          "sha256": "c8b6bb3e837f846489438b47ae42f3960b820a17095ea66df3c5fa00fcd60665",
+          "bytes": 1097
+        },
+        "zero_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__good__002/zero_heatmap.npy",
+          "sha256": "be144846487f662304edc05e9717614c9ac4bbd63aa172c7f707c22f3b88314a",
+          "bytes": 1073424
+        },
+        "few_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__good__002/few_heatmap.npy",
+          "sha256": "51a76461dd42d0e8fcbf111ac53b97760c68910f22e1a94bf938bf8b8e12b900",
+          "bytes": 1073424
+        },
+        "comparison": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__good__002/comparison.png",
+          "sha256": "33919f714b9ac428cae740cd375cd9e084d36ad28d468166fb16aeb900df35d6",
+          "bytes": 268370
+        }
+      }
+    },
+    {
+      "query_id": "grid__glue__008",
+      "original_size_wh": [
+        1024,
+        1024
+      ],
+      "mask_size_wh": [
+        1024,
+        1024
+      ],
+      "nonzero_mask_pixels": 2384,
+      "both_heatmaps_shape": [
+        518,
+        518
+      ],
+      "both_heatmaps_dtype": "float32",
+      "both_heatmaps_equal_source_row": true,
+      "preview_size_wh": [
+        1950,
+        540
+      ],
+      "files": {
+        "original": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__glue__008/original.png",
+          "sha256": "f38f3c95343197328df609d0fa54c93417cb6882fb7c48e674007fd561678383",
+          "bytes": 455836
+        },
+        "mask": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__glue__008/mask.png",
+          "sha256": "dbc7300f218e44312d8523763ee6ada45ab3464ec28dfada2cf79545ca92b65c",
+          "bytes": 1377
+        },
+        "zero_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__glue__008/zero_heatmap.npy",
+          "sha256": "455a7d183a0e3bb38bd292475e2e24d5e9f5774ec7c7742e95bd1f6f5e52b7d2",
+          "bytes": 1073424
+        },
+        "few_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__glue__008/few_heatmap.npy",
+          "sha256": "cecaa4128bce51db9d6746bddcce7a1177ea14971548ff792fbd8130a8ee1e6d",
+          "bytes": 1073424
+        },
+        "comparison": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__glue__008/comparison.png",
+          "sha256": "589aba46918b2d5fcf369b689d7491af02351634ed07c2e6ed1e19326b92401d",
+          "bytes": 285609
+        }
+      }
+    },
+    {
+      "query_id": "grid__thread__009",
+      "original_size_wh": [
+        1024,
+        1024
+      ],
+      "mask_size_wh": [
+        1024,
+        1024
+      ],
+      "nonzero_mask_pixels": 16580,
+      "both_heatmaps_shape": [
+        518,
+        518
+      ],
+      "both_heatmaps_dtype": "float32",
+      "both_heatmaps_equal_source_row": true,
+      "preview_size_wh": [
+        1950,
+        540
+      ],
+      "files": {
+        "original": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__thread__009/original.png",
+          "sha256": "506fc26245585cb20f37e37921d2445f1f88df89b1b74d4b0259d5e7ce0ecb04",
+          "bytes": 474549
+        },
+        "mask": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__thread__009/mask.png",
+          "sha256": "fa13c93870334dac161e7ba53a739906518d8a3a31c038d9ac96b8657d8d25ae",
+          "bytes": 5439
+        },
+        "zero_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__thread__009/zero_heatmap.npy",
+          "sha256": "cbb73b5a93746684bacc269e48e5ae9f6c5b2b31bc72c618362272dce945f357",
+          "bytes": 1073424
+        },
+        "few_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__thread__009/few_heatmap.npy",
+          "sha256": "db70676ab89fce24c2a25fa135b3b8895500953f361f4c60bb0ca8ac104d281c",
+          "bytes": 1073424
+        },
+        "comparison": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__thread__009/comparison.png",
+          "sha256": "c8ec51d042105b9741f0114b5a0f749397d53184a0542ccf8917d1f46ef30c0a",
+          "bytes": 298773
+        }
+      }
+    },
+    {
+      "query_id": "grid__thread__003",
+      "original_size_wh": [
+        1024,
+        1024
+      ],
+      "mask_size_wh": [
+        1024,
+        1024
+      ],
+      "nonzero_mask_pixels": 18349,
+      "both_heatmaps_shape": [
+        518,
+        518
+      ],
+      "both_heatmaps_dtype": "float32",
+      "both_heatmaps_equal_source_row": true,
+      "preview_size_wh": [
+        1950,
+        540
+      ],
+      "files": {
+        "original": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__thread__003/original.png",
+          "sha256": "712bc945e0395c740443cfc49f68f4d087a98727335d730d4ad71f7bf4d6765b",
+          "bytes": 449133
+        },
+        "mask": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__thread__003/mask.png",
+          "sha256": "eaa74e0fa1f5d61d77da545106dc152d76a988167117150f615f0f7eba8d3b05",
+          "bytes": 5584
+        },
+        "zero_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__thread__003/zero_heatmap.npy",
+          "sha256": "9a4eca1ea3770519883719c926e1ab4c5ccb39a54f595674d54721c6228ee50c",
+          "bytes": 1073424
+        },
+        "few_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__thread__003/few_heatmap.npy",
+          "sha256": "c47e99b9ca53708f19e6a8761d23c53c3ccefbb7b5a9d76333f0953de2868beb",
+          "bytes": 1073424
+        },
+        "comparison": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/grid__thread__003/comparison.png",
+          "sha256": "259004cf860e2099f95c5802d880ea1cbc5c585d75830588c676de91c878fc71",
+          "bytes": 331422
+        }
+      }
+    },
+    {
+      "query_id": "screw__good__025",
+      "original_size_wh": [
+        1024,
+        1024
+      ],
+      "mask_size_wh": [
+        1024,
+        1024
+      ],
+      "nonzero_mask_pixels": 0,
+      "both_heatmaps_shape": [
+        518,
+        518
+      ],
+      "both_heatmaps_dtype": "float32",
+      "both_heatmaps_equal_source_row": true,
+      "preview_size_wh": [
+        1950,
+        540
+      ],
+      "files": {
+        "original": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__good__025/original.png",
+          "sha256": "ee98ebd680016e5ed74a1f81890c5b3d271acdee6619daabd6e8ded3bd3aef04",
+          "bytes": 402189
+        },
+        "mask": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__good__025/mask.png",
+          "sha256": "c8b6bb3e837f846489438b47ae42f3960b820a17095ea66df3c5fa00fcd60665",
+          "bytes": 1097
+        },
+        "zero_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__good__025/zero_heatmap.npy",
+          "sha256": "6f9923ba8377292594601c3e7a0868013f16b9bc994932c51d40dbcaf6e16ac7",
+          "bytes": 1073424
+        },
+        "few_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__good__025/few_heatmap.npy",
+          "sha256": "717990e1af6312e1bbcba77c452fc1f97a898926606ee35bb512755e9c0d2057",
+          "bytes": 1073424
+        },
+        "comparison": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__good__025/comparison.png",
+          "sha256": "99740c403d6dd5144916c1cbb8f24cf250e39af9b020bec1489593b447e535cd",
+          "bytes": 276576
+        }
+      }
+    },
+    {
+      "query_id": "screw__good__036",
+      "original_size_wh": [
+        1024,
+        1024
+      ],
+      "mask_size_wh": [
+        1024,
+        1024
+      ],
+      "nonzero_mask_pixels": 0,
+      "both_heatmaps_shape": [
+        518,
+        518
+      ],
+      "both_heatmaps_dtype": "float32",
+      "both_heatmaps_equal_source_row": true,
+      "preview_size_wh": [
+        1950,
+        540
+      ],
+      "files": {
+        "original": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__good__036/original.png",
+          "sha256": "95a3f951802312ed9594a98d1e1bcd507ffceec26355d04ab917f714a4b069ed",
+          "bytes": 399898
+        },
+        "mask": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__good__036/mask.png",
+          "sha256": "c8b6bb3e837f846489438b47ae42f3960b820a17095ea66df3c5fa00fcd60665",
+          "bytes": 1097
+        },
+        "zero_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__good__036/zero_heatmap.npy",
+          "sha256": "488eb42dc5badcb23f2e0665abf8fb4fe3e563592868fb06cf21652adb83e73f",
+          "bytes": 1073424
+        },
+        "few_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__good__036/few_heatmap.npy",
+          "sha256": "258f0d468149a1bee21777fcceb9ef0561b2a0cae41809c2b78f570178fdf6fa",
+          "bytes": 1073424
+        },
+        "comparison": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__good__036/comparison.png",
+          "sha256": "ee5de806beb3bdbeaba9cea640b9644ec25b0d3617bebb39abcc4359c0550b7e",
+          "bytes": 279276
+        }
+      }
+    },
+    {
+      "query_id": "screw__good__029",
+      "original_size_wh": [
+        1024,
+        1024
+      ],
+      "mask_size_wh": [
+        1024,
+        1024
+      ],
+      "nonzero_mask_pixels": 0,
+      "both_heatmaps_shape": [
+        518,
+        518
+      ],
+      "both_heatmaps_dtype": "float32",
+      "both_heatmaps_equal_source_row": true,
+      "preview_size_wh": [
+        1950,
+        540
+      ],
+      "files": {
+        "original": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__good__029/original.png",
+          "sha256": "13371fd3bf047bec3cee6b1f0e7ae980956074bd6660a2f819468b37d512908d",
+          "bytes": 399153
+        },
+        "mask": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__good__029/mask.png",
+          "sha256": "c8b6bb3e837f846489438b47ae42f3960b820a17095ea66df3c5fa00fcd60665",
+          "bytes": 1097
+        },
+        "zero_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__good__029/zero_heatmap.npy",
+          "sha256": "7799d61494faa2a99f8d6eb3be8f237d21378f3b6d8a150528387f50a888968e",
+          "bytes": 1073424
+        },
+        "few_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__good__029/few_heatmap.npy",
+          "sha256": "25369a30f2f9a1d27929a5e28bb1b5d3ee1f07da26c73453936de81eb7b709eb",
+          "bytes": 1073424
+        },
+        "comparison": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__good__029/comparison.png",
+          "sha256": "b5b8047927718122ccc0cf6cf9972bf94ab1ee202b433df58a5d79b2c1f1fce3",
+          "bytes": 239858
+        }
+      }
+    },
+    {
+      "query_id": "screw__manipulated_front__002",
+      "original_size_wh": [
+        1024,
+        1024
+      ],
+      "mask_size_wh": [
+        1024,
+        1024
+      ],
+      "nonzero_mask_pixels": 2520,
+      "both_heatmaps_shape": [
+        518,
+        518
+      ],
+      "both_heatmaps_dtype": "float32",
+      "both_heatmaps_equal_source_row": true,
+      "preview_size_wh": [
+        1950,
+        540
+      ],
+      "files": {
+        "original": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__manipulated_front__002/original.png",
+          "sha256": "401108d47f072ee48d97441f3b53819e128873216c1647c8d3d91c7332b7dbc7",
+          "bytes": 403313
+        },
+        "mask": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__manipulated_front__002/mask.png",
+          "sha256": "a80960c7370f952db64997c03de1df1150090cc4e55d476d5f8096c97dc87e75",
+          "bytes": 1522
+        },
+        "zero_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__manipulated_front__002/zero_heatmap.npy",
+          "sha256": "764775d8001400e22e45b72142aaa953c3706e1bf9139fb64a2e9d5a97a1b917",
+          "bytes": 1073424
+        },
+        "few_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__manipulated_front__002/few_heatmap.npy",
+          "sha256": "de6501f150f90b28fd9eb12071ccd7d57e5cc9b90b845bcb7e187ba36e41bf7a",
+          "bytes": 1073424
+        },
+        "comparison": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__manipulated_front__002/comparison.png",
+          "sha256": "95ae426a1e8a8d015e90b48889186494409d320269c3ac9393b7dfdb84cbfb3f",
+          "bytes": 255512
+        }
+      }
+    },
+    {
+      "query_id": "screw__scratch_head__006",
+      "original_size_wh": [
+        1024,
+        1024
+      ],
+      "mask_size_wh": [
+        1024,
+        1024
+      ],
+      "nonzero_mask_pixels": 2586,
+      "both_heatmaps_shape": [
+        518,
+        518
+      ],
+      "both_heatmaps_dtype": "float32",
+      "both_heatmaps_equal_source_row": true,
+      "preview_size_wh": [
+        1950,
+        540
+      ],
+      "files": {
+        "original": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__scratch_head__006/original.png",
+          "sha256": "7d83201bbdf9c091edcf311ac6e78a3c9d539c4e2bf9dd030b4140bb6e305418",
+          "bytes": 414180
+        },
+        "mask": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__scratch_head__006/mask.png",
+          "sha256": "d4cb94f5ef7bc8548e6131dca7ad3b44629fa51ab45fd5be8c3c473ed2b9096b",
+          "bytes": 1454
+        },
+        "zero_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__scratch_head__006/zero_heatmap.npy",
+          "sha256": "6556a1b662ec020a2c1cd32109c9fe828ff1b0ebf99594c90af5135cccaf873c",
+          "bytes": 1073424
+        },
+        "few_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__scratch_head__006/few_heatmap.npy",
+          "sha256": "1554a22ee32b252099a41778f5525031d7903cb02ecefef1821e405fcfcc8302",
+          "bytes": 1073424
+        },
+        "comparison": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__scratch_head__006/comparison.png",
+          "sha256": "9f2f366e7cedbafd9e42f707fa576451321c1c2d98b5419d2242118e048e4883",
+          "bytes": 285404
+        }
+      }
+    },
+    {
+      "query_id": "screw__scratch_neck__005",
+      "original_size_wh": [
+        1024,
+        1024
+      ],
+      "mask_size_wh": [
+        1024,
+        1024
+      ],
+      "nonzero_mask_pixels": 2145,
+      "both_heatmaps_shape": [
+        518,
+        518
+      ],
+      "both_heatmaps_dtype": "float32",
+      "both_heatmaps_equal_source_row": true,
+      "preview_size_wh": [
+        1950,
+        540
+      ],
+      "files": {
+        "original": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__scratch_neck__005/original.png",
+          "sha256": "94cdc70e8cba36f00b40a8fbe71b09cff919e5314326f6d5b495d180f809b973",
+          "bytes": 412305
+        },
+        "mask": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__scratch_neck__005/mask.png",
+          "sha256": "10544cf8fc6daa9426e91b00b0f2b28c765f4ef01fd2b618c2abd25e2faf74f8",
+          "bytes": 1624
+        },
+        "zero_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__scratch_neck__005/zero_heatmap.npy",
+          "sha256": "41e545c3c2d7ec253548d27f1e0658e3d0d052a1e7220858a22f00ffc3b8b9e6",
+          "bytes": 1073424
+        },
+        "few_heatmap": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__scratch_neck__005/few_heatmap.npy",
+          "sha256": "8565c0b63b3f68e256a2c80a8fe7af09489e71798df2fe10a99e0e46fcc3424d",
+          "bytes": 1073424
+        },
+        "comparison": {
+          "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/screw__scratch_neck__005/comparison.png",
+          "sha256": "1f00c7c0438fbf18c44ef6891a0432fcf8036828e8d37f5f96ca5536faaf3735",
+          "bytes": 289228
+        }
+      }
+    }
+  ],
   "color_scale": {
     "vmin": 0,
     "vmax": 0.8912720680236816,
@@ -226,9 +983,9 @@
     "normalization": "one shared linear scale for all panels"
   },
   "manifest": {
-    "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-components-v1/cases-private/manifest.csv",
-    "sha256": "58276d8b5b5f237c3f30a2b37eef4d303fe6acba5e8026da5813c2e769270f17",
-    "bytes": 15692
+    "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-cases-v2/cases-private/manifest.csv",
+    "sha256": "ddf1ea5010bbd600a19627e0db08c425d8347f153237634a1c8f5a61a080f1cd",
+    "bytes": 22490
   },
   "assets": "Not published; restricted to the team."
 }
