@@ -1,0 +1,28 @@
+{
+  "scope": "heldout",
+  "lambda": 10,
+  "passed": true,
+  "input_sha256_lf": {
+    "component_scores.csv": "78dc0140a61f82b437876d9f2c5ab3552da676962d6b1060c35d960157ede340",
+    "zero_scores.csv": "ec62605627319a8957cec0615e57766c09e2b3faa17e6248dccd6e6429dcecd3",
+    "original_metrics.csv": "f78715c30a58135623e3a51b6af48676a4e638e2bc089b65fee0fb54a520077e",
+    "reference_positions.csv": "77a2f9aa8d26fcf301ff1b8b9c2fe18a70f22e8607f966d925444a0b852c6833",
+    "meta.json": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468",
+    "checks.json": "a3e8e72de89c407967394c89f4e390e70fb85cc21582f8fefffd55794228c60e"
+  },
+  "A_scores_sha256_lf": "c0b58f08f6c0c928ce8edded5e14c9031946fe92f58a7b6952a32488852260b1",
+  "C_groups": 30,
+  "few_rows": 3051,
+  "zero_rows": 339,
+  "max_field_error": 2.220446049250313e-16,
+  "max_baseline_error_pp": 2.842170943040401e-14,
+  "max_pair_identity_error_pp": 1.3322676295501878e-14,
+  "table_rows": {
+    "per_group": 111,
+    "pair_changes": 216,
+    "summary": 56,
+    "degradation": 80
+  },
+  "config_sha256": "4a32ecfb6ff64df5259dda8e604b39bb8fff668ac5c8e486a6122095df927103",
+  "proof_sha256": "0e4af7474401133d660d29274ae2cd4bf7e703d5d718e33b66881f5e54cdf042"
+}
