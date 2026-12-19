@@ -1,0 +1,101 @@
+{
+  "status": "frozen",
+  "lambda_value": 10,
+  "candidate_lambdas": [
+    0,
+    1,
+    3,
+    5,
+    10
+  ],
+  "fixed_weight": 0.16666666666666666,
+  "formula": "b=(v+t)/2; d=abs(p-b); w=exp(-lambda*d)/3; S=H((1-w)*b+w*p,m)",
+  "validation_categories": [
+    "carpet",
+    "capsule"
+  ],
+  "development_categories": [
+    "screw",
+    "bottle",
+    "grid"
+  ],
+  "heldout_categories": [
+    "leather",
+    "metal_nut",
+    "transistor"
+  ],
+  "selection_rule": "maximize unrounded equal-weight mean I-AUROC across 18 validation few-shot groups; exact ties choose smaller lambda",
+  "selected_result": {
+    "lambda_value": 10,
+    "groups": 18,
+    "I_AUROC_mean_pct": 97.3740194123122,
+    "I_AUPR_mean_pct": 99.40874436927687,
+    "carpet_I_AUROC_mean_pct": 100.0,
+    "capsule_I_AUROC_mean_pct": 94.74803882462439
+  },
+  "handoff_audit": {
+    "groups": 20,
+    "component_rows": 2241,
+    "zero_rows": 249,
+    "reference_slots": 42,
+    "max_abs_formula_score": 4.92716979993979e-08,
+    "max_abs_independent_image_metric_pp": 4.263256414560601e-14
+  },
+  "input_sha256_lf": {
+    "checks.json": "e29a99d715f724d53e4e8077ac1a7bc5dd969a6a6ff851d14ce58d0690f4ba2b",
+    "component_scores.csv": "03dc96d6097f19f27c436faf7119776514d1c6ed373efec585b526ac84d8a83e",
+    "meta.json": "07b6f65e889cd0fe728d0b95b439902942069b3db6dad0b5f4bf55112ba3b702",
+    "original_metrics.csv": "16ad018cde94b462c93610a7fe8d7a89041281af74d4023eeeef2a9c1caa827d",
+    "reference_positions.csv": "15ffd07df4df49e0533f46607fd7ab18eec96a2d158e731091d17d42760cfcae",
+    "zero_scores.csv": "c05cd930341ec67b88109d333205cdbdcdc02892e45a012be7939724409348f6"
+  },
+  "freeze_version": 1,
+  "source_main": "4de0fb74d8a494035ff0ed8161e35513960d9ce3",
+  "independent_verification_sha256_lf": "0e4af7474401133d660d29274ae2cd4bf7e703d5d718e33b66881f5e54cdf042",
+  "independent_recheck_sha256_lf": "7c398ab1e0573e1bc29c1912d82af7b6349a8ebc0c614f719b0935c6307ffb12",
+  "code_sha256_lf": {
+    "improvement/fuse.py": "4b3b9dca718b833eaae98c302f24e8a8ff333a169a0b4650bf5f8c4e27374cb8",
+    "improvement/select_lambda.py": "976bffdcebeb3b328fe8ef0d6f61749f6a705fec39d25e67890e081be1abcba7",
+    "improvement/evaluate.py": "b617d39c63e5c2f6cf3049df179f47d9ce8817745692f8018cb6319d764d383f",
+    "improvement/evaluate_cross_category.py": "619e4f0720db83135de2d5e44b90eccdf50fea31ce848c92fe600d81e345c0bd",
+    "improvement/inputs_B.py": "f066b6588d14050d2849cf00e193fcf4e248dd18ed12a481fdec9ab6d12a68a8",
+    "diagnosis/analyze_image.py": "7b0607d679d15dc792c7bb0c302152062f3ed686213d37b53f97543ae114999a",
+    "diagnosis/analyze_reference.py": "f193027e4842b816c1b26c3171f1a9628f9620165a1c627231921598bed1bfd1"
+  },
+  "evaluation": {
+    "shots": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "few_shot_seeds": [
+      10,
+      20,
+      30
+    ],
+    "zero_shot_seed": 10,
+    "reference_sampling": "official torch randint with replacement; preserve actual reference slots",
+    "methods": [
+      "zero",
+      "original",
+      "no_pq",
+      "fixed",
+      "adaptive"
+    ],
+    "metrics": [
+      "I-AUROC",
+      "I-AUPR",
+      "P-AUROC",
+      "P-AUPR"
+    ],
+    "roc": "normal/anomaly pair comparison; ties receive half credit",
+    "aupr": "threshold-ordered trapezoidal PR area; ties grouped",
+    "pixel": "reuse original corresponding heatmap metrics; same mask and pooled pixel protocol",
+    "aggregation": "within-category shot: mean and sample SD across seeds; ALL equal category weights per seed, equal shots within category; zero-shot once per category",
+    "degradation": "strictly below zero score metric; report counts, mean and maximum positive loss over degraded groups",
+    "pairing": "compare image ranking to zero and original; net pair credit / pair count equals AUROC change",
+    "score_tolerance": 2e-06,
+    "metric_tolerance_pp": 1e-06
+  }
+}
