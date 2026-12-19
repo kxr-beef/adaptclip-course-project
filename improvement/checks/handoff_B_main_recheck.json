@@ -1,0 +1,542 @@
+{
+  "A": {
+    "commit": "0b147a5a578080239be9364caf248f9f609f4d79",
+    "script_sha256_lf": "4b3b9dca718b833eaae98c302f24e8a8ff333a169a0b4650bf5f8c4e27374cb8",
+    "published_sample_3_reproduced": true,
+    "replay_error_01": 0.0,
+    "replay_differences": 0,
+    "published_csv_sha256_lf": "b2ad4261f1caac8a3e62abc64d0c170100340e2920a92985d125f2e86cd701b6",
+    "samples": [
+      {
+        "lambda_value": 0,
+        "rows": 642,
+        "max_metric_error_pp": 0.0,
+        "max_field_error_01": 1.1102230246251565e-16,
+        "max_weight_error_01": 0.0
+      },
+      {
+        "lambda_value": 1,
+        "rows": 642,
+        "max_metric_error_pp": 0.0,
+        "max_field_error_01": 2.220446049250313e-16,
+        "max_weight_error_01": 0.0
+      },
+      {
+        "lambda_value": 3,
+        "rows": 642,
+        "max_metric_error_pp": 0.0,
+        "max_field_error_01": 1.1102230246251565e-16,
+        "max_weight_error_01": 0.0
+      },
+      {
+        "lambda_value": 5,
+        "rows": 642,
+        "max_metric_error_pp": 0.0,
+        "max_field_error_01": 1.1102230246251565e-16,
+        "max_weight_error_01": 0.0
+      },
+      {
+        "lambda_value": 10,
+        "rows": 642,
+        "max_metric_error_pp": 0.0,
+        "max_field_error_01": 1.1102230246251565e-16,
+        "max_weight_error_01": 0.0
+      }
+    ]
+  },
+  "C_commit": "7dae5c0866ad60660552627bc3e81dd3f71b0970",
+  "development": {
+    "groups": 30,
+    "zero_rows": 321,
+    "component_rows": 2889,
+    "max_error_pp": 7.105427357601002e-14,
+    "max_error_01": 5.462490099139572e-08,
+    "hashes": {
+      "checks.json": "8f6635e941c746231e63b6f63fbfa2a2760a050b7d6499c8beef145e193597c7",
+      "component_scores.csv": "c137c64081716144833828edae336fbce65272138825d7ae6f13d9cd6bc67f8b",
+      "original_metrics.csv": "096d2577fa6aa303eb3a63cc3ee095f9fa34bbdbe98240e5130c0bad3491220e",
+      "reference_positions.csv": "0af1017538b8807dcacd09947ef5f7eb9e827eb5d98805b1970e488fbe9b8d79",
+      "zero_scores.csv": "a87de652cc38aed886cea475c68b451d048866b2d14a7d94775be61a9fabadf7"
+    },
+    "detail": [
+      {
+        "category": "bottle",
+        "shot": 0,
+        "seed": 10,
+        "n": 83,
+        "repeated_slots": 0,
+        "metric_error_pp": 1.4210854715202004e-14,
+        "reconstruction_error_01": null
+      },
+      {
+        "category": "bottle",
+        "shot": 1,
+        "seed": 10,
+        "n": 83,
+        "repeated_slots": 0,
+        "metric_error_pp": 1.4210854715202004e-14,
+        "reconstruction_error_01": 4.6643290618764155e-08
+      },
+      {
+        "category": "bottle",
+        "shot": 1,
+        "seed": 20,
+        "n": 83,
+        "repeated_slots": 0,
+        "metric_error_pp": 0.0,
+        "reconstruction_error_01": 4.907966333345115e-08
+      },
+      {
+        "category": "bottle",
+        "shot": 1,
+        "seed": 30,
+        "n": 83,
+        "repeated_slots": 0,
+        "metric_error_pp": 1.4210854715202004e-14,
+        "reconstruction_error_01": 4.4558986778131526e-08
+      },
+      {
+        "category": "bottle",
+        "shot": 2,
+        "seed": 10,
+        "n": 83,
+        "repeated_slots": 0,
+        "metric_error_pp": 0.0,
+        "reconstruction_error_01": 4.321285906883077e-08
+      },
+      {
+        "category": "bottle",
+        "shot": 2,
+        "seed": 20,
+        "n": 83,
+        "repeated_slots": 0,
+        "metric_error_pp": 1.4210854715202004e-14,
+        "reconstruction_error_01": 4.727211544430787e-08
+      },
+      {
+        "category": "bottle",
+        "shot": 2,
+        "seed": 30,
+        "n": 83,
+        "repeated_slots": 0,
+        "metric_error_pp": 0.0,
+        "reconstruction_error_01": 4.7777500844503606e-08
+      },
+      {
+        "category": "bottle",
+        "shot": 4,
+        "seed": 10,
+        "n": 83,
+        "repeated_slots": 0,
+        "metric_error_pp": 0.0,
+        "reconstruction_error_01": 4.959536653581509e-08
+      },
+      {
+        "category": "bottle",
+        "shot": 4,
+        "seed": 20,
+        "n": 83,
+        "repeated_slots": 0,
+        "metric_error_pp": 2.842170943040401e-14,
+        "reconstruction_error_01": 4.512805823475574e-08
+      },
+      {
+        "category": "bottle",
+        "shot": 4,
+        "seed": 30,
+        "n": 83,
+        "repeated_slots": 1,
+        "metric_error_pp": 2.842170943040401e-14,
+        "reconstruction_error_01": 5.462490099139572e-08
+      },
+      {
+        "category": "grid",
+        "shot": 0,
+        "seed": 10,
+        "n": 78,
+        "repeated_slots": 0,
+        "metric_error_pp": 1.4210854715202004e-14,
+        "reconstruction_error_01": null
+      },
+      {
+        "category": "grid",
+        "shot": 1,
+        "seed": 10,
+        "n": 78,
+        "repeated_slots": 0,
+        "metric_error_pp": 1.4210854715202004e-14,
+        "reconstruction_error_01": 3.1165848013436914e-08
+      },
+      {
+        "category": "grid",
+        "shot": 1,
+        "seed": 20,
+        "n": 78,
+        "repeated_slots": 0,
+        "metric_error_pp": 0.0,
+        "reconstruction_error_01": 4.798185526677656e-08
+      },
+      {
+        "category": "grid",
+        "shot": 1,
+        "seed": 30,
+        "n": 78,
+        "repeated_slots": 0,
+        "metric_error_pp": 0.0,
+        "reconstruction_error_01": 3.7235047267714094e-08
+      },
+      {
+        "category": "grid",
+        "shot": 2,
+        "seed": 10,
+        "n": 78,
+        "repeated_slots": 0,
+        "metric_error_pp": 1.4210854715202004e-14,
+        "reconstruction_error_01": 3.5020978617072984e-08
+      },
+      {
+        "category": "grid",
+        "shot": 2,
+        "seed": 20,
+        "n": 78,
+        "repeated_slots": 0,
+        "metric_error_pp": 0.0,
+        "reconstruction_error_01": 3.3140568567180395e-08
+      },
+      {
+        "category": "grid",
+        "shot": 2,
+        "seed": 30,
+        "n": 78,
+        "repeated_slots": 0,
+        "metric_error_pp": 1.4210854715202004e-14,
+        "reconstruction_error_01": 4.416608739843397e-08
+      },
+      {
+        "category": "grid",
+        "shot": 4,
+        "seed": 10,
+        "n": 78,
+        "repeated_slots": 0,
+        "metric_error_pp": 1.4210854715202004e-14,
+        "reconstruction_error_01": 2.4088428973723097e-08
+      },
+      {
+        "category": "grid",
+        "shot": 4,
+        "seed": 20,
+        "n": 78,
+        "repeated_slots": 0,
+        "metric_error_pp": 2.842170943040401e-14,
+        "reconstruction_error_01": 3.470793730198096e-08
+      },
+      {
+        "category": "grid",
+        "shot": 4,
+        "seed": 30,
+        "n": 78,
+        "repeated_slots": 1,
+        "metric_error_pp": 0.0,
+        "reconstruction_error_01": 4.5583888441669274e-08
+      },
+      {
+        "category": "screw",
+        "shot": 0,
+        "seed": 10,
+        "n": 160,
+        "repeated_slots": 0,
+        "metric_error_pp": 2.842170943040401e-14,
+        "reconstruction_error_01": null
+      },
+      {
+        "category": "screw",
+        "shot": 1,
+        "seed": 10,
+        "n": 160,
+        "repeated_slots": 0,
+        "metric_error_pp": 1.4210854715202004e-14,
+        "reconstruction_error_01": 4.434987321833006e-08
+      },
+      {
+        "category": "screw",
+        "shot": 1,
+        "seed": 20,
+        "n": 160,
+        "repeated_slots": 0,
+        "metric_error_pp": 2.842170943040401e-14,
+        "reconstruction_error_01": 3.934071224342972e-08
+      },
+      {
+        "category": "screw",
+        "shot": 1,
+        "seed": 30,
+        "n": 160,
+        "repeated_slots": 0,
+        "metric_error_pp": 0.0,
+        "reconstruction_error_01": 4.21250967441722e-08
+      },
+      {
+        "category": "screw",
+        "shot": 2,
+        "seed": 10,
+        "n": 160,
+        "repeated_slots": 0,
+        "metric_error_pp": 1.4210854715202004e-14,
+        "reconstruction_error_01": 4.396167768705439e-08
+      },
+      {
+        "category": "screw",
+        "shot": 2,
+        "seed": 20,
+        "n": 160,
+        "repeated_slots": 0,
+        "metric_error_pp": 1.4210854715202004e-14,
+        "reconstruction_error_01": 3.424055589063002e-08
+      },
+      {
+        "category": "screw",
+        "shot": 2,
+        "seed": 30,
+        "n": 160,
+        "repeated_slots": 1,
+        "metric_error_pp": 0.0,
+        "reconstruction_error_01": 4.21250967441722e-08
+      },
+      {
+        "category": "screw",
+        "shot": 4,
+        "seed": 10,
+        "n": 160,
+        "repeated_slots": 0,
+        "metric_error_pp": 7.105427357601002e-14,
+        "reconstruction_error_01": 3.4667612169858586e-08
+      },
+      {
+        "category": "screw",
+        "shot": 4,
+        "seed": 20,
+        "n": 160,
+        "repeated_slots": 0,
+        "metric_error_pp": 2.842170943040401e-14,
+        "reconstruction_error_01": 3.445085938746928e-08
+      },
+      {
+        "category": "screw",
+        "shot": 4,
+        "seed": 30,
+        "n": 160,
+        "repeated_slots": 1,
+        "metric_error_pp": 2.842170943040401e-14,
+        "reconstruction_error_01": 3.7618023807084455e-08
+      }
+    ],
+    "current_main_lambda0_metric_error_pp": 0
+  },
+  "validation": {
+    "groups": 20,
+    "zero_rows": 249,
+    "component_rows": 2241,
+    "max_error_pp": 4.263256414560601e-14,
+    "max_error_01": 4.92716979993979e-08,
+    "hashes": {
+      "checks.json": "e29a99d715f724d53e4e8077ac1a7bc5dd969a6a6ff851d14ce58d0690f4ba2b",
+      "component_scores.csv": "03dc96d6097f19f27c436faf7119776514d1c6ed373efec585b526ac84d8a83e",
+      "original_metrics.csv": "16ad018cde94b462c93610a7fe8d7a89041281af74d4023eeeef2a9c1caa827d",
+      "reference_positions.csv": "15ffd07df4df49e0533f46607fd7ab18eec96a2d158e731091d17d42760cfcae",
+      "zero_scores.csv": "c05cd930341ec67b88109d333205cdbdcdc02892e45a012be7939724409348f6"
+    },
+    "detail": [
+      {
+        "category": "capsule",
+        "shot": 0,
+        "seed": 10,
+        "n": 132,
+        "repeated_slots": 0,
+        "metric_error_pp": 1.4210854715202004e-14,
+        "reconstruction_error_01": null
+      },
+      {
+        "category": "capsule",
+        "shot": 1,
+        "seed": 10,
+        "n": 132,
+        "repeated_slots": 0,
+        "metric_error_pp": 1.4210854715202004e-14,
+        "reconstruction_error_01": 3.659541847333969e-08
+      },
+      {
+        "category": "capsule",
+        "shot": 1,
+        "seed": 20,
+        "n": 132,
+        "repeated_slots": 0,
+        "metric_error_pp": 0.0,
+        "reconstruction_error_01": 3.754053523596923e-08
+      },
+      {
+        "category": "capsule",
+        "shot": 1,
+        "seed": 30,
+        "n": 132,
+        "repeated_slots": 0,
+        "metric_error_pp": 0.0,
+        "reconstruction_error_01": 4.2463577043516665e-08
+      },
+      {
+        "category": "capsule",
+        "shot": 2,
+        "seed": 10,
+        "n": 132,
+        "repeated_slots": 0,
+        "metric_error_pp": 2.842170943040401e-14,
+        "reconstruction_error_01": 2.918421393438564e-08
+      },
+      {
+        "category": "capsule",
+        "shot": 2,
+        "seed": 20,
+        "n": 132,
+        "repeated_slots": 0,
+        "metric_error_pp": 1.4210854715202004e-14,
+        "reconstruction_error_01": 3.867101250332183e-08
+      },
+      {
+        "category": "capsule",
+        "shot": 2,
+        "seed": 30,
+        "n": 132,
+        "repeated_slots": 0,
+        "metric_error_pp": 1.4210854715202004e-14,
+        "reconstruction_error_01": 2.418341260579382e-08
+      },
+      {
+        "category": "capsule",
+        "shot": 4,
+        "seed": 10,
+        "n": 132,
+        "repeated_slots": 0,
+        "metric_error_pp": 4.263256414560601e-14,
+        "reconstruction_error_01": 4.92716979993979e-08
+      },
+      {
+        "category": "capsule",
+        "shot": 4,
+        "seed": 20,
+        "n": 132,
+        "repeated_slots": 0,
+        "metric_error_pp": 1.4210854715202004e-14,
+        "reconstruction_error_01": 4.3196421495306225e-08
+      },
+      {
+        "category": "capsule",
+        "shot": 4,
+        "seed": 30,
+        "n": 132,
+        "repeated_slots": 0,
+        "metric_error_pp": 4.263256414560601e-14,
+        "reconstruction_error_01": 3.5915944385234155e-08
+      },
+      {
+        "category": "carpet",
+        "shot": 0,
+        "seed": 10,
+        "n": 117,
+        "repeated_slots": 0,
+        "metric_error_pp": 0.0,
+        "reconstruction_error_01": null
+      },
+      {
+        "category": "carpet",
+        "shot": 1,
+        "seed": 10,
+        "n": 117,
+        "repeated_slots": 0,
+        "metric_error_pp": 0.0,
+        "reconstruction_error_01": 3.826854833022253e-08
+      },
+      {
+        "category": "carpet",
+        "shot": 1,
+        "seed": 20,
+        "n": 117,
+        "repeated_slots": 0,
+        "metric_error_pp": 0.0,
+        "reconstruction_error_01": 3.534257508874816e-08
+      },
+      {
+        "category": "carpet",
+        "shot": 1,
+        "seed": 30,
+        "n": 117,
+        "repeated_slots": 0,
+        "metric_error_pp": 0.0,
+        "reconstruction_error_01": 3.485486887999656e-08
+      },
+      {
+        "category": "carpet",
+        "shot": 2,
+        "seed": 10,
+        "n": 117,
+        "repeated_slots": 0,
+        "metric_error_pp": 0.0,
+        "reconstruction_error_01": 2.5406258652438396e-08
+      },
+      {
+        "category": "carpet",
+        "shot": 2,
+        "seed": 20,
+        "n": 117,
+        "repeated_slots": 0,
+        "metric_error_pp": 0.0,
+        "reconstruction_error_01": 3.078543581169768e-08
+      },
+      {
+        "category": "carpet",
+        "shot": 2,
+        "seed": 30,
+        "n": 117,
+        "repeated_slots": 0,
+        "metric_error_pp": 0.0,
+        "reconstruction_error_01": 3.595716668858273e-08
+      },
+      {
+        "category": "carpet",
+        "shot": 4,
+        "seed": 10,
+        "n": 117,
+        "repeated_slots": 0,
+        "metric_error_pp": 0.0,
+        "reconstruction_error_01": 2.8884686698038564e-08
+      },
+      {
+        "category": "carpet",
+        "shot": 4,
+        "seed": 20,
+        "n": 117,
+        "repeated_slots": 0,
+        "metric_error_pp": 0.0,
+        "reconstruction_error_01": 3.3567705615134e-08
+      },
+      {
+        "category": "carpet",
+        "shot": 4,
+        "seed": 30,
+        "n": 117,
+        "repeated_slots": 1,
+        "metric_error_pp": 0.0,
+        "reconstruction_error_01": 3.423291894399938e-08
+      }
+    ],
+    "current_main_lambda0_metric_error_pp": 0
+  },
+  "B_code_sha256_lf": "dcf198c4910abc5014554067ec97873c891a72e95f72e41e225aebca86126e41",
+  "B_evaluator_sha256_lf": "b617d39c63e5c2f6cf3049df179f47d9ce8817745692f8018cb6319d764d383f",
+  "base": "76a9716d57cb1c318a985492bbf8e95a318ca676",
+  "passed": true,
+  "selected_lambda": null,
+  "merged_main": "76a9716d57cb1c318a985492bbf8e95a318ca676",
+  "current_main_matches_reviewed_inputs": true,
+  "unit_tests_passed": 12,
+  "G_status": "passed",
+  "V_status": "passed"
+}
