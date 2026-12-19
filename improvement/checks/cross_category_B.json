@@ -1,0 +1,35 @@
+{
+  "scope": "development",
+  "lambda": 3,
+  "passed": true,
+  "input_sha256_lf": {
+    "component_scores.csv": "c137c64081716144833828edae336fbce65272138825d7ae6f13d9cd6bc67f8b",
+    "zero_scores.csv": "a87de652cc38aed886cea475c68b451d048866b2d14a7d94775be61a9fabadf7",
+    "original_metrics.csv": "096d2577fa6aa303eb3a63cc3ee095f9fa34bbdbe98240e5130c0bad3491220e",
+    "reference_positions.csv": "0af1017538b8807dcacd09947ef5f7eb9e827eb5d98805b1970e488fbe9b8d79",
+    "meta.json": "05f8d57da8c147d1183e9dab005922f6960c22be567602ce10afdbb59698e322",
+    "checks.json": "8f6635e941c746231e63b6f63fbfa2a2760a050b7d6499c8beef145e193597c7"
+  },
+  "A_scores_sha256_lf": "5ff59ddf8877c07dba8c3a41d892d8af408adcac0f1808f4cb5199c043872473",
+  "C_groups": 30,
+  "few_rows": 2889,
+  "zero_rows": 321,
+  "max_field_error": 2.220446049250313e-16,
+  "max_baseline_error_pp": 7.105427357601002e-14,
+  "max_pair_identity_error_pp": 1.3322676295501878e-14,
+  "table_rows": {
+    "per_group": 111,
+    "pair_changes": 216,
+    "summary": 56,
+    "degradation": 80
+  },
+  "mode": "development interface test only; lambda=3 fixture, no formal statistics",
+  "heldout_read": false,
+  "code_sha256_lf": {
+    "evaluate_cross_category.py": "619e4f0720db83135de2d5e44b90eccdf50fea31ce848c92fe600d81e345c0bd",
+    "fuse.py": "4b3b9dca718b833eaae98c302f24e8a8ff333a169a0b4650bf5f8c4e27374cb8",
+    "evaluate.py": "b617d39c63e5c2f6cf3049df179f47d9ce8817745692f8018cb6319d764d383f",
+    "analyze_reference.py": "f193027e4842b816c1b26c3171f1a9628f9620165a1c627231921598bed1bfd1",
+    "inputs_B.py": "f066b6588d14050d2849cf00e193fcf4e248dd18ed12a481fdec9ab6d12a68a8"
+  }
+}
