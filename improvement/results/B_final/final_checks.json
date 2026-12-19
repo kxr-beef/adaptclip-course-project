@@ -1,0 +1,141 @@
+{
+  "passed": true,
+  "lambda": 10,
+  "frozen_sha256": "4a32ecfb6ff64df5259dda8e604b39bb8fff668ac5c8e486a6122095df927103",
+  "analysis_script_sha256": "08a65c42c142482c2c1a5e62a008daea617547975b3a2ea7bfdc8a7f4e61d737",
+  "A_final_commit": "405a59e4cb7dbe97dd74ff063d11abaae3aff452",
+  "A_final_sha256": {
+    "checks.json": "d9fd89d5507c67ecd04b7eeffaf8de96f9e9c76d6157c6fbc1cc460753f1dec3",
+    "per_group.csv": "7dc4cee2372cc4884355bb85784089e0776eb34bdafc8302939770b8493b98b4",
+    "summary.csv": "ecd1c42cab65be1eaecf8d076f5e887c30439dd7c08e35d4b666098f99912c55",
+    "ablation_deltas.csv": "0795aef0195bc758ad99696a8b2c8808a7a3ccaad70ea33c2caedda740be3641",
+    "degradation.csv": "9d216156a4cc6c5028c19d935374a59d2a1a641c2bb35ec856a31732baedf81e"
+  },
+  "frozen_code_and_receipts_verified": true,
+  "validation_included": false,
+  "tolerance_pp": 1e-09,
+  "checks": {
+    "development": {
+      "B_development": {
+        "per_group": {
+          "rows": 111,
+          "different_numeric_cells": 0,
+          "max_abs_difference": 0
+        },
+        "pair_changes": {
+          "rows": 216,
+          "different_numeric_cells": 0,
+          "max_abs_difference": 0
+        },
+        "summary": {
+          "rows": 56,
+          "different_numeric_cells": 0,
+          "max_abs_difference": 0
+        },
+        "degradation": {
+          "rows": 80,
+          "different_numeric_cells": 0,
+          "max_abs_difference": 0
+        }
+      },
+      "A_development_check": {
+        "per_group": {
+          "rows": 111,
+          "different_numeric_cells": 0,
+          "max_abs_difference": 0
+        },
+        "pair_changes": {
+          "rows": 216,
+          "different_numeric_cells": 0,
+          "max_abs_difference": 0
+        },
+        "summary": {
+          "rows": 56,
+          "different_numeric_cells": 79,
+          "max_abs_difference": 8.881784197001252e-16
+        },
+        "degradation": {
+          "rows": 80,
+          "different_numeric_cells": 0,
+          "max_abs_difference": 0
+        }
+      }
+    },
+    "heldout": {
+      "B_heldout": {
+        "per_group": {
+          "rows": 111,
+          "different_numeric_cells": 0,
+          "max_abs_difference": 0
+        },
+        "pair_changes": {
+          "rows": 216,
+          "different_numeric_cells": 0,
+          "max_abs_difference": 0
+        },
+        "summary": {
+          "rows": 56,
+          "different_numeric_cells": 0,
+          "max_abs_difference": 0
+        },
+        "degradation": {
+          "rows": 80,
+          "different_numeric_cells": 0,
+          "max_abs_difference": 0
+        }
+      },
+      "A_heldout_check": {
+        "per_group": {
+          "rows": 111,
+          "different_numeric_cells": 0,
+          "max_abs_difference": 0
+        },
+        "pair_changes": {
+          "rows": 216,
+          "different_numeric_cells": 0,
+          "max_abs_difference": 0
+        },
+        "summary": {
+          "rows": 56,
+          "different_numeric_cells": 60,
+          "max_abs_difference": 4.440892098500626e-16
+        },
+        "degradation": {
+          "rows": 80,
+          "different_numeric_cells": 0,
+          "max_abs_difference": 0
+        }
+      }
+    },
+    "A_final": {
+      "per_group": {
+        "rows": 222,
+        "different_numeric_cells": 0,
+        "max_abs_difference": 0
+      },
+      "summary": {
+        "rows": 255,
+        "different_numeric_cells": 174,
+        "max_abs_difference": 1.4210854715202004e-14
+      },
+      "ablation_deltas": {
+        "rows": 360,
+        "different_numeric_cells": 0,
+        "max_abs_difference": 0
+      },
+      "degradation": {
+        "rows": 480,
+        "different_numeric_cells": 0,
+        "max_abs_difference": 0
+      }
+    }
+  },
+  "output_sha256": {
+    "per_group": "7dc4cee2372cc4884355bb85784089e0776eb34bdafc8302939770b8493b98b4",
+    "summary": "389621dc8f12b685cb84b7c1bb769105d2f44c24f398e4d59ed3f8b2fa4ad460",
+    "degradation": "2dcd913c7411dbe2040d01ebdafe0f1acf2c97f59633237bdaf6a8c9dfb12455",
+    "ablation_deltas": "ad661a762abc04cdb68f67715893614d6d15875278a6a25c432b6661ace93ce2",
+    "pair_summary": "0090b36d39bc07823321981bc4cef8e1c31a7a02ff23c61195a8ea5170e3f160",
+    "case_analysis": "4301f3494042398f41589a37b441fd1cd4f87577e746ef40e91d2df5fbca7f09"
+  }
+}
