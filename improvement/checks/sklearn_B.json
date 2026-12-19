@@ -1,0 +1,7 @@
+{
+  "sklearn": "1.10.0",
+  "rows": 51,
+  "metric_checks": 102,
+  "max_abs_error_pp": 5.684341886080802e-14,
+  "passed": true
+}
