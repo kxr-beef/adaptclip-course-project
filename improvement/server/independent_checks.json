@@ -1,0 +1,18 @@
+{
+  "development": {
+    "groups": 30,
+    "component_rows": 2889,
+    "zero_rows": 321,
+    "reference_slots": 63,
+    "max_abs_formula_score": 5.462490099139572e-08,
+    "max_abs_independent_image_metric_pp": 7.105427357601002e-14
+  },
+  "validation": {
+    "groups": 20,
+    "component_rows": 2241,
+    "zero_rows": 249,
+    "reference_slots": 42,
+    "max_abs_formula_score": 4.92716979993979e-08,
+    "max_abs_independent_image_metric_pp": 4.263256414560601e-14
+  }
+}

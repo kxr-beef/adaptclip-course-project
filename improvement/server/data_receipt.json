@@ -1,0 +1,32 @@
+{
+  "classes": {
+    "carpet": {
+      "train_normal": 280,
+      "test": 117,
+      "normal": 28,
+      "anomalous": 89
+    },
+    "capsule": {
+      "train_normal": 219,
+      "test": 132,
+      "normal": 23,
+      "anomalous": 109
+    }
+  },
+  "archive": {
+    "path": "/home/sc/adaptclip-reproduction/data/mvtec_anomaly_detection.tar.xz",
+    "sha256": "cf4313b13603bec67abb49ca959488f7eedce2a9f7795ec54446c649ac98cd3d"
+  },
+  "meta": {
+    "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec/meta.json",
+    "sha256": "07b6f65e889cd0fe728d0b95b439902942069b3db6dad0b5f4bf55112ba3b702",
+    "bytes": 178355
+  },
+  "generator": {
+    "path": "/home/sc/adaptclip-reproduction/AdaptCLIP/dataset/mvtec.py",
+    "sha256": "358b58c503a0e95fdbd27ed88dcc2d4c164adf671e2afc93bed6ee4b4f10bdb6",
+    "bytes": 2347
+  },
+  "heldout_extracted_or_scored": false,
+  "passed": true
+}

@@ -1,0 +1,73 @@
+development screw 0 10 160
+development screw 1 10 160
+development screw 1 20 160
+development screw 1 30 160
+development screw 2 10 160
+development screw 2 20 160
+development screw 2 30 160
+development screw 4 10 160
+development screw 4 20 160
+development screw 4 30 160
+development bottle 0 10 83
+development bottle 1 10 83
+development bottle 1 20 83
+development bottle 1 30 83
+development bottle 2 10 83
+development bottle 2 20 83
+development bottle 2 30 83
+development bottle 4 10 83
+development bottle 4 20 83
+development bottle 4 30 83
+development grid 0 10 78
+development grid 1 10 78
+development grid 1 20 78
+development grid 1 30 78
+development grid 2 10 78
+development grid 2 20 78
+development grid 2 30 78
+development grid 4 10 78
+development grid 4 20 78
+development grid 4 30 78
+validation carpet 0 10 117
+validation carpet 1 10 117
+validation carpet 1 20 117
+validation carpet 1 30 117
+validation carpet 2 10 117
+validation carpet 2 20 117
+validation carpet 2 30 117
+validation carpet 4 10 117
+validation carpet 4 20 117
+validation carpet 4 30 117
+validation capsule 0 10 132
+validation capsule 1 10 132
+validation capsule 1 20 132
+validation capsule 1 30 132
+validation capsule 2 10 132
+validation capsule 2 20 132
+validation capsule 2 30 132
+validation capsule 4 10 132
+validation capsule 4 20 132
+validation capsule 4 30 132
+	Command being timed: "/home/sc/adaptclip-reproduction/unified-evaluation/env/bin/python -B code/collect.py --stage /home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1 --out /home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/handoff --adapter-dir /home/sc/adaptclip-reproduction/unified-evaluation/tools/v2 --evaluator /home/sc/adaptclip-reproduction/unified-evaluation/tools/v2/main_evaluate.py --source-main 71d1bacbb047e309598b3fc34d4c31fc30518af0"
+	User time (seconds): 51.93
+	System time (seconds): 2.30
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:54.28
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 643440
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 62
+	Minor (reclaiming a frame) page faults: 410277
+	Voluntary context switches: 85
+	Involuntary context switches: 433
+	Swaps: 0
+	File system inputs: 7352
+	File system outputs: 2744
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

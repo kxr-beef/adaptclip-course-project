@@ -1,0 +1,2 @@
+normal_samples 51 anomaly_samples 198
+{'carpet': {'train_normal': 280, 'test': 117, 'normal': 28, 'anomalous': 89}, 'capsule': {'train_normal': 219, 'test': 132, 'normal': 23, 'anomalous': 109}}
