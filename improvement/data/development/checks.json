@@ -1,0 +1,1791 @@
+{
+  "passed": true,
+  "scope": "development",
+  "source_main_commit": "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+  "command_argv": [
+    "/home/sc/adaptclip-reproduction/unified-evaluation/env/bin/python",
+    "code/collect.py",
+    "--stage",
+    "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+    "--out",
+    "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/handoff",
+    "--adapter-dir",
+    "/home/sc/adaptclip-reproduction/unified-evaluation/tools/v2",
+    "--evaluator",
+    "/home/sc/adaptclip-reproduction/unified-evaluation/tools/v2/main_evaluate.py",
+    "--source-main",
+    "71d1bacbb047e309598b3fc34d4c31fc30518af0"
+  ],
+  "elapsed_seconds": 3.934711947105825,
+  "meta": {
+    "path": "/home/sc/adaptclip-reproduction/data/mvtec/meta.json",
+    "sha256": "05f8d57da8c147d1183e9dab005922f6960c22be567602ce10afdbb59698e322",
+    "bytes": 262046
+  },
+  "exporter": {
+    "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/collect.py",
+    "sha256": "b009c23787ebc9d040aeaca10d6c0209634803fee02feba4d55d3d22939af292",
+    "bytes": 11725
+  },
+  "evaluator": {
+    "path": "/home/sc/adaptclip-reproduction/unified-evaluation/tools/v2/main_evaluate.py",
+    "sha256": "e31e89e30bd9aa2b9ba8e87aeb43b2796f896019ced862033fae0f3a2dd0b4a8",
+    "bytes": 7953
+  },
+  "tolerance_score_0_to_1": 2e-06,
+  "frozen_inference_versions": {
+    "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+    "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+    "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+    "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6"
+  },
+  "published_unified_metrics": {
+    "path": "/home/sc/adaptclip-reproduction/unified-evaluation/all_30_v2/per_group.csv",
+    "sha256": "5b923c1abd02dff3e29333e44747a68badc7b11bf99053e0643be807eda3ff54",
+    "bytes": 16775
+  },
+  "row_counts": {
+    "component_scores.csv": 2889,
+    "zero_scores.csv": 321,
+    "original_metrics.csv": 30,
+    "reference_positions.csv": 63
+  },
+  "reused_component_groups": 6,
+  "auxiliary_data_receipt": null,
+  "groups": [
+    {
+      "category": "screw",
+      "shot": 0,
+      "seed": 10,
+      "passed": true,
+      "rows": 160,
+      "method": "reuse_frozen_zero_shot",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": null,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 85.85775773724123,
+        "I-AUPR": 93.83893408989832,
+        "P-AUROC": 97.89542605616846,
+        "P-AUPR": 28.752120534030208
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-full-v1/data/image_scores.csv",
+        "sha256": "9ad0b729121370d4c76319d134556481cec1b291ae9eb2bca2dec8ee4939d166",
+        "bytes": 522110
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official/gt_masks.npy",
+          "sha256": "b5c366553f20c5ac1facbe4f55c0c932caad28be4cab50259a9af56054a46f57",
+          "bytes": 171727488
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official/pr_anomalys.npy",
+          "sha256": "3929ce4aa706393eaa8994027239f19161028c8fa49a5e70a1bf112116cb562b",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_0/seed_10/official/pr_masks.npy",
+          "sha256": "7d395fb839f84c7097a8aef75179687133b7b6055b71f1dd1a8345c64b856041",
+          "bytes": 171727488
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "screw",
+      "shot": 1,
+      "seed": 10,
+      "passed": true,
+      "rows": 160,
+      "method": "replayed_original_reference_list",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "screw/train/good/137.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 4.434987316281891e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 73.7856118056979,
+        "I-AUPR": 87.6737507168148,
+        "P-AUROC": 97.4286290436614,
+        "P-AUPR": 14.701232527873545
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/screw/shot_1/seed_10/component_scores.csv",
+        "sha256": "252bcad83b8e87baa93f8ff8caf98d2f11eed134e9800b3e0556365705bc2be8",
+        "bytes": 29739
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10/official/gt_masks.npy",
+          "sha256": "b5c366553f20c5ac1facbe4f55c0c932caad28be4cab50259a9af56054a46f57",
+          "bytes": 171727488
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10/official/pr_anomalys.npy",
+          "sha256": "2f418dadc586fb50a68f77a522b6de471626a1b2813c7419b304e5f44558ab3f",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_10/official/pr_masks.npy",
+          "sha256": "ebe8eca77bf00e63e9cbb7b76dbbbc616a9c75463d638127567e2501ce098271",
+          "bytes": 171727488
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "screw",
+      "shot": 1,
+      "seed": 20,
+      "passed": true,
+      "rows": 160,
+      "method": "replayed_original_reference_list",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "screw/train/good/291.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 3.934071224342972e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 69.54293912687027,
+        "I-AUPR": 86.16985272975725,
+        "P-AUROC": 97.40181331976262,
+        "P-AUPR": 24.026023497862013
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/screw/shot_1/seed_20/component_scores.csv",
+        "sha256": "74086ff369e76e9af859b719c7267c98b9628109c525e07d96a0a8e4cc5b1929",
+        "bytes": 29746
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_20/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_20/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_20/official/gt_masks.npy",
+          "sha256": "b5c366553f20c5ac1facbe4f55c0c932caad28be4cab50259a9af56054a46f57",
+          "bytes": 171727488
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_20/official/pr_anomalys.npy",
+          "sha256": "5da060b4c34ef811f7acd9818b772a2e89227d424103c3da79ed33b7574869c4",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_20/official/pr_masks.npy",
+          "sha256": "6d302afe69e1397a3ee7c62ec1b0cc4ce659625dfcb6bd96c67d2c3dc10d465e",
+          "bytes": 171727488
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "screw",
+      "shot": 1,
+      "seed": 30,
+      "passed": true,
+      "rows": 160,
+      "method": "replayed_original_reference_list",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "screw/train/good/037.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 4.2125096688661046e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 78.7661406025825,
+        "I-AUPR": 90.83177520676567,
+        "P-AUROC": 97.72129711729379,
+        "P-AUPR": 19.70204084170452
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/screw/shot_1/seed_30/component_scores.csv",
+        "sha256": "bb52cd9ed19e29f5bc705bd21af2041a1611cafc105dd93c593896ce642d5987",
+        "bytes": 29780
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_30/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_30/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_30/official/gt_masks.npy",
+          "sha256": "b5c366553f20c5ac1facbe4f55c0c932caad28be4cab50259a9af56054a46f57",
+          "bytes": 171727488
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_30/official/pr_anomalys.npy",
+          "sha256": "52749e7639b7458d88c1f942d7b23f8301dc6f714332cfd143df530ed401a941",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_1/seed_30/official/pr_masks.npy",
+          "sha256": "fb8add20a437efefc4ff705ec6d33fd775584e60bf70b1a2e65c37ba56f08230",
+          "bytes": 171727488
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "screw",
+      "shot": 2,
+      "seed": 10,
+      "passed": true,
+      "rows": 160,
+      "method": "reuse_previous_component_export",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "screw/train/good/137.png",
+        "screw/train/good/125.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 4.396167774256554e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 82.90633326501332,
+        "I-AUPR": 93.08459315666128,
+        "P-AUROC": 97.98429508970919,
+        "P-AUPR": 25.07484303953373
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-components-v1/screw_2shot_seed10/component_scores.csv",
+        "sha256": "3262b727c0d55d35056aa230585638829326893fa54ec69c09255a9ba8a85fcd",
+        "bytes": 29208
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_10/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_10/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_10/official/gt_masks.npy",
+          "sha256": "b5c366553f20c5ac1facbe4f55c0c932caad28be4cab50259a9af56054a46f57",
+          "bytes": 171727488
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_10/official/pr_anomalys.npy",
+          "sha256": "548f4779cc1eeb8a383cdd648bdc8052da2cb3f2d8ac6e9d26ea163640ebaeb3",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_10/official/pr_masks.npy",
+          "sha256": "3dcbbe4bd12f5529f01d0d2e277c9b9b2d7f3c17e1cc2362849e838234f323be",
+          "bytes": 171727488
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "screw",
+      "shot": 2,
+      "seed": 20,
+      "passed": true,
+      "rows": 160,
+      "method": "replayed_original_reference_list",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "screw/train/good/291.png",
+        "screw/train/good/090.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 3.424055594614117e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 76.24513219922116,
+        "I-AUPR": 89.48044862879112,
+        "P-AUROC": 97.8586595279044,
+        "P-AUPR": 23.477752456659577
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/screw/shot_2/seed_20/component_scores.csv",
+        "sha256": "76f3cfc529b81f4d10ad7dee107bd87db116c5429cc4551a9536c81853b2b771",
+        "bytes": 29745
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_20/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_20/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_20/official/gt_masks.npy",
+          "sha256": "b5c366553f20c5ac1facbe4f55c0c932caad28be4cab50259a9af56054a46f57",
+          "bytes": 171727488
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_20/official/pr_anomalys.npy",
+          "sha256": "230d077ebe28c51e2347a4e499a0a82d8c54dd6eba64609e903e06bfc36dc5ae",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_20/official/pr_masks.npy",
+          "sha256": "e4d465906cfd7f355574c887aede393d3bffe6a631090332833f4dfeb09c9826",
+          "bytes": 171727488
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "screw",
+      "shot": 2,
+      "seed": 30,
+      "passed": true,
+      "rows": 160,
+      "method": "replayed_original_reference_list",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "screw/train/good/037.png",
+        "screw/train/good/037.png"
+      ],
+      "reference_count_duplicates": 1,
+      "formula_max_abs": 4.2125096688661046e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 78.7661406025825,
+        "I-AUPR": 90.83177520676567,
+        "P-AUROC": 97.72129711729379,
+        "P-AUPR": 19.70204084170452
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/screw/shot_2/seed_30/component_scores.csv",
+        "sha256": "8ce4936695ea0507742c6173240d7692a015ada825638ada5272e68feeb661ed",
+        "bytes": 29780
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_30/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_30/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_30/official/gt_masks.npy",
+          "sha256": "b5c366553f20c5ac1facbe4f55c0c932caad28be4cab50259a9af56054a46f57",
+          "bytes": 171727488
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_30/official/pr_anomalys.npy",
+          "sha256": "52749e7639b7458d88c1f942d7b23f8301dc6f714332cfd143df530ed401a941",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_2/seed_30/official/pr_masks.npy",
+          "sha256": "fb8add20a437efefc4ff705ec6d33fd775584e60bf70b1a2e65c37ba56f08230",
+          "bytes": 171727488
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "screw",
+      "shot": 4,
+      "seed": 10,
+      "passed": true,
+      "rows": 160,
+      "method": "reuse_previous_component_export",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "screw/train/good/137.png",
+        "screw/train/good/125.png",
+        "screw/train/good/292.png",
+        "screw/train/good/207.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 3.4667612169858586e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 84.25906948145112,
+        "I-AUPR": 93.38110804195867,
+        "P-AUROC": 98.27160526471171,
+        "P-AUPR": 27.1728173547587
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-components-v1/screw_4shot_seed10/component_scores.csv",
+        "sha256": "c9c8eadaa04ba5dfb97cddca43ed9990db03d08f3bf38a06f38d04063f9b39a8",
+        "bytes": 29178
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official/gt_masks.npy",
+          "sha256": "b5c366553f20c5ac1facbe4f55c0c932caad28be4cab50259a9af56054a46f57",
+          "bytes": 171727488
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official/pr_anomalys.npy",
+          "sha256": "fca79f80d9c690d59d2fb200d915705edab7e36886676765b9e6b2f466e184da",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_10/official/pr_masks.npy",
+          "sha256": "9a83014d8af550d746ae8f52bac3b0ba3afd226e2cc18d70a8190b5cf58036c1",
+          "bytes": 171727488
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "screw",
+      "shot": 4,
+      "seed": 20,
+      "passed": true,
+      "rows": 160,
+      "method": "replayed_original_reference_list",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "screw/train/good/291.png",
+        "screw/train/good/090.png",
+        "screw/train/good/207.png",
+        "screw/train/good/223.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 3.445085944298043e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 85.79626972740316,
+        "I-AUPR": 94.91666619251464,
+        "P-AUROC": 98.25604256242876,
+        "P-AUPR": 33.23622989639075
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/screw/shot_4/seed_20/component_scores.csv",
+        "sha256": "9d0a4fd865981f40b3b39bdede4a6cdbc326f8af133bb313f295860c4e1bae78",
+        "bytes": 29741
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_20/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_20/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_20/official/gt_masks.npy",
+          "sha256": "b5c366553f20c5ac1facbe4f55c0c932caad28be4cab50259a9af56054a46f57",
+          "bytes": 171727488
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_20/official/pr_anomalys.npy",
+          "sha256": "264d58255f8d05435e675f2f41914766dfb0d38f6971d987ea249685e0b35c5d",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_20/official/pr_masks.npy",
+          "sha256": "e6685cd95038388dcb35daafa8a3b022b45a3f12364029cc3d37a8a031f3b8e9",
+          "bytes": 171727488
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "screw",
+      "shot": 4,
+      "seed": 30,
+      "passed": true,
+      "rows": 160,
+      "method": "replayed_original_reference_list",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "screw/train/good/037.png",
+        "screw/train/good/037.png",
+        "screw/train/good/237.png",
+        "screw/train/good/173.png"
+      ],
+      "reference_count_duplicates": 1,
+      "formula_max_abs": 3.7618023807084455e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 77.90530846484937,
+        "I-AUPR": 90.30732802524622,
+        "P-AUROC": 98.09302179992527,
+        "P-AUPR": 29.82022975639919
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/screw/shot_4/seed_30/component_scores.csv",
+        "sha256": "a21c22335a5647912ace27b606566c0f199656a7997cd0ecac75d013d56bf3d3",
+        "bytes": 29774
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_30/official/query_paths.npy",
+          "sha256": "8c1ada1ebf75fbab907a0c10c15b76262b9768ead65a900fd2076a41d9849a3a",
+          "bytes": 50688
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_30/official/gt_anomalys.npy",
+          "sha256": "e36d048fd71e6e631ace9e0eef1c8e1916c97512643c1c80bed6f12b0b8bb8ba",
+          "bytes": 768
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_30/official/gt_masks.npy",
+          "sha256": "b5c366553f20c5ac1facbe4f55c0c932caad28be4cab50259a9af56054a46f57",
+          "bytes": 171727488
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_30/official/pr_anomalys.npy",
+          "sha256": "d2e72dc0e02840892d8009e58bf779178cc85119ad33339d38879bdec33d7e93",
+          "bytes": 768
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/screw/shot_4/seed_30/official/pr_masks.npy",
+          "sha256": "94918d6e638642261aef54346eb961317a0fe83973d550a51ebf8992780e531a",
+          "bytes": 171727488
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "bottle",
+      "shot": 0,
+      "seed": 10,
+      "passed": true,
+      "rows": 83,
+      "method": "reuse_frozen_zero_shot",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": null,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 90.71428571428571,
+        "I-AUPR": 97.11333210058459,
+        "P-AUROC": 92.40276804910768,
+        "P-AUPR": 60.27530031201612
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-full-v1/data/image_scores.csv",
+        "sha256": "9ad0b729121370d4c76319d134556481cec1b291ae9eb2bca2dec8ee4939d166",
+        "bytes": 522110
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/official/gt_anomalys.npy",
+          "sha256": "16302c0203cd82704e641accc3a95c40d0495e66c88eb98994b91fe6ce6bb490",
+          "bytes": 460
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/official/gt_masks.npy",
+          "sha256": "71b26108c9f6520a8bd1ea11059dcb8694ddab958c2d4881015354cb3d17248b",
+          "bytes": 89083696
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/official/pr_anomalys.npy",
+          "sha256": "cb82205cefa0ef35ca2814112ca5baae0b1b03921131012cfb8bc0ae48142976",
+          "bytes": 460
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_0/seed_10/official/pr_masks.npy",
+          "sha256": "0a6ce80f700b61c57eed99babf3771d7ac67e436e702c934cbcdc4342e25c5f2",
+          "bytes": 89083696
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "bottle",
+      "shot": 1,
+      "seed": 10,
+      "passed": true,
+      "rows": 83,
+      "method": "replayed_original_reference_list",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "bottle/train/good/010.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 4.6643290674275306e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 99.20634920634922,
+        "I-AUPR": 99.74454709555458,
+        "P-AUROC": 95.64876147522625,
+        "P-AUPR": 74.7987919113804
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/bottle/shot_1/seed_10/component_scores.csv",
+        "sha256": "62558f1b03304967d522a6d7e2fb600105c084b204f509f9c44de7ae178a31ee",
+        "bytes": 15788
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_10/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_10/official/gt_anomalys.npy",
+          "sha256": "16302c0203cd82704e641accc3a95c40d0495e66c88eb98994b91fe6ce6bb490",
+          "bytes": 460
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_10/official/gt_masks.npy",
+          "sha256": "71b26108c9f6520a8bd1ea11059dcb8694ddab958c2d4881015354cb3d17248b",
+          "bytes": 89083696
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_10/official/pr_anomalys.npy",
+          "sha256": "2937457176e22e3bbf78279e57049631ad29e8decd79f6a815826d71f40ac177",
+          "bytes": 460
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_10/official/pr_masks.npy",
+          "sha256": "208e2d3df611a7289e0cd034bdcd3205a4d342bd91fbae121820084d4b04c57b",
+          "bytes": 89083696
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "bottle",
+      "shot": 1,
+      "seed": 20,
+      "passed": true,
+      "rows": 83,
+      "method": "replayed_original_reference_list",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "bottle/train/good/107.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 4.907966333345115e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 98.88888888888889,
+        "I-AUPR": 99.64413238303453,
+        "P-AUROC": 95.68432521245097,
+        "P-AUPR": 75.5146808304532
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/bottle/shot_1/seed_20/component_scores.csv",
+        "sha256": "09ce27df24bace80714355a45fbdbd5abedc88d1a90cf8a25cda6e2ed97959f3",
+        "bytes": 15797
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_20/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_20/official/gt_anomalys.npy",
+          "sha256": "16302c0203cd82704e641accc3a95c40d0495e66c88eb98994b91fe6ce6bb490",
+          "bytes": 460
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_20/official/gt_masks.npy",
+          "sha256": "71b26108c9f6520a8bd1ea11059dcb8694ddab958c2d4881015354cb3d17248b",
+          "bytes": 89083696
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_20/official/pr_anomalys.npy",
+          "sha256": "26c3b9ecb3c7c156a491d8a5ce00bb63a14c90e142aceea1d18d82fe7bfbe2ec",
+          "bytes": 460
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_20/official/pr_masks.npy",
+          "sha256": "97668dd5474f0792cc60c69e94c29efaf2f1bf52fbd53483724f1ba086ae11ad",
+          "bytes": 89083696
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "bottle",
+      "shot": 1,
+      "seed": 30,
+      "passed": true,
+      "rows": 83,
+      "method": "replayed_original_reference_list",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "bottle/train/good/179.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 4.4558986667109224e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 99.12698412698413,
+        "I-AUPR": 99.71999094289356,
+        "P-AUROC": 95.63200810076417,
+        "P-AUPR": 75.0802023629334
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/bottle/shot_1/seed_30/component_scores.csv",
+        "sha256": "b600852f2c432766339666784b5f197d86460416a6112277dcea33d5b5286922",
+        "bytes": 15801
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_30/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_30/official/gt_anomalys.npy",
+          "sha256": "16302c0203cd82704e641accc3a95c40d0495e66c88eb98994b91fe6ce6bb490",
+          "bytes": 460
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_30/official/gt_masks.npy",
+          "sha256": "71b26108c9f6520a8bd1ea11059dcb8694ddab958c2d4881015354cb3d17248b",
+          "bytes": 89083696
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_30/official/pr_anomalys.npy",
+          "sha256": "b5724f0117d304a5d74af0abe5b9cf345e0d06f75860b7222ac52814c8948460",
+          "bytes": 460
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_1/seed_30/official/pr_masks.npy",
+          "sha256": "ae5c7dbd1ad7f2ab87180e13a67e352e7259e193c70326093a45208c6c23be30",
+          "bytes": 89083696
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "bottle",
+      "shot": 2,
+      "seed": 10,
+      "passed": true,
+      "rows": 83,
+      "method": "reuse_previous_component_export",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "bottle/train/good/010.png",
+        "bottle/train/good/111.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 4.321285906883077e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 99.12698412698413,
+        "I-AUPR": 99.72969619109503,
+        "P-AUROC": 95.75700654819084,
+        "P-AUPR": 75.34902287452498
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-components-v1/bottle_2shot_seed10/component_scores.csv",
+        "sha256": "62e57e4c0fb2cc96330edeac560eff046799752ac171ad84b8d9cddbe0814988",
+        "bytes": 15564
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_10/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_10/official/gt_anomalys.npy",
+          "sha256": "16302c0203cd82704e641accc3a95c40d0495e66c88eb98994b91fe6ce6bb490",
+          "bytes": 460
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_10/official/gt_masks.npy",
+          "sha256": "71b26108c9f6520a8bd1ea11059dcb8694ddab958c2d4881015354cb3d17248b",
+          "bytes": 89083696
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_10/official/pr_anomalys.npy",
+          "sha256": "3be5bc5d9a9bf22e7364319c1de0e8e8ab423a7efed07568ac52f5dcb54b58b0",
+          "bytes": 460
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_10/official/pr_masks.npy",
+          "sha256": "1a174846bc56dfec7c506ca8262a699a89b49ac3c856fa411e0c89ef0737c1b2",
+          "bytes": 89083696
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "bottle",
+      "shot": 2,
+      "seed": 20,
+      "passed": true,
+      "rows": 83,
+      "method": "replayed_original_reference_list",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "bottle/train/good/107.png",
+        "bottle/train/good/203.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 4.7272115555330174e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 99.52380952380952,
+        "I-AUPR": 99.8499846358909,
+        "P-AUROC": 95.85099510697876,
+        "P-AUPR": 76.37057169063236
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/bottle/shot_2/seed_20/component_scores.csv",
+        "sha256": "3b2f381ff09203b852d5d7aa1ca189e5c4c1b448e26250c37142f8a97b0a9251",
+        "bytes": 15820
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_20/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_20/official/gt_anomalys.npy",
+          "sha256": "16302c0203cd82704e641accc3a95c40d0495e66c88eb98994b91fe6ce6bb490",
+          "bytes": 460
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_20/official/gt_masks.npy",
+          "sha256": "71b26108c9f6520a8bd1ea11059dcb8694ddab958c2d4881015354cb3d17248b",
+          "bytes": 89083696
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_20/official/pr_anomalys.npy",
+          "sha256": "67126014f675bdcc0ca4d8299ed267dd9825ce3948c6f88b8a82cb90f363b682",
+          "bytes": 460
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_20/official/pr_masks.npy",
+          "sha256": "e6ddf68716892c667c5c2231e954a60693d5f6b5fbf2df5044a7824d54dff025",
+          "bytes": 89083696
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "bottle",
+      "shot": 2,
+      "seed": 30,
+      "passed": true,
+      "rows": 83,
+      "method": "replayed_original_reference_list",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "bottle/train/good/179.png",
+        "bottle/train/good/080.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 4.7777500733481304e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 99.04761904761905,
+        "I-AUPR": 99.69721383056421,
+        "P-AUROC": 95.81019631602231,
+        "P-AUPR": 75.86729051236675
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/bottle/shot_2/seed_30/component_scores.csv",
+        "sha256": "8a5ae1f60a53f3bb633c35d6bc87ae820c487c40efc83e7b2c740da1e20e09b9",
+        "bytes": 15832
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_30/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_30/official/gt_anomalys.npy",
+          "sha256": "16302c0203cd82704e641accc3a95c40d0495e66c88eb98994b91fe6ce6bb490",
+          "bytes": 460
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_30/official/gt_masks.npy",
+          "sha256": "71b26108c9f6520a8bd1ea11059dcb8694ddab958c2d4881015354cb3d17248b",
+          "bytes": 89083696
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_30/official/pr_anomalys.npy",
+          "sha256": "fcbaa35221152fea7d2a66570cc79295b125972a2e1f51678a7d1fcb6eb494cc",
+          "bytes": 460
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_2/seed_30/official/pr_masks.npy",
+          "sha256": "2365984bf2e761c606fdef85bff6c663661bdc19cc12c39a61514de311750bf2",
+          "bytes": 89083696
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "bottle",
+      "shot": 4,
+      "seed": 10,
+      "passed": true,
+      "rows": 83,
+      "method": "reuse_previous_component_export",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "bottle/train/good/010.png",
+        "bottle/train/good/111.png",
+        "bottle/train/good/046.png",
+        "bottle/train/good/200.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 4.959536648030394e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 99.28571428571429,
+        "I-AUPR": 99.7684249095783,
+        "P-AUROC": 95.85119472033283,
+        "P-AUPR": 76.01454548210701
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-components-v1/bottle_4shot_seed10/component_scores.csv",
+        "sha256": "89dd9c2e367dad701b132a9038e265d38c9ef47e5cafd21966cc2973f6bf51c3",
+        "bytes": 15556
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_10/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_10/official/gt_anomalys.npy",
+          "sha256": "16302c0203cd82704e641accc3a95c40d0495e66c88eb98994b91fe6ce6bb490",
+          "bytes": 460
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_10/official/gt_masks.npy",
+          "sha256": "71b26108c9f6520a8bd1ea11059dcb8694ddab958c2d4881015354cb3d17248b",
+          "bytes": 89083696
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_10/official/pr_anomalys.npy",
+          "sha256": "c9dd063ca7e46fed250c2a8040785f2a0792ae7920ded9002e442745acc197c4",
+          "bytes": 460
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_10/official/pr_masks.npy",
+          "sha256": "52fce370afc25ced1f9b5ea2d0ffbcb8d799b57c82414da46e826d5daaee0e6d",
+          "bytes": 89083696
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "bottle",
+      "shot": 4,
+      "seed": 20,
+      "passed": true,
+      "rows": 83,
+      "method": "replayed_original_reference_list",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "bottle/train/good/107.png",
+        "bottle/train/good/203.png",
+        "bottle/train/good/068.png",
+        "bottle/train/good/044.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 4.512805817924459e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 99.68253968253968,
+        "I-AUPR": 99.89956844937987,
+        "P-AUROC": 95.98923088221366,
+        "P-AUPR": 76.96100925451556
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/bottle/shot_4/seed_20/component_scores.csv",
+        "sha256": "f770b8d4d51ce9cb98bbc5ee620d6854e4d853471f82f13772e98d12c833a0b8",
+        "bytes": 15827
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_20/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_20/official/gt_anomalys.npy",
+          "sha256": "16302c0203cd82704e641accc3a95c40d0495e66c88eb98994b91fe6ce6bb490",
+          "bytes": 460
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_20/official/gt_masks.npy",
+          "sha256": "71b26108c9f6520a8bd1ea11059dcb8694ddab958c2d4881015354cb3d17248b",
+          "bytes": 89083696
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_20/official/pr_anomalys.npy",
+          "sha256": "cad4f717ef05e6ab30602c0059cf5777f3f300757ab56247c7264a4a954ef669",
+          "bytes": 460
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_20/official/pr_masks.npy",
+          "sha256": "01a441d3d8550c248c7b37402440d6a9c0ee5525487f6e3102680443d4ed0eaa",
+          "bytes": 89083696
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "bottle",
+      "shot": 4,
+      "seed": 30,
+      "passed": true,
+      "rows": 83,
+      "method": "replayed_original_reference_list",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "bottle/train/good/179.png",
+        "bottle/train/good/080.png",
+        "bottle/train/good/000.png",
+        "bottle/train/good/080.png"
+      ],
+      "reference_count_duplicates": 1,
+      "formula_max_abs": 5.462490099139572e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 99.36507936507937,
+        "I-AUPR": 99.79856918513164,
+        "P-AUROC": 95.88492232590362,
+        "P-AUPR": 76.2700387457518
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/bottle/shot_4/seed_30/component_scores.csv",
+        "sha256": "8e6e07fc49305192d3fd9ab2342f4ed48fd5352a2ccb6f7fca58b0f51341251e",
+        "bytes": 15797
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_30/official/query_paths.npy",
+          "sha256": "07e8c3470a162f0c484c124011f1d16edb73d573effb3c2d9b3d7653ba5f9ce4",
+          "bytes": 25360
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_30/official/gt_anomalys.npy",
+          "sha256": "16302c0203cd82704e641accc3a95c40d0495e66c88eb98994b91fe6ce6bb490",
+          "bytes": 460
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_30/official/gt_masks.npy",
+          "sha256": "71b26108c9f6520a8bd1ea11059dcb8694ddab958c2d4881015354cb3d17248b",
+          "bytes": 89083696
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_30/official/pr_anomalys.npy",
+          "sha256": "ee96ca36896b2f3ca1ee485aa8637e4198b2f7ee4045d6db7f764ec052acfcc4",
+          "bytes": 460
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/bottle/shot_4/seed_30/official/pr_masks.npy",
+          "sha256": "6dbf786dab65d1bc5786cc9d1f81449fc21934ea42c8584079188a7958cc5d00",
+          "bytes": 89083696
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "grid",
+      "shot": 0,
+      "seed": 10,
+      "passed": true,
+      "rows": 78,
+      "method": "reuse_frozen_zero_shot",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": null,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 98.9139515455305,
+        "I-AUPR": 99.62653386582473,
+        "P-AUROC": 97.42724528166892,
+        "P-AUPR": 27.516551762732284
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-full-v1/data/image_scores.csv",
+        "sha256": "9ad0b729121370d4c76319d134556481cec1b291ae9eb2bca2dec8ee4939d166",
+        "bytes": 522110
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/official/gt_anomalys.npy",
+          "sha256": "e671695d1377a7f8de72f599cf8d20e67edbdec60833a710b529b0fdb227dd62",
+          "bytes": 440
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/official/gt_masks.npy",
+          "sha256": "155f147b91c4a2e80bcef661e6dac664ff1e2b3da8029806e45499073b50b708",
+          "bytes": 83717216
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/official/pr_anomalys.npy",
+          "sha256": "bd3d6b7a07dfcf662210c5ef943a30acef555875099e6bf20eaa3b36bb9a5784",
+          "bytes": 440
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_0/seed_10/official/pr_masks.npy",
+          "sha256": "4ebf27bc23f1c56d841b67c617b72c84b2b998a8ef5653d8c128b9cf68a54198",
+          "bytes": 83717216
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "grid",
+      "shot": 1,
+      "seed": 10,
+      "passed": true,
+      "rows": 78,
+      "method": "replayed_original_reference_list",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "grid/train/good/065.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 3.1165848013436914e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 91.89640768588137,
+        "I-AUPR": 97.32397291600037,
+        "P-AUROC": 96.10719487142015,
+        "P-AUPR": 35.756375162059015
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/grid/shot_1/seed_10/component_scores.csv",
+        "sha256": "1de7be9a1fc5abd2be2f298a6345765645a96920f8d282073399ba1d1ec0b9f8",
+        "bytes": 13883
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_10/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_10/official/gt_anomalys.npy",
+          "sha256": "e671695d1377a7f8de72f599cf8d20e67edbdec60833a710b529b0fdb227dd62",
+          "bytes": 440
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_10/official/gt_masks.npy",
+          "sha256": "155f147b91c4a2e80bcef661e6dac664ff1e2b3da8029806e45499073b50b708",
+          "bytes": 83717216
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_10/official/pr_anomalys.npy",
+          "sha256": "af4ba481a098dd488a768c549774d7be844d3a11b21290b5e74c47a6442ac400",
+          "bytes": 440
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_10/official/pr_masks.npy",
+          "sha256": "9b5a58f49e824d7e6f7162ced9c06578ae79cd60820c9b64c4a0e919a0145745",
+          "bytes": 83717216
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "grid",
+      "shot": 1,
+      "seed": 20,
+      "passed": true,
+      "rows": 78,
+      "method": "replayed_original_reference_list",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "grid/train/good/107.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 4.798185521126541e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 93.48370927318295,
+        "I-AUPR": 97.81392659216084,
+        "P-AUROC": 96.71522150685885,
+        "P-AUPR": 35.48586838555411
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/grid/shot_1/seed_20/component_scores.csv",
+        "sha256": "3cf592ebd51328c0af81078d94b2e24ac73d32e8746fa835c646cbc25afcf07f",
+        "bytes": 13867
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_20/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_20/official/gt_anomalys.npy",
+          "sha256": "e671695d1377a7f8de72f599cf8d20e67edbdec60833a710b529b0fdb227dd62",
+          "bytes": 440
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_20/official/gt_masks.npy",
+          "sha256": "155f147b91c4a2e80bcef661e6dac664ff1e2b3da8029806e45499073b50b708",
+          "bytes": 83717216
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_20/official/pr_anomalys.npy",
+          "sha256": "cdc17ed36cf8006a389fbc3a411d1179515806a73028a3b13a4b47599677cd67",
+          "bytes": 440
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_20/official/pr_masks.npy",
+          "sha256": "58eb64ecb623433030c0a394b1468fc5daeb9ef09e0560f0195b73eb18dad179",
+          "bytes": 83717216
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "grid",
+      "shot": 1,
+      "seed": 30,
+      "passed": true,
+      "rows": 78,
+      "method": "replayed_original_reference_list",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "grid/train/good/069.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 3.723504721220294e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 91.14452798663325,
+        "I-AUPR": 97.02544980504044,
+        "P-AUROC": 96.63531048380142,
+        "P-AUPR": 36.285117232499196
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/grid/shot_1/seed_30/component_scores.csv",
+        "sha256": "0de3ac78a2d64e6b24fdcd7182053f893ab8385e1678683071e5f542123e73c0",
+        "bytes": 13895
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_30/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_30/official/gt_anomalys.npy",
+          "sha256": "e671695d1377a7f8de72f599cf8d20e67edbdec60833a710b529b0fdb227dd62",
+          "bytes": 440
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_30/official/gt_masks.npy",
+          "sha256": "155f147b91c4a2e80bcef661e6dac664ff1e2b3da8029806e45499073b50b708",
+          "bytes": 83717216
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_30/official/pr_anomalys.npy",
+          "sha256": "23c6d0693835248ab145df3a6805f46a0bed02ac29177ee71278b6374a6cd5e8",
+          "bytes": 440
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_1/seed_30/official/pr_masks.npy",
+          "sha256": "262551f42268c68a8e6593f398336889905f96742ef7384da8be528a478862c2",
+          "bytes": 83717216
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "grid",
+      "shot": 2,
+      "seed": 10,
+      "passed": true,
+      "rows": 78,
+      "method": "reuse_previous_component_export",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "grid/train/good/065.png",
+        "grid/train/good/045.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 3.502097856156183e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 91.22807017543859,
+        "I-AUPR": 97.0963531149955,
+        "P-AUROC": 97.40589606408027,
+        "P-AUPR": 37.18498521646865
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-components-v1/grid_2shot_seed10/component_scores.csv",
+        "sha256": "a35c534efcfd5d2ab17dc0e2386335249b290ba6fd783e42485986819aa9ecf0",
+        "bytes": 13658
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_10/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_10/official/gt_anomalys.npy",
+          "sha256": "e671695d1377a7f8de72f599cf8d20e67edbdec60833a710b529b0fdb227dd62",
+          "bytes": 440
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_10/official/gt_masks.npy",
+          "sha256": "155f147b91c4a2e80bcef661e6dac664ff1e2b3da8029806e45499073b50b708",
+          "bytes": 83717216
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_10/official/pr_anomalys.npy",
+          "sha256": "c5df139288e9d1ac80cb28f22f2b8d54948982291c8a2445854c12b5ffd2972a",
+          "bytes": 440
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_10/official/pr_masks.npy",
+          "sha256": "de26661906500abeb61cf57181c1698cabfb6141c651e10226cf700dc00d2be7",
+          "bytes": 83717216
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "grid",
+      "shot": 2,
+      "seed": 20,
+      "passed": true,
+      "rows": 78,
+      "method": "replayed_original_reference_list",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "grid/train/good/107.png",
+        "grid/train/good/082.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 3.3140568567180395e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 97.3266499582289,
+        "I-AUPR": 99.06000407304353,
+        "P-AUROC": 97.80952928360014,
+        "P-AUPR": 40.76692295831641
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/grid/shot_2/seed_20/component_scores.csv",
+        "sha256": "6ed1f551752097a753a2f8ae2e699e8a9fafd07b2874ada01e835585d056f9c4",
+        "bytes": 13902
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_20/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_20/official/gt_anomalys.npy",
+          "sha256": "e671695d1377a7f8de72f599cf8d20e67edbdec60833a710b529b0fdb227dd62",
+          "bytes": 440
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_20/official/gt_masks.npy",
+          "sha256": "155f147b91c4a2e80bcef661e6dac664ff1e2b3da8029806e45499073b50b708",
+          "bytes": 83717216
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_20/official/pr_anomalys.npy",
+          "sha256": "26929f9c1c06c636d5900626d7c0619d9b1812a9a012e397de8ab708654d2b54",
+          "bytes": 440
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_20/official/pr_masks.npy",
+          "sha256": "011b2cd86731ca6494990df91cd71e5b35297636aaf255be90dcc3b63b2a63e2",
+          "bytes": 83717216
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "grid",
+      "shot": 2,
+      "seed": 30,
+      "passed": true,
+      "rows": 78,
+      "method": "replayed_original_reference_list",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "grid/train/good/069.png",
+        "grid/train/good/157.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 4.416608739843397e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 91.06098579782791,
+        "I-AUPR": 96.98413180150287,
+        "P-AUROC": 96.90891053090597,
+        "P-AUPR": 35.45172191425638
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/grid/shot_2/seed_30/component_scores.csv",
+        "sha256": "828c6b2e323cd1ec220771a354e926c995d5631adf5ca0dbb0cda35ab63f9445",
+        "bytes": 13890
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_30/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_30/official/gt_anomalys.npy",
+          "sha256": "e671695d1377a7f8de72f599cf8d20e67edbdec60833a710b529b0fdb227dd62",
+          "bytes": 440
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_30/official/gt_masks.npy",
+          "sha256": "155f147b91c4a2e80bcef661e6dac664ff1e2b3da8029806e45499073b50b708",
+          "bytes": 83717216
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_30/official/pr_anomalys.npy",
+          "sha256": "4e4d6d645fe7ed824120934d08e0846d6e2f537b3dad117ba1c8afd9616c701e",
+          "bytes": 440
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_2/seed_30/official/pr_masks.npy",
+          "sha256": "a6224cdd16f8e5755527fb9d54e05ac53bb9a49e63c414d1fb6f16e73bd6a4d9",
+          "bytes": 83717216
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "grid",
+      "shot": 4,
+      "seed": 10,
+      "passed": true,
+      "rows": 78,
+      "method": "reuse_previous_component_export",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "grid/train/good/065.png",
+        "grid/train/good/045.png",
+        "grid/train/good/156.png",
+        "grid/train/good/079.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 2.4088428918211946e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 96.2406015037594,
+        "I-AUPR": 98.74296937906966,
+        "P-AUROC": 97.82847448079465,
+        "P-AUPR": 40.639841612017705
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/diagnosis-stage/c-components-v1/grid_4shot_seed10/component_scores.csv",
+        "sha256": "c1195639b24e357648622b9a1a1e59735cc8de42e1dc1245a7980b5d0b357ccc",
+        "bytes": 13674
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_10/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_10/official/gt_anomalys.npy",
+          "sha256": "e671695d1377a7f8de72f599cf8d20e67edbdec60833a710b529b0fdb227dd62",
+          "bytes": 440
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_10/official/gt_masks.npy",
+          "sha256": "155f147b91c4a2e80bcef661e6dac664ff1e2b3da8029806e45499073b50b708",
+          "bytes": 83717216
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_10/official/pr_anomalys.npy",
+          "sha256": "4e0aa4f615e54af0b5a61a61b96e238a1ae9a10e38369b544a901f5860bbaa05",
+          "bytes": 440
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_10/official/pr_masks.npy",
+          "sha256": "ddd8cd467d16e9855b629256ea45996df0a0eddf3b7ea9710d0eb9f0a0a86a93",
+          "bytes": 83717216
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "grid",
+      "shot": 4,
+      "seed": 20,
+      "passed": true,
+      "rows": 78,
+      "method": "replayed_original_reference_list",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "grid/train/good/107.png",
+        "grid/train/good/082.png",
+        "grid/train/good/255.png",
+        "grid/train/good/055.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 3.470793730198096e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 96.99248120300751,
+        "I-AUPR": 98.91444642359515,
+        "P-AUROC": 97.83366736497871,
+        "P-AUPR": 42.929503692906835
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/grid/shot_4/seed_20/component_scores.csv",
+        "sha256": "55aab623e9faf9e0ec23472681ce2f751a0b53de1a05a264abefafacf7d82c95",
+        "bytes": 13912
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_20/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_20/official/gt_anomalys.npy",
+          "sha256": "e671695d1377a7f8de72f599cf8d20e67edbdec60833a710b529b0fdb227dd62",
+          "bytes": 440
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_20/official/gt_masks.npy",
+          "sha256": "155f147b91c4a2e80bcef661e6dac664ff1e2b3da8029806e45499073b50b708",
+          "bytes": 83717216
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_20/official/pr_anomalys.npy",
+          "sha256": "3ee94b768464cb7dadf0fbc64b81aaf4e99f80b946089f54ae1d523fc93b67d0",
+          "bytes": 440
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_20/official/pr_masks.npy",
+          "sha256": "0ec32311f8592486564bce279f93aad6ba6c305845bb0af361ffa7d9755c12bc",
+          "bytes": 83717216
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    },
+    {
+      "category": "grid",
+      "shot": 4,
+      "seed": 30,
+      "passed": true,
+      "rows": 78,
+      "method": "replayed_original_reference_list",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "grid/train/good/069.png",
+        "grid/train/good/157.png",
+        "grid/train/good/253.png",
+        "grid/train/good/069.png"
+      ],
+      "reference_count_duplicates": 1,
+      "formula_max_abs": 4.5583888497180425e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 91.89640768588137,
+        "I-AUPR": 97.2525935628923,
+        "P-AUROC": 96.97092292935456,
+        "P-AUPR": 36.53934783247698
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/grid/shot_4/seed_30/component_scores.csv",
+        "sha256": "ac67f92fadfb5043a0c8cde25546c828fb669369b8c218f3130b12a178ba6ac7",
+        "bytes": 13881
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_30/official/query_paths.npy",
+          "sha256": "f0f252cf1432d4139533c85c6d2bfed094529fab77835686981d995aa0a5a33f",
+          "bytes": 25088
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_30/official/gt_anomalys.npy",
+          "sha256": "e671695d1377a7f8de72f599cf8d20e67edbdec60833a710b529b0fdb227dd62",
+          "bytes": 440
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_30/official/gt_masks.npy",
+          "sha256": "155f147b91c4a2e80bcef661e6dac664ff1e2b3da8029806e45499073b50b708",
+          "bytes": 83717216
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_30/official/pr_anomalys.npy",
+          "sha256": "fac81f6501639d7561088ef9e187db0b33e5755a8c184f131a94da07e3e3a1dd",
+          "bytes": 440
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/results/v1/grid/shot_4/seed_30/official/pr_masks.npy",
+          "sha256": "234f100a985847a143876a012686086adb4ad4dadd950664626517f1d72ead45",
+          "bytes": 83717216
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true
+    }
+  ],
+  "outputs": {
+    "component_scores.csv": {
+      "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/handoff/development/component_scores.csv",
+      "sha256": "c137c64081716144833828edae336fbce65272138825d7ae6f13d9cd6bc67f8b",
+      "bytes": 531235
+    },
+    "zero_scores.csv": {
+      "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/handoff/development/zero_scores.csv",
+      "sha256": "a87de652cc38aed886cea475c68b451d048866b2d14a7d94775be61a9fabadf7",
+      "bytes": 34078
+    },
+    "original_metrics.csv": {
+      "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/handoff/development/original_metrics.csv",
+      "sha256": "096d2577fa6aa303eb3a63cc3ee095f9fa34bbdbe98240e5130c0bad3491220e",
+      "bytes": 10383
+    },
+    "reference_positions.csv": {
+      "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/handoff/development/reference_positions.csv",
+      "sha256": "0af1017538b8807dcacd09947ef5f7eb9e827eb5d98805b1970e488fbe9b8d79",
+      "bytes": 2453
+    }
+  },
+  "heldout_classes_scored": false,
+  "lambda_selected_or_tuned": false
+}

@@ -1,0 +1,1610 @@
+{
+  "passed": true,
+  "replayed_development_groups": 21,
+  "auxiliary_inference_groups": 20,
+  "new_auxiliary_prediction_bytes": 5346131240,
+  "all_replayed_development_scores_and_heatmaps_bitwise_equal": true,
+  "code_sha256": {
+    "collect.py": "b009c23787ebc9d040aeaca10d6c0209634803fee02feba4d55d3d22939af292",
+    "diagnostic_components.py": "45b9968a94c64c04df39a28746573e76461467d33bb472a2b6b70d081d0827b4",
+    "export_components.py": "65d8001cef319c489279b71e8fa3a675e3ddcd105210fcc90bd712c13f51d225",
+    "export_inputs.py": "46303793b3b19691104fa09b3aa9a5bc75f7d5f435cd655717f624ed43165a7d",
+    "prepare_data.py": "278f06574268d07708fde6e1240520afc51d566bace0ed6b137866547df0dc64"
+  },
+  "run_scripts_sha256": {
+    "run.sh": "e1ca3c492fbcc5aeac2dbaacf8dfe90d302671ec03582361ac684d71760b4202",
+    "collect_when_ready.sh": "21a38cd6fbd488f6dd3485d61f03fff2b8af168c68350f8aef505953ec1f2ce7"
+  },
+  "unique_devices": [
+    "NVIDIA GeForce RTX 3090"
+  ],
+  "source_main_commit": "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+  "captures": [
+    {
+      "mode": "development",
+      "category": "bottle",
+      "shot": 1,
+      "seed": 10,
+      "rows": 83,
+      "formula_max_abs_error": 4.6643290674275306e-08,
+      "seconds": 16.579890756402165,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/bottle/shot_1/seed_10/component_scores.csv",
+        "sha256": "62558f1b03304967d522a6d7e2fb600105c084b204f509f9c44de7ae178a31ee",
+        "bytes": 15788
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "development",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+        "--category",
+        "bottle"
+      ],
+      "frozen_prediction_comparison": {
+        "pr_anomalys": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        },
+        "pr_masks": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "mode": "development",
+      "category": "bottle",
+      "shot": 1,
+      "seed": 20,
+      "rows": 83,
+      "formula_max_abs_error": 4.907966333345115e-08,
+      "seconds": 15.792303188238293,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/bottle/shot_1/seed_20/component_scores.csv",
+        "sha256": "09ce27df24bace80714355a45fbdbd5abedc88d1a90cf8a25cda6e2ed97959f3",
+        "bytes": 15797
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "development",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+        "--category",
+        "bottle"
+      ],
+      "frozen_prediction_comparison": {
+        "pr_anomalys": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        },
+        "pr_masks": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "mode": "development",
+      "category": "bottle",
+      "shot": 1,
+      "seed": 30,
+      "rows": 83,
+      "formula_max_abs_error": 4.4558986667109224e-08,
+      "seconds": 15.394706286955625,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/bottle/shot_1/seed_30/component_scores.csv",
+        "sha256": "b600852f2c432766339666784b5f197d86460416a6112277dcea33d5b5286922",
+        "bytes": 15801
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "development",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+        "--category",
+        "bottle"
+      ],
+      "frozen_prediction_comparison": {
+        "pr_anomalys": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        },
+        "pr_masks": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "mode": "development",
+      "category": "bottle",
+      "shot": 2,
+      "seed": 20,
+      "rows": 83,
+      "formula_max_abs_error": 4.7272115555330174e-08,
+      "seconds": 15.8089713989757,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/bottle/shot_2/seed_20/component_scores.csv",
+        "sha256": "3b2f381ff09203b852d5d7aa1ca189e5c4c1b448e26250c37142f8a97b0a9251",
+        "bytes": 15820
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "development",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+        "--category",
+        "bottle"
+      ],
+      "frozen_prediction_comparison": {
+        "pr_anomalys": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        },
+        "pr_masks": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "mode": "development",
+      "category": "bottle",
+      "shot": 2,
+      "seed": 30,
+      "rows": 83,
+      "formula_max_abs_error": 4.7777500733481304e-08,
+      "seconds": 15.910594306886196,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/bottle/shot_2/seed_30/component_scores.csv",
+        "sha256": "8a5ae1f60a53f3bb633c35d6bc87ae820c487c40efc83e7b2c740da1e20e09b9",
+        "bytes": 15832
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "development",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+        "--category",
+        "bottle"
+      ],
+      "frozen_prediction_comparison": {
+        "pr_anomalys": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        },
+        "pr_masks": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "mode": "development",
+      "category": "bottle",
+      "shot": 4,
+      "seed": 20,
+      "rows": 83,
+      "formula_max_abs_error": 4.512805817924459e-08,
+      "seconds": 16.24535839399323,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/bottle/shot_4/seed_20/component_scores.csv",
+        "sha256": "f770b8d4d51ce9cb98bbc5ee620d6854e4d853471f82f13772e98d12c833a0b8",
+        "bytes": 15827
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "development",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+        "--category",
+        "bottle"
+      ],
+      "frozen_prediction_comparison": {
+        "pr_anomalys": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        },
+        "pr_masks": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "mode": "development",
+      "category": "bottle",
+      "shot": 4,
+      "seed": 30,
+      "rows": 83,
+      "formula_max_abs_error": 5.462490099139572e-08,
+      "seconds": 16.265001132152975,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/bottle/shot_4/seed_30/component_scores.csv",
+        "sha256": "8e6e07fc49305192d3fd9ab2342f4ed48fd5352a2ccb6f7fca58b0f51341251e",
+        "bytes": 15797
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "development",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+        "--category",
+        "bottle"
+      ],
+      "frozen_prediction_comparison": {
+        "pr_anomalys": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        },
+        "pr_masks": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "mode": "development",
+      "category": "grid",
+      "shot": 1,
+      "seed": 10,
+      "rows": 78,
+      "formula_max_abs_error": 3.1165848013436914e-08,
+      "seconds": 16.992160556837916,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/grid/shot_1/seed_10/component_scores.csv",
+        "sha256": "1de7be9a1fc5abd2be2f298a6345765645a96920f8d282073399ba1d1ec0b9f8",
+        "bytes": 13883
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "development",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+        "--category",
+        "grid"
+      ],
+      "frozen_prediction_comparison": {
+        "pr_anomalys": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        },
+        "pr_masks": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "mode": "development",
+      "category": "grid",
+      "shot": 1,
+      "seed": 20,
+      "rows": 78,
+      "formula_max_abs_error": 4.798185521126541e-08,
+      "seconds": 17.116364958230406,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/grid/shot_1/seed_20/component_scores.csv",
+        "sha256": "3cf592ebd51328c0af81078d94b2e24ac73d32e8746fa835c646cbc25afcf07f",
+        "bytes": 13867
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "development",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+        "--category",
+        "grid"
+      ],
+      "frozen_prediction_comparison": {
+        "pr_anomalys": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        },
+        "pr_masks": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "mode": "development",
+      "category": "grid",
+      "shot": 1,
+      "seed": 30,
+      "rows": 78,
+      "formula_max_abs_error": 3.723504721220294e-08,
+      "seconds": 16.896472713910043,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/grid/shot_1/seed_30/component_scores.csv",
+        "sha256": "0de3ac78a2d64e6b24fdcd7182053f893ab8385e1678683071e5f542123e73c0",
+        "bytes": 13895
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "development",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+        "--category",
+        "grid"
+      ],
+      "frozen_prediction_comparison": {
+        "pr_anomalys": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        },
+        "pr_masks": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "mode": "development",
+      "category": "grid",
+      "shot": 2,
+      "seed": 20,
+      "rows": 78,
+      "formula_max_abs_error": 3.3140568567180395e-08,
+      "seconds": 16.891055408399552,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/grid/shot_2/seed_20/component_scores.csv",
+        "sha256": "6ed1f551752097a753a2f8ae2e699e8a9fafd07b2874ada01e835585d056f9c4",
+        "bytes": 13902
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "development",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+        "--category",
+        "grid"
+      ],
+      "frozen_prediction_comparison": {
+        "pr_anomalys": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        },
+        "pr_masks": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "mode": "development",
+      "category": "grid",
+      "shot": 2,
+      "seed": 30,
+      "rows": 78,
+      "formula_max_abs_error": 4.416608739843397e-08,
+      "seconds": 17.266652495600283,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/grid/shot_2/seed_30/component_scores.csv",
+        "sha256": "828c6b2e323cd1ec220771a354e926c995d5631adf5ca0dbb0cda35ab63f9445",
+        "bytes": 13890
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "development",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+        "--category",
+        "grid"
+      ],
+      "frozen_prediction_comparison": {
+        "pr_anomalys": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        },
+        "pr_masks": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "mode": "development",
+      "category": "grid",
+      "shot": 4,
+      "seed": 20,
+      "rows": 78,
+      "formula_max_abs_error": 3.470793730198096e-08,
+      "seconds": 17.333363624755293,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/grid/shot_4/seed_20/component_scores.csv",
+        "sha256": "55aab623e9faf9e0ec23472681ce2f751a0b53de1a05a264abefafacf7d82c95",
+        "bytes": 13912
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "development",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+        "--category",
+        "grid"
+      ],
+      "frozen_prediction_comparison": {
+        "pr_anomalys": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        },
+        "pr_masks": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "mode": "development",
+      "category": "grid",
+      "shot": 4,
+      "seed": 30,
+      "rows": 78,
+      "formula_max_abs_error": 4.5583888497180425e-08,
+      "seconds": 17.42909743124619,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/grid/shot_4/seed_30/component_scores.csv",
+        "sha256": "ac67f92fadfb5043a0c8cde25546c828fb669369b8c218f3130b12a178ba6ac7",
+        "bytes": 13881
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "development",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+        "--category",
+        "grid"
+      ],
+      "frozen_prediction_comparison": {
+        "pr_anomalys": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        },
+        "pr_masks": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "mode": "development",
+      "category": "screw",
+      "shot": 1,
+      "seed": 10,
+      "rows": 160,
+      "formula_max_abs_error": 4.434987316281891e-08,
+      "seconds": 27.17279352620244,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/screw/shot_1/seed_10/component_scores.csv",
+        "sha256": "252bcad83b8e87baa93f8ff8caf98d2f11eed134e9800b3e0556365705bc2be8",
+        "bytes": 29739
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "development",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+        "--only",
+        "screw",
+        "1",
+        "10"
+      ],
+      "frozen_prediction_comparison": {
+        "pr_anomalys": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        },
+        "pr_masks": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "mode": "development",
+      "category": "screw",
+      "shot": 1,
+      "seed": 20,
+      "rows": 160,
+      "formula_max_abs_error": 3.934071224342972e-08,
+      "seconds": 26.874060836154968,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/screw/shot_1/seed_20/component_scores.csv",
+        "sha256": "74086ff369e76e9af859b719c7267c98b9628109c525e07d96a0a8e4cc5b1929",
+        "bytes": 29746
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "development",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+        "--category",
+        "screw"
+      ],
+      "frozen_prediction_comparison": {
+        "pr_anomalys": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        },
+        "pr_masks": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "mode": "development",
+      "category": "screw",
+      "shot": 1,
+      "seed": 30,
+      "rows": 160,
+      "formula_max_abs_error": 4.2125096688661046e-08,
+      "seconds": 25.693615138996392,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/screw/shot_1/seed_30/component_scores.csv",
+        "sha256": "bb52cd9ed19e29f5bc705bd21af2041a1611cafc105dd93c593896ce642d5987",
+        "bytes": 29780
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "development",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+        "--category",
+        "screw"
+      ],
+      "frozen_prediction_comparison": {
+        "pr_anomalys": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        },
+        "pr_masks": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "mode": "development",
+      "category": "screw",
+      "shot": 2,
+      "seed": 20,
+      "rows": 160,
+      "formula_max_abs_error": 3.424055594614117e-08,
+      "seconds": 26.090512203983963,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/screw/shot_2/seed_20/component_scores.csv",
+        "sha256": "76f3cfc529b81f4d10ad7dee107bd87db116c5429cc4551a9536c81853b2b771",
+        "bytes": 29745
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "development",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+        "--category",
+        "screw"
+      ],
+      "frozen_prediction_comparison": {
+        "pr_anomalys": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        },
+        "pr_masks": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "mode": "development",
+      "category": "screw",
+      "shot": 2,
+      "seed": 30,
+      "rows": 160,
+      "formula_max_abs_error": 4.2125096688661046e-08,
+      "seconds": 26.333017957862467,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/screw/shot_2/seed_30/component_scores.csv",
+        "sha256": "8ce4936695ea0507742c6173240d7692a015ada825638ada5272e68feeb661ed",
+        "bytes": 29780
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "development",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+        "--category",
+        "screw"
+      ],
+      "frozen_prediction_comparison": {
+        "pr_anomalys": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        },
+        "pr_masks": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "mode": "development",
+      "category": "screw",
+      "shot": 4,
+      "seed": 20,
+      "rows": 160,
+      "formula_max_abs_error": 3.445085944298043e-08,
+      "seconds": 27.13191064586863,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/screw/shot_4/seed_20/component_scores.csv",
+        "sha256": "9d0a4fd865981f40b3b39bdede4a6cdbc326f8af133bb313f295860c4e1bae78",
+        "bytes": 29741
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "development",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+        "--category",
+        "screw"
+      ],
+      "frozen_prediction_comparison": {
+        "pr_anomalys": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        },
+        "pr_masks": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "mode": "development",
+      "category": "screw",
+      "shot": 4,
+      "seed": 30,
+      "rows": 160,
+      "formula_max_abs_error": 3.7618023807084455e-08,
+      "seconds": 27.498295279685408,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/development/screw/shot_4/seed_30/component_scores.csv",
+        "sha256": "a21c22335a5647912ace27b606566c0f199656a7997cd0ecac75d013d56bf3d3",
+        "bytes": 29774
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "development",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0",
+        "--category",
+        "screw"
+      ],
+      "frozen_prediction_comparison": {
+        "pr_anomalys": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        },
+        "pr_masks": {
+          "max_abs": 0.0,
+          "bitwise_equal": true
+        }
+      }
+    },
+    {
+      "mode": "validation",
+      "category": "capsule",
+      "shot": 0,
+      "seed": 10,
+      "rows": 132,
+      "formula_max_abs_error": null,
+      "seconds": 23.994781739078462,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/validation/capsule/shot_0/seed_10/zero_scores.csv",
+        "sha256": "b478c9611e50b80616ff6db4892c3f1ef0a7c4de3a12acbaa94ee3d95c9e60a6",
+        "bytes": 14203
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "validation",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0"
+      ],
+      "frozen_prediction_comparison": null
+    },
+    {
+      "mode": "validation",
+      "category": "capsule",
+      "shot": 1,
+      "seed": 10,
+      "rows": 132,
+      "formula_max_abs_error": 3.659541852885084e-08,
+      "seconds": 24.794262861367315,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/validation/capsule/shot_1/seed_10/component_scores.csv",
+        "sha256": "1dccb5111044f8747c2f4daee97926959f6983d5ef08dc2ef0f35674e39c4190",
+        "bytes": 24564
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "validation",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0"
+      ],
+      "frozen_prediction_comparison": null
+    },
+    {
+      "mode": "validation",
+      "category": "capsule",
+      "shot": 1,
+      "seed": 20,
+      "rows": 132,
+      "formula_max_abs_error": 3.754053529148038e-08,
+      "seconds": 24.729285452049226,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/validation/capsule/shot_1/seed_20/component_scores.csv",
+        "sha256": "1039365a6acf6beb8345984231a4efdaf5a94a6d04341663fd3c6ca3d22391e0",
+        "bytes": 24618
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "validation",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0"
+      ],
+      "frozen_prediction_comparison": null
+    },
+    {
+      "mode": "validation",
+      "category": "capsule",
+      "shot": 1,
+      "seed": 30,
+      "rows": 132,
+      "formula_max_abs_error": 4.2463577043516665e-08,
+      "seconds": 24.817991090007126,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/validation/capsule/shot_1/seed_30/component_scores.csv",
+        "sha256": "3d191ba82cbf7411df89358f6deae0818026e0f60e10d00a2a7f4752cb4e5543",
+        "bytes": 24588
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "validation",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0"
+      ],
+      "frozen_prediction_comparison": null
+    },
+    {
+      "mode": "validation",
+      "category": "capsule",
+      "shot": 2,
+      "seed": 10,
+      "rows": 132,
+      "formula_max_abs_error": 2.918421393438564e-08,
+      "seconds": 25.056855373084545,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/validation/capsule/shot_2/seed_10/component_scores.csv",
+        "sha256": "687dd80f3b7ac7ed51bc11277fe63bb74cadd8bc16fb00564ae954b0bd669988",
+        "bytes": 24612
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "validation",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0"
+      ],
+      "frozen_prediction_comparison": null
+    },
+    {
+      "mode": "validation",
+      "category": "capsule",
+      "shot": 2,
+      "seed": 20,
+      "rows": 132,
+      "formula_max_abs_error": 3.867101250332183e-08,
+      "seconds": 25.337526912800968,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/validation/capsule/shot_2/seed_20/component_scores.csv",
+        "sha256": "e0f732278560f02da74a0de7e8821465f21088c913deccb68942f398f35fddb9",
+        "bytes": 24623
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "validation",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0"
+      ],
+      "frozen_prediction_comparison": null
+    },
+    {
+      "mode": "validation",
+      "category": "capsule",
+      "shot": 2,
+      "seed": 30,
+      "rows": 132,
+      "formula_max_abs_error": 2.418341266130497e-08,
+      "seconds": 25.537153572309762,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/validation/capsule/shot_2/seed_30/component_scores.csv",
+        "sha256": "3aa4c1494f5ca6a6018e395c7f9c4c9ad1779d35a377e771d927514be9600b2c",
+        "bytes": 24646
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "validation",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0"
+      ],
+      "frozen_prediction_comparison": null
+    },
+    {
+      "mode": "validation",
+      "category": "capsule",
+      "shot": 4,
+      "seed": 10,
+      "rows": 132,
+      "formula_max_abs_error": 4.92716979993979e-08,
+      "seconds": 25.63152783177793,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/validation/capsule/shot_4/seed_10/component_scores.csv",
+        "sha256": "00de165f73b9313e52bc7eaaaa2a8e10260c1ce006a1cd06c3c7b9b6f3b160e8",
+        "bytes": 24642
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "validation",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0"
+      ],
+      "frozen_prediction_comparison": null
+    },
+    {
+      "mode": "validation",
+      "category": "capsule",
+      "shot": 4,
+      "seed": 20,
+      "rows": 132,
+      "formula_max_abs_error": 4.3196421495306225e-08,
+      "seconds": 25.848167188931257,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/validation/capsule/shot_4/seed_20/component_scores.csv",
+        "sha256": "dea7931c0c580ebd41467e234face2c690d0f39e15f8484974f7ba43a909745f",
+        "bytes": 24601
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "validation",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0"
+      ],
+      "frozen_prediction_comparison": null
+    },
+    {
+      "mode": "validation",
+      "category": "capsule",
+      "shot": 4,
+      "seed": 30,
+      "rows": 132,
+      "formula_max_abs_error": 3.5915944385234155e-08,
+      "seconds": 25.651170659810305,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/validation/capsule/shot_4/seed_30/component_scores.csv",
+        "sha256": "4b8edeb0968e86145a46e682d637812852d830aeb158a3ed1702dfd553e39b86",
+        "bytes": 24643
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "validation",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0"
+      ],
+      "frozen_prediction_comparison": null
+    },
+    {
+      "mode": "validation",
+      "category": "carpet",
+      "shot": 0,
+      "seed": 10,
+      "rows": 117,
+      "formula_max_abs_error": null,
+      "seconds": 21.27623835299164,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/validation/carpet/shot_0/seed_10/zero_scores.csv",
+        "sha256": "8ae0cf108118b0350c177b80e953a3a40afa5f53a1162ae4de17d7329594e4ce",
+        "bytes": 12195
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "validation",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0"
+      ],
+      "frozen_prediction_comparison": null
+    },
+    {
+      "mode": "validation",
+      "category": "carpet",
+      "shot": 1,
+      "seed": 10,
+      "rows": 117,
+      "formula_max_abs_error": 3.826854833022253e-08,
+      "seconds": 21.17061795340851,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/validation/carpet/shot_1/seed_10/component_scores.csv",
+        "sha256": "f5a5130ec65ebd4a6a8e6e53538984e4107bffab89b852671d64a5cce3acdef1",
+        "bytes": 21485
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "validation",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0"
+      ],
+      "frozen_prediction_comparison": null
+    },
+    {
+      "mode": "validation",
+      "category": "carpet",
+      "shot": 1,
+      "seed": 20,
+      "rows": 117,
+      "formula_max_abs_error": 3.534257508874816e-08,
+      "seconds": 21.529509075917304,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/validation/carpet/shot_1/seed_20/component_scores.csv",
+        "sha256": "b9a2493a55c0122e822957d12be1fae8b1ad2284f5b9332c98655c3772429ae3",
+        "bytes": 21486
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "validation",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0"
+      ],
+      "frozen_prediction_comparison": null
+    },
+    {
+      "mode": "validation",
+      "category": "carpet",
+      "shot": 1,
+      "seed": 30,
+      "rows": 117,
+      "formula_max_abs_error": 3.485486882448541e-08,
+      "seconds": 21.858473422005773,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/validation/carpet/shot_1/seed_30/component_scores.csv",
+        "sha256": "b6d06c1c8ad7eaaf6dffe62dd0f638f4a62d9a8ba0b9ee21ada443c482eee4e4",
+        "bytes": 21501
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "validation",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0"
+      ],
+      "frozen_prediction_comparison": null
+    },
+    {
+      "mode": "validation",
+      "category": "carpet",
+      "shot": 2,
+      "seed": 10,
+      "rows": 117,
+      "formula_max_abs_error": 2.5406258596927245e-08,
+      "seconds": 22.1235783258453,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/validation/carpet/shot_2/seed_10/component_scores.csv",
+        "sha256": "f0edc0ec7d070298d85c8625747e6e674348f947663982897aac31c83e8a5efa",
+        "bytes": 21460
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "validation",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0"
+      ],
+      "frozen_prediction_comparison": null
+    },
+    {
+      "mode": "validation",
+      "category": "carpet",
+      "shot": 2,
+      "seed": 20,
+      "rows": 117,
+      "formula_max_abs_error": 3.078543575618653e-08,
+      "seconds": 22.58857156103477,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/validation/carpet/shot_2/seed_20/component_scores.csv",
+        "sha256": "25b909ba9e48130b40ab21ea29c6988bafce72696fce4f58054d38081e5c8791",
+        "bytes": 21513
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "validation",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0"
+      ],
+      "frozen_prediction_comparison": null
+    },
+    {
+      "mode": "validation",
+      "category": "carpet",
+      "shot": 2,
+      "seed": 30,
+      "rows": 117,
+      "formula_max_abs_error": 3.595716674409388e-08,
+      "seconds": 22.70848281029612,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/validation/carpet/shot_2/seed_30/component_scores.csv",
+        "sha256": "b83c2acff8b26a25f986b3554f8c4afb81372eac33b4bfef3cbab7a7b816d90e",
+        "bytes": 21505
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "validation",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0"
+      ],
+      "frozen_prediction_comparison": null
+    },
+    {
+      "mode": "validation",
+      "category": "carpet",
+      "shot": 4,
+      "seed": 10,
+      "rows": 117,
+      "formula_max_abs_error": 2.8884686698038564e-08,
+      "seconds": 23.212895805947483,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/validation/carpet/shot_4/seed_10/component_scores.csv",
+        "sha256": "7cc058922af0d70781dbee4b969df7cd8e9a1c08db21f55b415a00d51605d902",
+        "bytes": 21519
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "validation",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0"
+      ],
+      "frozen_prediction_comparison": null
+    },
+    {
+      "mode": "validation",
+      "category": "carpet",
+      "shot": 4,
+      "seed": 20,
+      "rows": 117,
+      "formula_max_abs_error": 3.356770555962285e-08,
+      "seconds": 23.035710298921913,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/validation/carpet/shot_4/seed_20/component_scores.csv",
+        "sha256": "e4f63446500122be58e96f3d2e9800936c5e31ebbbb2708734c208f8426c67f4",
+        "bytes": 21508
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "validation",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0"
+      ],
+      "frozen_prediction_comparison": null
+    },
+    {
+      "mode": "validation",
+      "category": "carpet",
+      "shot": 4,
+      "seed": 30,
+      "rows": 117,
+      "formula_max_abs_error": 3.423291894399938e-08,
+      "seconds": 23.208283237181604,
+      "table": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/runs/validation/carpet/shot_4/seed_30/component_scores.csv",
+        "sha256": "e974a10646d5df39c98dd1c70108913ca785d000a13c3f9b0b4042fc8048f0e8",
+        "bytes": 21510
+      },
+      "command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1/aux-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-phase1-v1",
+        "--mode",
+        "validation",
+        "--source-main",
+        "71d1bacbb047e309598b3fc34d4c31fc30518af0"
+      ],
+      "frozen_prediction_comparison": null
+    }
+  ]
+}
