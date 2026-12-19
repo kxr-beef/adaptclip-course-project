@@ -1,0 +1,11 @@
+{
+  "source_sha256_lf": {
+    "results\\B_development\\per_group.csv": "de888d44b8b1111c2e3cb9eaf9b72aef31f1394278e68ab4d3a0d37b0e26a21f",
+    "results\\A_heldout_check\\per_group.csv": "ae7e2453093435cb2a56da38cdfc6f9aba51beec9a89091a537b6faaa21b3820"
+  },
+  "groups": 60,
+  "method_rows": 222,
+  "validation_included": false,
+  "comparison_tolerance_pp": 1e-09,
+  "heldout_status": "A local evaluation; B independent heldout verification pending"
+}
