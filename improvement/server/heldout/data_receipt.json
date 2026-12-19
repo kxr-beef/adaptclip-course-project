@@ -1,0 +1,44 @@
+{
+  "classes": {
+    "leather": {
+      "train_normal": 245,
+      "test": 124,
+      "normal": 32,
+      "anomalous": 92
+    },
+    "metal_nut": {
+      "train_normal": 220,
+      "test": 115,
+      "normal": 22,
+      "anomalous": 93
+    },
+    "transistor": {
+      "train_normal": 213,
+      "test": 100,
+      "normal": 60,
+      "anomalous": 40
+    }
+  },
+  "archive": {
+    "path": "/home/sc/adaptclip-reproduction/data/mvtec_anomaly_detection.tar.xz",
+    "sha256": "cf4313b13603bec67abb49ca959488f7eedce2a9f7795ec54446c649ac98cd3d"
+  },
+  "meta": {
+    "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec/meta.json",
+    "sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468",
+    "bytes": 243767
+  },
+  "generator": {
+    "path": "/home/sc/adaptclip-reproduction/AdaptCLIP/dataset/mvtec.py",
+    "sha256": "358b58c503a0e95fdbd27ed88dcc2d4c164adf671e2afc93bed6ee4b4f10bdb6",
+    "bytes": 2347
+  },
+  "scope": "heldout",
+  "heldout_extracted_or_scored": true,
+  "frozen_config": {
+    "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/frozen.json",
+    "sha256": "4a32ecfb6ff64df5259dda8e604b39bb8fff668ac5c8e486a6122095df927103",
+    "bytes": 3847
+  },
+  "passed": true
+}

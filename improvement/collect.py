@@ -12,6 +12,7 @@ from export_inputs import array, csvfile, read, read_csv, receipt, require, sha,
 
 DEV=("screw","bottle","grid")
 AUX=("carpet","capsule")
+HELDOUT=("leather","metal_nut","transistor")
 TOL=2e-6
 METRICS=("I-AUROC","I-AUPR","P-AUROC","P-AUPR")
 
@@ -44,8 +45,9 @@ def formula(rows):
 
 
 def assemble(a,mode,evaluator,root,out):
-    categories=DEV if mode=="development" else AUX
-    data=(root/"data/mvtec") if mode=="development" else a.stage/"aux-mvtec"
+    categories={"development":DEV,"validation":AUX,"heldout":HELDOUT}[mode]
+    data=(root/"data/mvtec") if mode=="development" else a.stage/(
+        "heldout-mvtec" if mode=="heldout" else "aux-mvtec")
     meta_path=data/"meta.json"
     meta=read(meta_path)
     meta_hash=sha(meta_path)
@@ -106,7 +108,7 @@ def assemble(a,mode,evaluator,root,out):
             refs=source_record["references"]
             files=source_record["prediction_files"]
             require(all(receipt(Path(v["path"]))==v for v in files.values()),"Aux output changed")
-            location="auxiliary_official_inference"
+            location="heldout_official_inference" if mode=="heldout" else "auxiliary_official_inference"
         require(len(refs)==shot,"Wrong reference count")
         for i,r in enumerate(refs,1):
             reference_rows.append(dict(category=c,shot=shot,seed=seed,position_1based=i,reference_relative_path=r))
@@ -174,9 +176,12 @@ def assemble(a,mode,evaluator,root,out):
           "table_score_vs_original_max_abs":score_err,"table_map_max_vs_original_max_abs":map_err,
           "pixel_mask_diff":mask_difference,"metrics_pct":metric,
           "source_record":source_record.get("table",source_record.get("output")),
-          "prediction_files":files,"sources_full_prediction_paths_unchanged":True})
+          "prediction_files":files,"sources_full_prediction_paths_unchanged":True} |
+          ({"capture_receipt":receipt(dest/"checks.json"), "capture_versions":source_record["versions"],
+            "capture_command_argv":source_record["command_argv"],
+            "capture_seconds":source_record["seconds"]} if mode=="heldout" else {}))
         print(mode,*k,len(test),flush=True)
-    require(len(checks)==(30 if mode=="development" else 20),"Wrong stage group total")
+    require(len(checks)==len(cohort(categories)),"Wrong stage group total")
     out.mkdir(parents=True,exist_ok=False)
     tables={"component_scores.csv":components,"zero_scores.csv":zeros,
             "original_metrics.csv":metrics,"reference_positions.csv":reference_rows}
@@ -190,11 +195,11 @@ def assemble(a,mode,evaluator,root,out):
           for k in ("source_sha256","weights_manifest_sha256","environment_sha256","runner_sha256")},
         "published_unified_metrics":receipt(published_path) if published else None,
         "row_counts":{f:len(rows) for f,rows in tables.items()},"reused_component_groups":reused,
-        "auxiliary_data_receipt":read(data/"data_receipt.json") if mode=="validation" else None,
+        "auxiliary_data_receipt":read(data/"data_receipt.json") if mode!="development" else None,
         "groups":checks,"outputs":{f:receipt(out/f) for f in tables},
-        "heldout_classes_scored":False,"lambda_selected_or_tuned":False}
+        "heldout_classes_scored":mode=="heldout","lambda_selected_or_tuned":False}
     write_json(out/"checks.json",report)
-    if mode=="validation":
+    if mode!="development":
         (out/"meta.json").write_bytes(meta_path.read_bytes())
 
 
@@ -203,12 +208,13 @@ def main():
     for k in ("stage","out","adapter-dir","evaluator"):
         p.add_argument("--"+k,type=Path,required=True)
     p.add_argument("--source-main",required=True)
+    p.add_argument("--scope",choices=("phase1","heldout"),default="phase1")
     a=p.parse_args()
     a.stage=a.stage.resolve(strict=True)
     sys.path.insert(0,str(a.adapter_dir))
     from replay_saved import load_upstream
     evaluator=load_upstream(a.evaluator)
-    for mode in ("development","validation"):
+    for mode in (("heldout",) if a.scope=="heldout" else ("development","validation")):
         assemble(a,mode,evaluator,a.stage.parent.parent,a.out/mode)
 
 

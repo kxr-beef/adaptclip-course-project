@@ -1,0 +1,53 @@
+heldout leather 0 10 124
+heldout leather 1 10 124
+heldout leather 1 20 124
+heldout leather 1 30 124
+heldout leather 2 10 124
+heldout leather 2 20 124
+heldout leather 2 30 124
+heldout leather 4 10 124
+heldout leather 4 20 124
+heldout leather 4 30 124
+heldout metal_nut 0 10 115
+heldout metal_nut 1 10 115
+heldout metal_nut 1 20 115
+heldout metal_nut 1 30 115
+heldout metal_nut 2 10 115
+heldout metal_nut 2 20 115
+heldout metal_nut 2 30 115
+heldout metal_nut 4 10 115
+heldout metal_nut 4 20 115
+heldout metal_nut 4 30 115
+heldout transistor 0 10 100
+heldout transistor 1 10 100
+heldout transistor 1 20 100
+heldout transistor 1 30 100
+heldout transistor 2 10 100
+heldout transistor 2 20 100
+heldout transistor 2 30 100
+heldout transistor 4 10 100
+heldout transistor 4 20 100
+heldout transistor 4 30 100
+	Command being timed: "/home/sc/adaptclip-reproduction/unified-evaluation/env/bin/python -B code/collect.py --stage /home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1 --out /home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/handoff --adapter-dir /home/sc/adaptclip-reproduction/unified-evaluation/tools/v2 --evaluator /home/sc/adaptclip-reproduction/unified-evaluation/tools/v2/main_evaluate.py --scope heldout --source-main 5777dd7fc70283e4b6fc07a7f26803ad6a4c9135"
+	User time (seconds): 69.19
+	System time (seconds): 2.01
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:11.24
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 815144
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 13
+	Minor (reclaiming a frame) page faults: 385937
+	Voluntary context switches: 17
+	Involuntary context switches: 548
+	Swaps: 0
+	File system inputs: 816
+	File system outputs: 1992
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

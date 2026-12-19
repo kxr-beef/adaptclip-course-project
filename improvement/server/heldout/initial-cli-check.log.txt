@@ -1,0 +1,32 @@
+Traceback (most recent call last):
+  File "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py", line 263, in <module>
+    main()
+  File "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py", line 248, in main
+    require(wanted in keys,"Requested group not in cohort")
+  File "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_inputs.py", line 25, in require
+    raise ValueError(detail)
+ValueError: Requested group not in cohort
+Command exited with non-zero status 1
+	Command being timed: "/home/sc/adaptclip-reproduction/env/bin/python -B /home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py --project /home/sc/adaptclip-reproduction/AdaptCLIP --baseline /home/sc/adaptclip-reproduction/results/v1 --original-data /home/sc/adaptclip-reproduction/data/mvtec --data /home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec --stage /home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1 --mode heldout --source-main 5777dd7fc70283e4b6fc07a7f26803ad6a4c9135 --only leather 0 10"
+	User time (seconds): 2.50
+	System time (seconds): 0.27
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.84
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 665804
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 126179
+	Voluntary context switches: 61
+	Involuntary context switches: 58
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1

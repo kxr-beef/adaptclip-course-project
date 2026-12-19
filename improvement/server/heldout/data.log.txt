@@ -1,0 +1,2 @@
+normal_samples 114 anomaly_samples 225
+{'leather': {'train_normal': 245, 'test': 124, 'normal': 32, 'anomalous': 92}, 'metal_nut': {'train_normal': 220, 'test': 115, 'normal': 22, 'anomalous': 93}, 'transistor': {'train_normal': 213, 'test': 100, 'normal': 60, 'anomalous': 40}}

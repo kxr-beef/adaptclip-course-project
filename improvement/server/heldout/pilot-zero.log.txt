@@ -1,0 +1,31 @@
+name /home/sc/adaptclip-reproduction/AdaptCLIP/local_weights/ViT-L-14-336px.pt
+Initializing class-specific contexts
+embedding_pos torch.Size([1, 77, 768])
+tokenized_prompts shape torch.Size([1, 1, 77]) torch.Size([1, 1, 77])
+textual_learner params:18432 visual_learner params:0.6M pq_learner params:1.2M learned all parameters:1.8M fixed params:427.9M all params:429.7M
+
+
+leather 0 10 124 None {}
+	Command being timed: "/home/sc/adaptclip-reproduction/env/bin/python -B /home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py --project /home/sc/adaptclip-reproduction/AdaptCLIP --baseline /home/sc/adaptclip-reproduction/results/v1 --original-data /home/sc/adaptclip-reproduction/data/mvtec --data /home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec --stage /home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1 --mode heldout --source-main 5777dd7fc70283e4b6fc07a7f26803ad6a4c9135 --only leather 0 10"
+	User time (seconds): 26.08
+	System time (seconds): 2.69
+	Percent of CPU this job got: 117%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:24.42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4318080
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 129975
+	Minor (reclaiming a frame) page faults: 2178060
+	Voluntary context switches: 7088
+	Involuntary context switches: 251
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 520104
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
