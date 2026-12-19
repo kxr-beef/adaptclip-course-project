@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "groups": 6,
+  "rows": 642,
+  "group_counts": [
+    {
+      "category": "bottle",
+      "shot": 2,
+      "seed": 10,
+      "n": 83
+    },
+    {
+      "category": "bottle",
+      "shot": 4,
+      "seed": 10,
+      "n": 83
+    },
+    {
+      "category": "grid",
+      "shot": 2,
+      "seed": 10,
+      "n": 78
+    },
+    {
+      "category": "grid",
+      "shot": 4,
+      "seed": 10,
+      "n": 78
+    },
+    {
+      "category": "screw",
+      "shot": 2,
+      "seed": 10,
+      "n": 160
+    },
+    {
+      "category": "screw",
+      "shot": 4,
+      "seed": 10,
+      "n": 160
+    }
+  ],
+  "lambda_value": 3.0,
+  "fixed_weight": 0.16666666666666666,
+  "max_original_reconstruction_error": 4.959536653581509e-08,
+  "max_lambda_zero_reconstruction_error": 4.959536653581509e-08,
+  "tolerance": 2e-06,
+  "min_weight": 0.018811357727050355,
+  "max_weight": 0.33316857467265665,
+  "input_sha256": {
+    "diagnosis\\data\\component_scores.csv": "8be583b9acf9a3c6601605dbe2d11fd3f450e2a28db1f581e66310e9e912479c",
+    "diagnosis\\data\\image_scores.csv": "9ad0b729121370d4c76319d134556481cec1b291ae9eb2bca2dec8ee4939d166"
+  },
+  "script_sha256": "179ad266f580ab27f0b6af8875c0babd7b9f15cb4639bc4593750a5f3e9c89c6"
+}
