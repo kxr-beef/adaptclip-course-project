@@ -1,0 +1,186 @@
+{
+  "passed": true,
+  "groups": 27,
+  "rows": 3051,
+  "group_counts": [
+    {
+      "category": "leather",
+      "shot": 1,
+      "seed": 10,
+      "n": 124
+    },
+    {
+      "category": "leather",
+      "shot": 1,
+      "seed": 20,
+      "n": 124
+    },
+    {
+      "category": "leather",
+      "shot": 1,
+      "seed": 30,
+      "n": 124
+    },
+    {
+      "category": "leather",
+      "shot": 2,
+      "seed": 10,
+      "n": 124
+    },
+    {
+      "category": "leather",
+      "shot": 2,
+      "seed": 20,
+      "n": 124
+    },
+    {
+      "category": "leather",
+      "shot": 2,
+      "seed": 30,
+      "n": 124
+    },
+    {
+      "category": "leather",
+      "shot": 4,
+      "seed": 10,
+      "n": 124
+    },
+    {
+      "category": "leather",
+      "shot": 4,
+      "seed": 20,
+      "n": 124
+    },
+    {
+      "category": "leather",
+      "shot": 4,
+      "seed": 30,
+      "n": 124
+    },
+    {
+      "category": "metal_nut",
+      "shot": 1,
+      "seed": 10,
+      "n": 115
+    },
+    {
+      "category": "metal_nut",
+      "shot": 1,
+      "seed": 20,
+      "n": 115
+    },
+    {
+      "category": "metal_nut",
+      "shot": 1,
+      "seed": 30,
+      "n": 115
+    },
+    {
+      "category": "metal_nut",
+      "shot": 2,
+      "seed": 10,
+      "n": 115
+    },
+    {
+      "category": "metal_nut",
+      "shot": 2,
+      "seed": 20,
+      "n": 115
+    },
+    {
+      "category": "metal_nut",
+      "shot": 2,
+      "seed": 30,
+      "n": 115
+    },
+    {
+      "category": "metal_nut",
+      "shot": 4,
+      "seed": 10,
+      "n": 115
+    },
+    {
+      "category": "metal_nut",
+      "shot": 4,
+      "seed": 20,
+      "n": 115
+    },
+    {
+      "category": "metal_nut",
+      "shot": 4,
+      "seed": 30,
+      "n": 115
+    },
+    {
+      "category": "transistor",
+      "shot": 1,
+      "seed": 10,
+      "n": 100
+    },
+    {
+      "category": "transistor",
+      "shot": 1,
+      "seed": 20,
+      "n": 100
+    },
+    {
+      "category": "transistor",
+      "shot": 1,
+      "seed": 30,
+      "n": 100
+    },
+    {
+      "category": "transistor",
+      "shot": 2,
+      "seed": 10,
+      "n": 100
+    },
+    {
+      "category": "transistor",
+      "shot": 2,
+      "seed": 20,
+      "n": 100
+    },
+    {
+      "category": "transistor",
+      "shot": 2,
+      "seed": 30,
+      "n": 100
+    },
+    {
+      "category": "transistor",
+      "shot": 4,
+      "seed": 10,
+      "n": 100
+    },
+    {
+      "category": "transistor",
+      "shot": 4,
+      "seed": 20,
+      "n": 100
+    },
+    {
+      "category": "transistor",
+      "shot": 4,
+      "seed": 30,
+      "n": 100
+    }
+  ],
+  "lambda_value": 10,
+  "fixed_weight": 0.16666666666666666,
+  "max_original_reconstruction_error": 6.155962528620051e-08,
+  "max_lambda_zero_reconstruction_error": 6.155962528620051e-08,
+  "tolerance": 2e-06,
+  "min_weight": 3.066544462859051e-05,
+  "max_weight": 0.332982149077992,
+  "scope": "heldout",
+  "input_sha256_lf": {
+    "component_scores.csv": "78dc0140a61f82b437876d9f2c5ab3552da676962d6b1060c35d960157ede340",
+    "zero_scores.csv": "ec62605627319a8957cec0615e57766c09e2b3faa17e6248dccd6e6429dcecd3",
+    "original_metrics.csv": "f78715c30a58135623e3a51b6af48676a4e638e2bc089b65fee0fb54a520077e",
+    "reference_positions.csv": "77a2f9aa8d26fcf301ff1b8b9c2fe18a70f22e8607f966d925444a0b852c6833",
+    "meta.json": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468",
+    "checks.json": "a3e8e72de89c407967394c89f4e390e70fb85cc21582f8fefffd55794228c60e"
+  },
+  "frozen_config_sha256_lf": "4a32ecfb6ff64df5259dda8e604b39bb8fff668ac5c8e486a6122095df927103"
+}
