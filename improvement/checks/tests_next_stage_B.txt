@@ -1,0 +1,26 @@
+test_all_zero_and_zero_map (test_evaluate.TestFusion) ... ok
+test_reference_oracle_equivalence (test_evaluate.TestFusion) ... ok
+test_weight_and_endpoints (test_evaluate.TestFusion) ... ok
+test_mismatch_detection (test_evaluate.TestHandoff) ... ok
+test_mock_handoff (test_evaluate.TestHandoff) ... ok
+test_real_group_coverage (test_evaluate.TestHandoff) ... ok
+test_bad_inputs (test_evaluate.TestMetric) ... ok
+test_hand_computed_areas (test_evaluate.TestMetric) ... ok
+test_no_rounding_before_ranking (test_evaluate.TestMetric) ... ok
+test_pair_half_credit_and_cancellation (test_evaluate.TestMetric) ... ok
+test_sd_and_loss_denominator (test_evaluate.TestMetric) ... ok
+test_tie_block_permutation (test_evaluate.TestMetric) ... ok
+test_development (test_next_stage_B.TestStatistics) ... ok
+test_invalid_A_rows (test_next_stage_B.TestStatistics) ... ok
+test_macro_sd (test_next_stage_B.TestStatistics) ... ok
+test_missing_A_group (test_next_stage_B.TestStatistics) ... ok
+test_exact_ties_and_no_gain (test_next_stage_B.TestValidation) ... ok
+test_freeze (test_next_stage_B.TestValidation) ... ok
+test_half_credit (test_next_stage_B.TestValidation) ... ok
+test_no_read_before_freeze (test_next_stage_B.TestValidation) ... ok
+test_proposal_and_hash_rejection (test_next_stage_B.TestValidation) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.745s
+
+OK
