@@ -1,0 +1,2826 @@
+{
+  "passed": true,
+  "scope": "heldout",
+  "source_main_commit": "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+  "command_argv": [
+    "/home/sc/adaptclip-reproduction/unified-evaluation/env/bin/python",
+    "code/collect.py",
+    "--stage",
+    "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+    "--out",
+    "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/handoff",
+    "--adapter-dir",
+    "/home/sc/adaptclip-reproduction/unified-evaluation/tools/v2",
+    "--evaluator",
+    "/home/sc/adaptclip-reproduction/unified-evaluation/tools/v2/main_evaluate.py",
+    "--scope",
+    "heldout",
+    "--source-main",
+    "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135"
+  ],
+  "elapsed_seconds": 70.95134173799306,
+  "meta": {
+    "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec/meta.json",
+    "sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468",
+    "bytes": 243767
+  },
+  "exporter": {
+    "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/collect.py",
+    "sha256": "5b604d746b747045cf29795b8571ed0b4d668019e40000e6b034dea45ee0ee57",
+    "bytes": 12274
+  },
+  "evaluator": {
+    "path": "/home/sc/adaptclip-reproduction/unified-evaluation/tools/v2/main_evaluate.py",
+    "sha256": "e31e89e30bd9aa2b9ba8e87aeb43b2796f896019ced862033fae0f3a2dd0b4a8",
+    "bytes": 7953
+  },
+  "tolerance_score_0_to_1": 2e-06,
+  "frozen_inference_versions": {
+    "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+    "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+    "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+    "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6"
+  },
+  "published_unified_metrics": null,
+  "row_counts": {
+    "component_scores.csv": 3051,
+    "zero_scores.csv": 339,
+    "original_metrics.csv": 30,
+    "reference_positions.csv": 63
+  },
+  "reused_component_groups": 0,
+  "auxiliary_data_receipt": {
+    "classes": {
+      "leather": {
+        "train_normal": 245,
+        "test": 124,
+        "normal": 32,
+        "anomalous": 92
+      },
+      "metal_nut": {
+        "train_normal": 220,
+        "test": 115,
+        "normal": 22,
+        "anomalous": 93
+      },
+      "transistor": {
+        "train_normal": 213,
+        "test": 100,
+        "normal": 60,
+        "anomalous": 40
+      }
+    },
+    "archive": {
+      "path": "/home/sc/adaptclip-reproduction/data/mvtec_anomaly_detection.tar.xz",
+      "sha256": "cf4313b13603bec67abb49ca959488f7eedce2a9f7795ec54446c649ac98cd3d"
+    },
+    "meta": {
+      "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec/meta.json",
+      "sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468",
+      "bytes": 243767
+    },
+    "generator": {
+      "path": "/home/sc/adaptclip-reproduction/AdaptCLIP/dataset/mvtec.py",
+      "sha256": "358b58c503a0e95fdbd27ed88dcc2d4c164adf671e2afc93bed6ee4b4f10bdb6",
+      "bytes": 2347
+    },
+    "scope": "heldout",
+    "heldout_extracted_or_scored": true,
+    "frozen_config": {
+      "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/frozen.json",
+      "sha256": "4a32ecfb6ff64df5259dda8e604b39bb8fff668ac5c8e486a6122095df927103",
+      "bytes": 3847
+    },
+    "passed": true
+  },
+  "groups": [
+    {
+      "category": "leather",
+      "shot": 0,
+      "seed": 10,
+      "passed": true,
+      "rows": 124,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": null,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 99.96603260869566,
+        "I-AUPR": 99.98824877533183,
+        "P-AUROC": 99.12465032042486,
+        "P-AUPR": 27.94273006292801
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_0/seed_10/zero_scores.csv",
+        "sha256": "7b5e58aa3ca502093f7daad479075cfcbe464cf072de92da4848af3fdd4f09c2",
+        "bytes": 12626
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_0/seed_10/query_paths.npy",
+          "sha256": "36b56cecc4e145d942cd0416fa45fa313e5240e870efa5887d8561595940d802",
+          "bytes": 51216
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_0/seed_10/gt_anomalys.npy",
+          "sha256": "13225ac9ac49c18afccd8f3597db99dab88e5a5fe10425e791d0477c3a0372d3",
+          "bytes": 624
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_0/seed_10/gt_masks.npy",
+          "sha256": "c5af3d148a9e5d88235db62a4ede4921975cab125188345f58ba672ccc8535e6",
+          "bytes": 133088832
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_0/seed_10/pr_anomalys.npy",
+          "sha256": "d4741e57703fb75df7ac3070ccd11d535f6f2012f9768f9fcf2d175e1dcc96d9",
+          "bytes": 624
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_0/seed_10/pr_masks.npy",
+          "sha256": "5aa7e7fa1bc1d93fc6c60424a1fe8a311fa19682ca977297218afd51c429f3a2",
+          "bytes": 133088832
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_0/seed_10/checks.json",
+        "sha256": "3548d8dba9db0dc3fc888db1f57eb714d51084c1d73fd16e6a0e86b8525fd938",
+        "bytes": 3974
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--only",
+        "leather",
+        "0",
+        "10"
+      ],
+      "capture_seconds": 21.376811151392758
+    },
+    {
+      "category": "leather",
+      "shot": 1,
+      "seed": 10,
+      "passed": true,
+      "rows": 124,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "leather/train/good/037.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 4.303463591037726e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 100.0,
+        "I-AUPR": 100.0,
+        "P-AUROC": 99.5934550824643,
+        "P-AUPR": 59.376157409028465
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_1/seed_10/component_scores.csv",
+        "sha256": "3abde5fc52f57c408efc09e4d8d0329e478ded433ecc48a50c54312e39538b87",
+        "bytes": 22320
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_1/seed_10/query_paths.npy",
+          "sha256": "36b56cecc4e145d942cd0416fa45fa313e5240e870efa5887d8561595940d802",
+          "bytes": 51216
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_1/seed_10/gt_anomalys.npy",
+          "sha256": "13225ac9ac49c18afccd8f3597db99dab88e5a5fe10425e791d0477c3a0372d3",
+          "bytes": 624
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_1/seed_10/gt_masks.npy",
+          "sha256": "c5af3d148a9e5d88235db62a4ede4921975cab125188345f58ba672ccc8535e6",
+          "bytes": 133088832
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_1/seed_10/pr_anomalys.npy",
+          "sha256": "7282fa7e9d8ce25c4eb3f519648915c8aeee9689844801f051bf02ee80c5ad79",
+          "bytes": 624
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_1/seed_10/pr_masks.npy",
+          "sha256": "dce65b8ddad292fc87cf7078e8c27835f1a543eb100e13446ee52eae3f7869b7",
+          "bytes": 133088832
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_1/seed_10/checks.json",
+        "sha256": "1a15f13d7ac38c58f81ac6ae3ec36fe1662b1d6a9fb8eeba58923f79eaefad27",
+        "bytes": 4016
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "leather"
+      ],
+      "capture_seconds": 23.512382777873427
+    },
+    {
+      "category": "leather",
+      "shot": 1,
+      "seed": 20,
+      "passed": true,
+      "rows": 124,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "leather/train/good/101.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 4.1280263096687975e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 100.0,
+        "I-AUPR": 100.0,
+        "P-AUROC": 99.59299393252262,
+        "P-AUPR": 60.59031040708847
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_1/seed_20/component_scores.csv",
+        "sha256": "80a512cb25009126576fc0485c3926388b783760053bc8de349fe4e0a1d8d292",
+        "bytes": 22318
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_1/seed_20/query_paths.npy",
+          "sha256": "36b56cecc4e145d942cd0416fa45fa313e5240e870efa5887d8561595940d802",
+          "bytes": 51216
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_1/seed_20/gt_anomalys.npy",
+          "sha256": "13225ac9ac49c18afccd8f3597db99dab88e5a5fe10425e791d0477c3a0372d3",
+          "bytes": 624
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_1/seed_20/gt_masks.npy",
+          "sha256": "c5af3d148a9e5d88235db62a4ede4921975cab125188345f58ba672ccc8535e6",
+          "bytes": 133088832
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_1/seed_20/pr_anomalys.npy",
+          "sha256": "d8d3ac8902411e150fa457d1f785916ddd273795bd29a45e4d7fc3d8fbf2ba60",
+          "bytes": 624
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_1/seed_20/pr_masks.npy",
+          "sha256": "695e43159f120f07ade1039e48e71fb05de430dfc33eaa3da663dd066247370b",
+          "bytes": 133088832
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_1/seed_20/checks.json",
+        "sha256": "af75b6a45acef497bdc515386868686071df9e5e8c0a5835546ea5fd60f86668",
+        "bytes": 4017
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "leather"
+      ],
+      "capture_seconds": 22.771582395769656
+    },
+    {
+      "category": "leather",
+      "shot": 1,
+      "seed": 30,
+      "passed": true,
+      "rows": 124,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "leather/train/good/117.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 5.701733291063604e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 100.0,
+        "I-AUPR": 100.0,
+        "P-AUROC": 99.58853843453828,
+        "P-AUPR": 60.64628292184564
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_1/seed_30/component_scores.csv",
+        "sha256": "d3841ec8b759ed3a7957551e5ef3386623e140732d877e4f2ea5ca1f5bd72cdf",
+        "bytes": 22308
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_1/seed_30/query_paths.npy",
+          "sha256": "36b56cecc4e145d942cd0416fa45fa313e5240e870efa5887d8561595940d802",
+          "bytes": 51216
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_1/seed_30/gt_anomalys.npy",
+          "sha256": "13225ac9ac49c18afccd8f3597db99dab88e5a5fe10425e791d0477c3a0372d3",
+          "bytes": 624
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_1/seed_30/gt_masks.npy",
+          "sha256": "c5af3d148a9e5d88235db62a4ede4921975cab125188345f58ba672ccc8535e6",
+          "bytes": 133088832
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_1/seed_30/pr_anomalys.npy",
+          "sha256": "81859562166eb58e9aa38753b78393a4ea68b34119b2e1941a0c0840b66c16d2",
+          "bytes": 624
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_1/seed_30/pr_masks.npy",
+          "sha256": "d28a4b86adc1bf708462ed462f71c59dd56b73f9e4f4ab9c13868f3a3e551f7a",
+          "bytes": 133088832
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_1/seed_30/checks.json",
+        "sha256": "532e1d4cb6c49c14ad5a7762e7b378fc022ba3e88766884ed59407d8cf55a834",
+        "bytes": 4016
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "leather"
+      ],
+      "capture_seconds": 22.858884506858885
+    },
+    {
+      "category": "leather",
+      "shot": 2,
+      "seed": 10,
+      "passed": true,
+      "rows": 124,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "leather/train/good/037.png",
+        "leather/train/good/035.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 4.02392129617013e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 100.0,
+        "I-AUPR": 100.0,
+        "P-AUROC": 99.59391721181586,
+        "P-AUPR": 59.694456966665484
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_2/seed_10/component_scores.csv",
+        "sha256": "c955574047d414b628a9408c78194a5fa5b8b079f420e493c508c02a039af906",
+        "bytes": 22349
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_2/seed_10/query_paths.npy",
+          "sha256": "36b56cecc4e145d942cd0416fa45fa313e5240e870efa5887d8561595940d802",
+          "bytes": 51216
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_2/seed_10/gt_anomalys.npy",
+          "sha256": "13225ac9ac49c18afccd8f3597db99dab88e5a5fe10425e791d0477c3a0372d3",
+          "bytes": 624
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_2/seed_10/gt_masks.npy",
+          "sha256": "c5af3d148a9e5d88235db62a4ede4921975cab125188345f58ba672ccc8535e6",
+          "bytes": 133088832
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_2/seed_10/pr_anomalys.npy",
+          "sha256": "20adff2c78effccc9464e1a227ecce656ed5ee077724c392b7eaa72f871b46a9",
+          "bytes": 624
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_2/seed_10/pr_masks.npy",
+          "sha256": "ba0e32da902785e42f9a967cf700e296c1374a9f95d059d86a10a7d79828e3d7",
+          "bytes": 133088832
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_2/seed_10/checks.json",
+        "sha256": "201f94602f5846b440189f4cb8da7364d3f1dc9bb336c33c43f16b6824ff5f1c",
+        "bytes": 4048
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "leather"
+      ],
+      "capture_seconds": 23.12760545592755
+    },
+    {
+      "category": "leather",
+      "shot": 2,
+      "seed": 20,
+      "passed": true,
+      "rows": 124,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "leather/train/good/101.png",
+        "leather/train/good/010.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 4.414833321142453e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 100.0,
+        "I-AUPR": 100.0,
+        "P-AUROC": 99.59513685322824,
+        "P-AUPR": 61.049004880625866
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_2/seed_20/component_scores.csv",
+        "sha256": "4e42db617e759e04b110293d2153e0266b51793513763c28a22c0a5a63c80a08",
+        "bytes": 22341
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_2/seed_20/query_paths.npy",
+          "sha256": "36b56cecc4e145d942cd0416fa45fa313e5240e870efa5887d8561595940d802",
+          "bytes": 51216
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_2/seed_20/gt_anomalys.npy",
+          "sha256": "13225ac9ac49c18afccd8f3597db99dab88e5a5fe10425e791d0477c3a0372d3",
+          "bytes": 624
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_2/seed_20/gt_masks.npy",
+          "sha256": "c5af3d148a9e5d88235db62a4ede4921975cab125188345f58ba672ccc8535e6",
+          "bytes": 133088832
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_2/seed_20/pr_anomalys.npy",
+          "sha256": "eff9de046412513b4fe7140eedb30999eaa696f6ec1cb096eb29588db311b78c",
+          "bytes": 624
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_2/seed_20/pr_masks.npy",
+          "sha256": "045e943a2f375ac40bfd88096efebbb87c90fc8885803a32ebc9c32be88860da",
+          "bytes": 133088832
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_2/seed_20/checks.json",
+        "sha256": "55c64afac1dc2b49a543c0beec09c2e5c99f1c5906ee85bb5c8bf90bab14f746",
+        "bytes": 4050
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "leather"
+      ],
+      "capture_seconds": 23.438799623865634
+    },
+    {
+      "category": "leather",
+      "shot": 2,
+      "seed": 30,
+      "passed": true,
+      "rows": 124,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "leather/train/good/117.png",
+        "leather/train/good/002.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 4.2071716999103614e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 100.0,
+        "I-AUPR": 100.0,
+        "P-AUROC": 99.59270493851241,
+        "P-AUPR": 60.86731763792711
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_2/seed_30/component_scores.csv",
+        "sha256": "e2f215043b05eee07e4b670f029b153387635358a7d3720960921697ca956d01",
+        "bytes": 22319
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_2/seed_30/query_paths.npy",
+          "sha256": "36b56cecc4e145d942cd0416fa45fa313e5240e870efa5887d8561595940d802",
+          "bytes": 51216
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_2/seed_30/gt_anomalys.npy",
+          "sha256": "13225ac9ac49c18afccd8f3597db99dab88e5a5fe10425e791d0477c3a0372d3",
+          "bytes": 624
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_2/seed_30/gt_masks.npy",
+          "sha256": "c5af3d148a9e5d88235db62a4ede4921975cab125188345f58ba672ccc8535e6",
+          "bytes": 133088832
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_2/seed_30/pr_anomalys.npy",
+          "sha256": "feac849fdc0027c5afb608da23ac0b03a7657a2c440831d557c01e5770cabdcd",
+          "bytes": 624
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_2/seed_30/pr_masks.npy",
+          "sha256": "dfd6eeb85da8425956102a865d0b31ff7f5d38dcbf7e17db1b58018e85a1071f",
+          "bytes": 133088832
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_2/seed_30/checks.json",
+        "sha256": "b334cc923b98216c81f20defa06c559b73292f8a802834f370d102e01303f7f2",
+        "bytes": 4050
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "leather"
+      ],
+      "capture_seconds": 23.45580306323245
+    },
+    {
+      "category": "leather",
+      "shot": 4,
+      "seed": 10,
+      "passed": true,
+      "rows": 124,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "leather/train/good/037.png",
+        "leather/train/good/035.png",
+        "leather/train/good/137.png",
+        "leather/train/good/057.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 4.693199978644813e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 100.0,
+        "I-AUPR": 100.0,
+        "P-AUROC": 99.5965554828837,
+        "P-AUPR": 60.14261951066817
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_4/seed_10/component_scores.csv",
+        "sha256": "3a4c93258566760916a16ba52f56cb95a466add8d3b712ac74d3e10ff532cf12",
+        "bytes": 22323
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_4/seed_10/query_paths.npy",
+          "sha256": "36b56cecc4e145d942cd0416fa45fa313e5240e870efa5887d8561595940d802",
+          "bytes": 51216
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_4/seed_10/gt_anomalys.npy",
+          "sha256": "13225ac9ac49c18afccd8f3597db99dab88e5a5fe10425e791d0477c3a0372d3",
+          "bytes": 624
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_4/seed_10/gt_masks.npy",
+          "sha256": "c5af3d148a9e5d88235db62a4ede4921975cab125188345f58ba672ccc8535e6",
+          "bytes": 133088832
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_4/seed_10/pr_anomalys.npy",
+          "sha256": "b6c3934d9214faf39837d5103ed42f92dbb87435a4ef8853b8abc6d3c3f8352f",
+          "bytes": 624
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_4/seed_10/pr_masks.npy",
+          "sha256": "6e25079196394d740806f607549f990439b2cbadf3eaefda15875d9b3a5ae6b4",
+          "bytes": 133088832
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_4/seed_10/checks.json",
+        "sha256": "53a0debf1eccd643d548f304dc66d6ecdc3a15b907019f0366e2bd0c37205630",
+        "bytes": 4133
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--only",
+        "leather",
+        "4",
+        "10"
+      ],
+      "capture_seconds": 23.241897279862314
+    },
+    {
+      "category": "leather",
+      "shot": 4,
+      "seed": 20,
+      "passed": true,
+      "rows": 124,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "leather/train/good/101.png",
+        "leather/train/good/010.png",
+        "leather/train/good/092.png",
+        "leather/train/good/023.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 3.839316170539675e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 100.0,
+        "I-AUPR": 100.0,
+        "P-AUROC": 99.59480398764249,
+        "P-AUPR": 60.93292196704989
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_4/seed_20/component_scores.csv",
+        "sha256": "8e474b755c4a52401066b59b65f8054156220d339017d3bae36b262d6841688b",
+        "bytes": 22330
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_4/seed_20/query_paths.npy",
+          "sha256": "36b56cecc4e145d942cd0416fa45fa313e5240e870efa5887d8561595940d802",
+          "bytes": 51216
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_4/seed_20/gt_anomalys.npy",
+          "sha256": "13225ac9ac49c18afccd8f3597db99dab88e5a5fe10425e791d0477c3a0372d3",
+          "bytes": 624
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_4/seed_20/gt_masks.npy",
+          "sha256": "c5af3d148a9e5d88235db62a4ede4921975cab125188345f58ba672ccc8535e6",
+          "bytes": 133088832
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_4/seed_20/pr_anomalys.npy",
+          "sha256": "90e765eb1d3759970482542d8ef6a36465d5dd2904563b9f382d9b8b670a4a8a",
+          "bytes": 624
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_4/seed_20/pr_masks.npy",
+          "sha256": "02b1d5a5108fd001412f43194d3c61deaf2032a69d9d3fe1f5b2bb57dd26af08",
+          "bytes": 133088832
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_4/seed_20/checks.json",
+        "sha256": "a1e799b8ceacd449cc1b0c4da0e7b38cdb0cfe2d225b81a2dcb7498ccda8b08b",
+        "bytes": 4118
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "leather"
+      ],
+      "capture_seconds": 24.467157285660505
+    },
+    {
+      "category": "leather",
+      "shot": 4,
+      "seed": 30,
+      "passed": true,
+      "rows": 124,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "leather/train/good/117.png",
+        "leather/train/good/002.png",
+        "leather/train/good/082.png",
+        "leather/train/good/238.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 4.8285067610898125e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 100.0,
+        "I-AUPR": 100.0,
+        "P-AUROC": 99.60126734272035,
+        "P-AUPR": 61.56005209265787
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_4/seed_30/component_scores.csv",
+        "sha256": "081c90ffb3ba26f57fb149e96c4ad386203a2254df684ad17f944197c64dd711",
+        "bytes": 22334
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_4/seed_30/query_paths.npy",
+          "sha256": "36b56cecc4e145d942cd0416fa45fa313e5240e870efa5887d8561595940d802",
+          "bytes": 51216
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_4/seed_30/gt_anomalys.npy",
+          "sha256": "13225ac9ac49c18afccd8f3597db99dab88e5a5fe10425e791d0477c3a0372d3",
+          "bytes": 624
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_4/seed_30/gt_masks.npy",
+          "sha256": "c5af3d148a9e5d88235db62a4ede4921975cab125188345f58ba672ccc8535e6",
+          "bytes": 133088832
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_4/seed_30/pr_anomalys.npy",
+          "sha256": "ecbb1c1490568876bab14f96d4bc083896d692dd1c10753d20e0fe3ed491d2a8",
+          "bytes": 624
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_4/seed_30/pr_masks.npy",
+          "sha256": "967b01d6479cb1751e8e3b5b1ee2978c4c3b664e649d10565eabad5463ab3aaf",
+          "bytes": 133088832
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/leather/shot_4/seed_30/checks.json",
+        "sha256": "183cce472853ccb83686561849392f9c66572ebca38659f516e5b9f56cfb1209",
+        "bytes": 4119
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "leather"
+      ],
+      "capture_seconds": 24.189140035770833
+    },
+    {
+      "category": "metal_nut",
+      "shot": 0,
+      "seed": 10,
+      "passed": true,
+      "rows": 115,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": null,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 93.6950146627566,
+        "I-AUPR": 98.34599195753727,
+        "P-AUROC": 76.51427736130012,
+        "P-AUPR": 27.609122058866113
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_0/seed_10/zero_scores.csv",
+        "sha256": "567af1927af03aea266db9968f1c33fbcb356f60d64402011fbb40f755ed7455",
+        "bytes": 12569
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_0/seed_10/query_paths.npy",
+          "sha256": "d1c91a669452d8ccbaf54893636c29bc233d162a7d9a5ad1fb4a552be06a8275",
+          "bytes": 49348
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_0/seed_10/gt_anomalys.npy",
+          "sha256": "9b7118ba2cdf1ab461cd1ecdbc414bbe667351a3ddb48379229700d8089fe94f",
+          "bytes": 588
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_0/seed_10/gt_masks.npy",
+          "sha256": "7935fe8d80ad4a65a7344119e5f0e53907c5ee512dcf48424663224e6660dabf",
+          "bytes": 123429168
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_0/seed_10/pr_anomalys.npy",
+          "sha256": "a99d04b515f315242795823382bb633bec379d345edb7d95d6937a7462ba09d0",
+          "bytes": 588
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_0/seed_10/pr_masks.npy",
+          "sha256": "288f1b0a3ffd53a0833b8f8ae77c4058a2ccdabc8ecf34d0a6d226193854987e",
+          "bytes": 123429168
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_0/seed_10/checks.json",
+        "sha256": "8846b91d3947c07c861115b1f0ffb250853674559e935217e12a94ae7612392e",
+        "bytes": 3975
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "metal_nut"
+      ],
+      "capture_seconds": 20.096044802106917
+    },
+    {
+      "category": "metal_nut",
+      "shot": 1,
+      "seed": 10,
+      "passed": true,
+      "rows": 115,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "metal_nut/train/good/197.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 4.5091306022371214e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 99.51124144672532,
+        "I-AUPR": 99.88909246107367,
+        "P-AUROC": 88.57284705394811,
+        "P-AUPR": 63.40460364965277
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_1/seed_10/component_scores.csv",
+        "sha256": "124f31150210209aafa0629cb02d0e6412b7be3106f94fd2d503f1a844249e1a",
+        "bytes": 21526
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_1/seed_10/query_paths.npy",
+          "sha256": "d1c91a669452d8ccbaf54893636c29bc233d162a7d9a5ad1fb4a552be06a8275",
+          "bytes": 49348
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_1/seed_10/gt_anomalys.npy",
+          "sha256": "9b7118ba2cdf1ab461cd1ecdbc414bbe667351a3ddb48379229700d8089fe94f",
+          "bytes": 588
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_1/seed_10/gt_masks.npy",
+          "sha256": "7935fe8d80ad4a65a7344119e5f0e53907c5ee512dcf48424663224e6660dabf",
+          "bytes": 123429168
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_1/seed_10/pr_anomalys.npy",
+          "sha256": "1f5a218c11d574b804efdd06966a9d00bfbd977275903f431f15e928e0ba0935",
+          "bytes": 588
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_1/seed_10/pr_masks.npy",
+          "sha256": "4ce89635a6bf34f72a4b4fa67830c9373821f8837c4ca232828380013446e4b7",
+          "bytes": 123429168
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_1/seed_10/checks.json",
+        "sha256": "a845b00de641aa90481468569b4d129e2db3494c80f95c2523da219d2039cc80",
+        "bytes": 4035
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "metal_nut"
+      ],
+      "capture_seconds": 19.567690099123865
+    },
+    {
+      "category": "metal_nut",
+      "shot": 1,
+      "seed": 20,
+      "passed": true,
+      "rows": 115,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "metal_nut/train/good/151.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 5.610902742425594e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 99.51124144672532,
+        "I-AUPR": 99.8910275535549,
+        "P-AUROC": 89.02717805595076,
+        "P-AUPR": 64.80344249408952
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_1/seed_20/component_scores.csv",
+        "sha256": "0af1c61daedb9d6df6988bf3fae333374ae3415c260a0fdf7128ea5d5640590a",
+        "bytes": 21519
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_1/seed_20/query_paths.npy",
+          "sha256": "d1c91a669452d8ccbaf54893636c29bc233d162a7d9a5ad1fb4a552be06a8275",
+          "bytes": 49348
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_1/seed_20/gt_anomalys.npy",
+          "sha256": "9b7118ba2cdf1ab461cd1ecdbc414bbe667351a3ddb48379229700d8089fe94f",
+          "bytes": 588
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_1/seed_20/gt_masks.npy",
+          "sha256": "7935fe8d80ad4a65a7344119e5f0e53907c5ee512dcf48424663224e6660dabf",
+          "bytes": 123429168
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_1/seed_20/pr_anomalys.npy",
+          "sha256": "a24db8defc4c6f44661eb54352ec4065e5bb02529a0c5d51817d878151b74607",
+          "bytes": 588
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_1/seed_20/pr_masks.npy",
+          "sha256": "be770d4a3624d3e9f067806ec4fdb1658639f1ebddecec6db83b367ef4fd3cd9",
+          "bytes": 123429168
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_1/seed_20/checks.json",
+        "sha256": "1ec4b9a1a77501fe17c28d0dc2b95c229467ec0d466e026dd06b51586f249df4",
+        "bytes": 4031
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "metal_nut"
+      ],
+      "capture_seconds": 19.520236230921
+    },
+    {
+      "category": "metal_nut",
+      "shot": 1,
+      "seed": 30,
+      "passed": true,
+      "rows": 115,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "metal_nut/train/good/157.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 5.537292224744306e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 98.68035190615836,
+        "I-AUPR": 99.66869551156154,
+        "P-AUROC": 89.42219842559433,
+        "P-AUPR": 66.56194916668896
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_1/seed_30/component_scores.csv",
+        "sha256": "4c2e1982dea8da410a3a6a4f635aae499a684531cdd8c7663d9bf751ef43fe31",
+        "bytes": 21489
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_1/seed_30/query_paths.npy",
+          "sha256": "d1c91a669452d8ccbaf54893636c29bc233d162a7d9a5ad1fb4a552be06a8275",
+          "bytes": 49348
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_1/seed_30/gt_anomalys.npy",
+          "sha256": "9b7118ba2cdf1ab461cd1ecdbc414bbe667351a3ddb48379229700d8089fe94f",
+          "bytes": 588
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_1/seed_30/gt_masks.npy",
+          "sha256": "7935fe8d80ad4a65a7344119e5f0e53907c5ee512dcf48424663224e6660dabf",
+          "bytes": 123429168
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_1/seed_30/pr_anomalys.npy",
+          "sha256": "6ba741f5d1ef74a97b0f0ce64234035d5ad7b72d710663cc835ae7ad413d6730",
+          "bytes": 588
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_1/seed_30/pr_masks.npy",
+          "sha256": "847e28011bea5ef4a8bde06730e198d1a126eb33409da1c2de87c8dddd585f58",
+          "bytes": 123429168
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_1/seed_30/checks.json",
+        "sha256": "50d385517aba57d7dba7b0f9b84d62c0e5394790f8c79a845e35c7f4c96f52e8",
+        "bytes": 4034
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "metal_nut"
+      ],
+      "capture_seconds": 19.616980342194438
+    },
+    {
+      "category": "metal_nut",
+      "shot": 2,
+      "seed": 10,
+      "passed": true,
+      "rows": 115,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "metal_nut/train/good/197.png",
+        "metal_nut/train/good/045.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 6.155962539722282e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 99.80449657869013,
+        "I-AUPR": 99.95424129063852,
+        "P-AUROC": 89.31612727334985,
+        "P-AUPR": 65.47616852105831
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_2/seed_10/component_scores.csv",
+        "sha256": "80cc105c4be36ed5e1b0676878c48e31aa0e1922730e3827b28dc7ac4957b153",
+        "bytes": 21554
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_2/seed_10/query_paths.npy",
+          "sha256": "d1c91a669452d8ccbaf54893636c29bc233d162a7d9a5ad1fb4a552be06a8275",
+          "bytes": 49348
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_2/seed_10/gt_anomalys.npy",
+          "sha256": "9b7118ba2cdf1ab461cd1ecdbc414bbe667351a3ddb48379229700d8089fe94f",
+          "bytes": 588
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_2/seed_10/gt_masks.npy",
+          "sha256": "7935fe8d80ad4a65a7344119e5f0e53907c5ee512dcf48424663224e6660dabf",
+          "bytes": 123429168
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_2/seed_10/pr_anomalys.npy",
+          "sha256": "cdb4634f29b16607e94068e2d67cdb2fa64333e6c40379574d727695f0ac6f18",
+          "bytes": 588
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_2/seed_10/pr_masks.npy",
+          "sha256": "ef7e8147bec621dcd314842a41acf627dcde4c2c6182c38134e6817c436fd9fd",
+          "bytes": 123429168
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_2/seed_10/checks.json",
+        "sha256": "d4ded16c47268ebbf91d929149159e9a187d05f7e19c1eef319d2f009c5cc0a3",
+        "bytes": 4070
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "metal_nut"
+      ],
+      "capture_seconds": 19.856414726935327
+    },
+    {
+      "category": "metal_nut",
+      "shot": 2,
+      "seed": 20,
+      "passed": true,
+      "rows": 115,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "metal_nut/train/good/151.png",
+        "metal_nut/train/good/170.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 5.2491155422274005e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 99.65786901270772,
+        "I-AUPR": 99.92435103725428,
+        "P-AUROC": 89.81265897351692,
+        "P-AUPR": 68.40754994223651
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_2/seed_20/component_scores.csv",
+        "sha256": "e621ec628ce77a5edf3692c9b6465cf2e19075bb803f13cf469b8c9db6f8006e",
+        "bytes": 21542
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_2/seed_20/query_paths.npy",
+          "sha256": "d1c91a669452d8ccbaf54893636c29bc233d162a7d9a5ad1fb4a552be06a8275",
+          "bytes": 49348
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_2/seed_20/gt_anomalys.npy",
+          "sha256": "9b7118ba2cdf1ab461cd1ecdbc414bbe667351a3ddb48379229700d8089fe94f",
+          "bytes": 588
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_2/seed_20/gt_masks.npy",
+          "sha256": "7935fe8d80ad4a65a7344119e5f0e53907c5ee512dcf48424663224e6660dabf",
+          "bytes": 123429168
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_2/seed_20/pr_anomalys.npy",
+          "sha256": "640cb7095acf811bbe4d113a6f60a77a66f4c4e2d546444586f17964e4ba5635",
+          "bytes": 588
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_2/seed_20/pr_masks.npy",
+          "sha256": "1caed77d67b7d6bb9b4c74d302ac53e1c919b61722b14eba8be666854c358eb8",
+          "bytes": 123429168
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_2/seed_20/checks.json",
+        "sha256": "aa3d45753f67d5fcacb507b2dbf5d683a56e38741410b0e9e72da121320204e8",
+        "bytes": 4071
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "metal_nut"
+      ],
+      "capture_seconds": 19.882042753044516
+    },
+    {
+      "category": "metal_nut",
+      "shot": 2,
+      "seed": 30,
+      "passed": true,
+      "rows": 115,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "metal_nut/train/good/157.png",
+        "metal_nut/train/good/157.png"
+      ],
+      "reference_count_duplicates": 1,
+      "formula_max_abs": 5.537292224744306e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 98.68035190615836,
+        "I-AUPR": 99.66869551156154,
+        "P-AUROC": 89.42219842559433,
+        "P-AUPR": 66.56194916668896
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_2/seed_30/component_scores.csv",
+        "sha256": "4abcdba9a5cff04d5c13557921c04dd174e32c8ba4e3d7dc99d0c1056ad56a69",
+        "bytes": 21489
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_2/seed_30/query_paths.npy",
+          "sha256": "d1c91a669452d8ccbaf54893636c29bc233d162a7d9a5ad1fb4a552be06a8275",
+          "bytes": 49348
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_2/seed_30/gt_anomalys.npy",
+          "sha256": "9b7118ba2cdf1ab461cd1ecdbc414bbe667351a3ddb48379229700d8089fe94f",
+          "bytes": 588
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_2/seed_30/gt_masks.npy",
+          "sha256": "7935fe8d80ad4a65a7344119e5f0e53907c5ee512dcf48424663224e6660dabf",
+          "bytes": 123429168
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_2/seed_30/pr_anomalys.npy",
+          "sha256": "6ba741f5d1ef74a97b0f0ce64234035d5ad7b72d710663cc835ae7ad413d6730",
+          "bytes": 588
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_2/seed_30/pr_masks.npy",
+          "sha256": "847e28011bea5ef4a8bde06730e198d1a126eb33409da1c2de87c8dddd585f58",
+          "bytes": 123429168
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_2/seed_30/checks.json",
+        "sha256": "bb9bcc27320e72c51caa2478f5a357eb38bca7776d7516a4081c8561fe4d9aa4",
+        "bytes": 4070
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "metal_nut"
+      ],
+      "capture_seconds": 19.980676273349673
+    },
+    {
+      "category": "metal_nut",
+      "shot": 4,
+      "seed": 10,
+      "passed": true,
+      "rows": 115,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "metal_nut/train/good/197.png",
+        "metal_nut/train/good/045.png",
+        "metal_nut/train/good/112.png",
+        "metal_nut/train/good/167.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 5.016029303028802e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 99.8533724340176,
+        "I-AUPR": 99.96561748348762,
+        "P-AUROC": 90.4427000168332,
+        "P-AUPR": 70.86663674769433
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_4/seed_10/component_scores.csv",
+        "sha256": "3e0d21212f260dc6f991c82f0ef011175647ca954d8b1b1407bda8b69e86e77c",
+        "bytes": 21567
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_4/seed_10/query_paths.npy",
+          "sha256": "d1c91a669452d8ccbaf54893636c29bc233d162a7d9a5ad1fb4a552be06a8275",
+          "bytes": 49348
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_4/seed_10/gt_anomalys.npy",
+          "sha256": "9b7118ba2cdf1ab461cd1ecdbc414bbe667351a3ddb48379229700d8089fe94f",
+          "bytes": 588
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_4/seed_10/gt_masks.npy",
+          "sha256": "7935fe8d80ad4a65a7344119e5f0e53907c5ee512dcf48424663224e6660dabf",
+          "bytes": 123429168
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_4/seed_10/pr_anomalys.npy",
+          "sha256": "3edd8cfc05c6ff76de0c7d96b2059e60dcb9564b4744d915a70733fab00ea1ca",
+          "bytes": 588
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_4/seed_10/pr_masks.npy",
+          "sha256": "2acdb216c5100e5690fd627cdccdaf7ab340ad12109c51850344f2127369d8ec",
+          "bytes": 123429168
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_4/seed_10/checks.json",
+        "sha256": "29f3d3df91d935f5b066b89dc648b79ff1d7ab7471e2b9a76cd8cdd4f576afaf",
+        "bytes": 4141
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "metal_nut"
+      ],
+      "capture_seconds": 20.82107217423618
+    },
+    {
+      "category": "metal_nut",
+      "shot": 4,
+      "seed": 20,
+      "passed": true,
+      "rows": 115,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "metal_nut/train/good/151.png",
+        "metal_nut/train/good/170.png",
+        "metal_nut/train/good/167.png",
+        "metal_nut/train/good/143.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 5.881428022380675e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 99.70674486803519,
+        "I-AUPR": 99.93449970408498,
+        "P-AUROC": 90.26592463891994,
+        "P-AUPR": 70.30308604018163
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_4/seed_20/component_scores.csv",
+        "sha256": "dc6768073ea64d78155ba5e20a36436898ae262bd8d3c7b6c1a634d1aa36826c",
+        "bytes": 21573
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_4/seed_20/query_paths.npy",
+          "sha256": "d1c91a669452d8ccbaf54893636c29bc233d162a7d9a5ad1fb4a552be06a8275",
+          "bytes": 49348
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_4/seed_20/gt_anomalys.npy",
+          "sha256": "9b7118ba2cdf1ab461cd1ecdbc414bbe667351a3ddb48379229700d8089fe94f",
+          "bytes": 588
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_4/seed_20/gt_masks.npy",
+          "sha256": "7935fe8d80ad4a65a7344119e5f0e53907c5ee512dcf48424663224e6660dabf",
+          "bytes": 123429168
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_4/seed_20/pr_anomalys.npy",
+          "sha256": "ca7e20e1a62086a41186bcf0d6d0500411fdc3fbc422f375d1aebcbdff30eeea",
+          "bytes": 588
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_4/seed_20/pr_masks.npy",
+          "sha256": "735cfab21d6a734f65f54e6eea4be838dee3dbe6f983ecb033fa9f1152929952",
+          "bytes": 123429168
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_4/seed_20/checks.json",
+        "sha256": "654a2d254ef11df36a58d9b97084027e36e1945b07ce469055eb9e7e567ae6aa",
+        "bytes": 4141
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "metal_nut"
+      ],
+      "capture_seconds": 20.52019172720611
+    },
+    {
+      "category": "metal_nut",
+      "shot": 4,
+      "seed": 30,
+      "passed": true,
+      "rows": 115,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "metal_nut/train/good/157.png",
+        "metal_nut/train/good/157.png",
+        "metal_nut/train/good/077.png",
+        "metal_nut/train/good/113.png"
+      ],
+      "reference_count_duplicates": 1,
+      "formula_max_abs": 5.3933145838236385e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 98.82697947214076,
+        "I-AUPR": 99.70491702170618,
+        "P-AUROC": 89.92243149268425,
+        "P-AUPR": 68.44396906802368
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_4/seed_30/component_scores.csv",
+        "sha256": "d447ac280fc36e5d7a60e09fe29ae7bac22ed6c930520ed51d0e08f084407f53",
+        "bytes": 21538
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_4/seed_30/query_paths.npy",
+          "sha256": "d1c91a669452d8ccbaf54893636c29bc233d162a7d9a5ad1fb4a552be06a8275",
+          "bytes": 49348
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_4/seed_30/gt_anomalys.npy",
+          "sha256": "9b7118ba2cdf1ab461cd1ecdbc414bbe667351a3ddb48379229700d8089fe94f",
+          "bytes": 588
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_4/seed_30/gt_masks.npy",
+          "sha256": "7935fe8d80ad4a65a7344119e5f0e53907c5ee512dcf48424663224e6660dabf",
+          "bytes": 123429168
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_4/seed_30/pr_anomalys.npy",
+          "sha256": "1b3b9dcf6bc58b2c8057d4327fe118a91c29b642b60f90c52c15dcc5a8103772",
+          "bytes": 588
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_4/seed_30/pr_masks.npy",
+          "sha256": "1a44abd7e277f171c35c8f75b1384cebac3461b0375ba367b663bc8d27880cdb",
+          "bytes": 123429168
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/metal_nut/shot_4/seed_30/checks.json",
+        "sha256": "8417cd74e9d823532977c140f6b5a816240e46d2a6fe2160f5e5123f2a70d81e",
+        "bytes": 4143
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "metal_nut"
+      ],
+      "capture_seconds": 20.289063987787813
+    },
+    {
+      "category": "transistor",
+      "shot": 0,
+      "seed": 10,
+      "passed": true,
+      "rows": 100,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": null,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 88.66666666666667,
+        "I-AUPR": 87.1156333934951,
+        "P-AUROC": 69.32468154563618,
+        "P-AUPR": 15.603560844574064
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_0/seed_10/zero_scores.csv",
+        "sha256": "413181d048292a1ee8e33f3fe0ab65467668146956b0d9bebb42e0d93574b391",
+        "bytes": 11503
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_0/seed_10/query_paths.npy",
+          "sha256": "ec49427591f9d626f944ee981af1753216e1cb02cfe3424e16663ba4d4e48c87",
+          "bytes": 45328
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_0/seed_10/gt_anomalys.npy",
+          "sha256": "d1ab64e709d6f5d96d593d7b5d0ad10e3f9e3d1da19b4a6438301c78f0478c7b",
+          "bytes": 528
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_0/seed_10/gt_masks.npy",
+          "sha256": "893d4e4019a8d0fe1b193538554074fdcb20160aab4353ddd919f91a04f3b0d7",
+          "bytes": 107329728
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_0/seed_10/pr_anomalys.npy",
+          "sha256": "8b6db2dbee954a9f6258acb7e154ba5afd4ec9321ecd1609050028a5658a2e0c",
+          "bytes": 528
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_0/seed_10/pr_masks.npy",
+          "sha256": "ee2e32a88c954b10748e7660f99c7060409ead3146deb8615078208ae006aefd",
+          "bytes": 107329728
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_0/seed_10/checks.json",
+        "sha256": "a4ca0d724d4cd3ffff2909b80db063022ffa9d3c881fe61596671e25ef7b55e3",
+        "bytes": 3983
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "transistor"
+      ],
+      "capture_seconds": 17.961980026680976
+    },
+    {
+      "category": "transistor",
+      "shot": 1,
+      "seed": 10,
+      "passed": true,
+      "rows": 100,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "transistor/train/good/056.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 3.439910067903895e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 96.41666666666666,
+        "I-AUPR": 94.89330656579521,
+        "P-AUROC": 74.19057333625267,
+        "P-AUPR": 23.523976284297206
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_1/seed_10/component_scores.csv",
+        "sha256": "82d6ab7021db57f25c863c8001b64b688ae98bcf66271bff98405da09e534ceb",
+        "bytes": 19286
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_1/seed_10/query_paths.npy",
+          "sha256": "ec49427591f9d626f944ee981af1753216e1cb02cfe3424e16663ba4d4e48c87",
+          "bytes": 45328
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_1/seed_10/gt_anomalys.npy",
+          "sha256": "d1ab64e709d6f5d96d593d7b5d0ad10e3f9e3d1da19b4a6438301c78f0478c7b",
+          "bytes": 528
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_1/seed_10/gt_masks.npy",
+          "sha256": "893d4e4019a8d0fe1b193538554074fdcb20160aab4353ddd919f91a04f3b0d7",
+          "bytes": 107329728
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_1/seed_10/pr_anomalys.npy",
+          "sha256": "64939bf1260e33d7100bbc0d35d9e954219cc9e4183f5c0d6a56ff7d1a9f69ce",
+          "bytes": 528
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_1/seed_10/pr_masks.npy",
+          "sha256": "a9b3bab8f7f71613395b76bc36ccfbfd8812f12b1ced6583806b94324ffc8706",
+          "bytes": 107329728
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_1/seed_10/checks.json",
+        "sha256": "1d8e0dea98c60dcc6ae7401e4199ab2567ce319da03605e99766db8dbc496aa4",
+        "bytes": 4043
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "transistor"
+      ],
+      "capture_seconds": 17.633300464600325
+    },
+    {
+      "category": "transistor",
+      "shot": 1,
+      "seed": 20,
+      "passed": true,
+      "rows": 100,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "transistor/train/good/173.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 3.148955174392398e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 95.5,
+        "I-AUPR": 94.24656825480508,
+        "P-AUROC": 74.35482477321335,
+        "P-AUPR": 26.791602259023247
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_1/seed_20/component_scores.csv",
+        "sha256": "6e4ec478fe76b1d995f493d38e6d150d7a2809d9a840b47c861bc10faf8ac88e",
+        "bytes": 19283
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_1/seed_20/query_paths.npy",
+          "sha256": "ec49427591f9d626f944ee981af1753216e1cb02cfe3424e16663ba4d4e48c87",
+          "bytes": 45328
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_1/seed_20/gt_anomalys.npy",
+          "sha256": "d1ab64e709d6f5d96d593d7b5d0ad10e3f9e3d1da19b4a6438301c78f0478c7b",
+          "bytes": 528
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_1/seed_20/gt_masks.npy",
+          "sha256": "893d4e4019a8d0fe1b193538554074fdcb20160aab4353ddd919f91a04f3b0d7",
+          "bytes": 107329728
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_1/seed_20/pr_anomalys.npy",
+          "sha256": "1566faf7d8674f9a3b721d4131500e79e3f76af45da7067be75b4249f2036ed3",
+          "bytes": 528
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_1/seed_20/pr_masks.npy",
+          "sha256": "81f93af3d1437f29748f8295e0a76422c8e2b8461929971b83614228a1da50bb",
+          "bytes": 107329728
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_1/seed_20/checks.json",
+        "sha256": "16a379ddfb78f8ec38f53ed7b096209bdd967f4c62acac1c64e457c31ebcd3fd",
+        "bytes": 4043
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "transistor"
+      ],
+      "capture_seconds": 17.707631402183324
+    },
+    {
+      "category": "transistor",
+      "shot": 1,
+      "seed": 30,
+      "passed": true,
+      "rows": 100,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "transistor/train/good/189.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 3.270925363896282e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 92.58333333333333,
+        "I-AUPR": 90.85280026113298,
+        "P-AUROC": 75.18170200765617,
+        "P-AUPR": 26.781842328781142
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_1/seed_30/component_scores.csv",
+        "sha256": "788513b541c80ef88f2017e6166a6e202b13ddb01517c32296141b97a450f4af",
+        "bytes": 19273
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_1/seed_30/query_paths.npy",
+          "sha256": "ec49427591f9d626f944ee981af1753216e1cb02cfe3424e16663ba4d4e48c87",
+          "bytes": 45328
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_1/seed_30/gt_anomalys.npy",
+          "sha256": "d1ab64e709d6f5d96d593d7b5d0ad10e3f9e3d1da19b4a6438301c78f0478c7b",
+          "bytes": 528
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_1/seed_30/gt_masks.npy",
+          "sha256": "893d4e4019a8d0fe1b193538554074fdcb20160aab4353ddd919f91a04f3b0d7",
+          "bytes": 107329728
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_1/seed_30/pr_anomalys.npy",
+          "sha256": "f924738b29a98a7cef2f25966e46a2067c1d9d6777e76d99822750639a8ba684",
+          "bytes": 528
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_1/seed_30/pr_masks.npy",
+          "sha256": "ce4172bcaebbd9720f76759db445888208517c00f3a623aa436bd1fb2fff86c4",
+          "bytes": 107329728
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_1/seed_30/checks.json",
+        "sha256": "81de3e55ed603e0827600d88d3acc3f067d4eedb898aedcc56f354513e84f326",
+        "bytes": 4043
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "transistor"
+      ],
+      "capture_seconds": 17.700806917157024
+    },
+    {
+      "category": "transistor",
+      "shot": 2,
+      "seed": 10,
+      "passed": true,
+      "rows": 100,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "transistor/train/good/056.png",
+        "transistor/train/good/108.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 3.457860975331073e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 95.625,
+        "I-AUPR": 94.05211304252666,
+        "P-AUROC": 74.92035824821227,
+        "P-AUPR": 24.65603960261014
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_2/seed_10/component_scores.csv",
+        "sha256": "cbea43e98a9bf9ec0a33dc1cf98a7f8c8e30654d84c9dd1acd1aca1fd6bc8336",
+        "bytes": 19292
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_2/seed_10/query_paths.npy",
+          "sha256": "ec49427591f9d626f944ee981af1753216e1cb02cfe3424e16663ba4d4e48c87",
+          "bytes": 45328
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_2/seed_10/gt_anomalys.npy",
+          "sha256": "d1ab64e709d6f5d96d593d7b5d0ad10e3f9e3d1da19b4a6438301c78f0478c7b",
+          "bytes": 528
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_2/seed_10/gt_masks.npy",
+          "sha256": "893d4e4019a8d0fe1b193538554074fdcb20160aab4353ddd919f91a04f3b0d7",
+          "bytes": 107329728
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_2/seed_10/pr_anomalys.npy",
+          "sha256": "9cb5d05daa7a018a4145048b4c4f9490c7ef25845a0cb735bed87687979a8637",
+          "bytes": 528
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_2/seed_10/pr_masks.npy",
+          "sha256": "16c135e6e9920686069525a4cb93be9e4bf4ecf3b31c12be910e2aa94e594d94",
+          "bytes": 107329728
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_2/seed_10/checks.json",
+        "sha256": "6d8d945920f4e90ac5ca99ab2592e5217364c29d8ca88f7ebe16e9f3d3406415",
+        "bytes": 4080
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "transistor"
+      ],
+      "capture_seconds": 17.895081744063646
+    },
+    {
+      "category": "transistor",
+      "shot": 2,
+      "seed": 20,
+      "passed": true,
+      "rows": 100,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "transistor/train/good/173.png",
+        "transistor/train/good/142.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 3.1185450555248906e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 95.16666666666667,
+        "I-AUPR": 93.28094515596375,
+        "P-AUROC": 74.7773301130748,
+        "P-AUPR": 26.093707590920808
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_2/seed_20/component_scores.csv",
+        "sha256": "72be9fc26f699fa11ee6c79ba2e0e3dab08d5d638a176e735cf02a5592ad3a24",
+        "bytes": 19287
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_2/seed_20/query_paths.npy",
+          "sha256": "ec49427591f9d626f944ee981af1753216e1cb02cfe3424e16663ba4d4e48c87",
+          "bytes": 45328
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_2/seed_20/gt_anomalys.npy",
+          "sha256": "d1ab64e709d6f5d96d593d7b5d0ad10e3f9e3d1da19b4a6438301c78f0478c7b",
+          "bytes": 528
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_2/seed_20/gt_masks.npy",
+          "sha256": "893d4e4019a8d0fe1b193538554074fdcb20160aab4353ddd919f91a04f3b0d7",
+          "bytes": 107329728
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_2/seed_20/pr_anomalys.npy",
+          "sha256": "3087a5506cbd3e8b509b7e23edf6baaa2668ff29968b0cff2908ea745dbde52f",
+          "bytes": 528
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_2/seed_20/pr_masks.npy",
+          "sha256": "1dd685a227a6885e25cf97baaebbf70f0325076b93f84090cedfeadc2f8be236",
+          "bytes": 107329728
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_2/seed_20/checks.json",
+        "sha256": "2006958a8645192627cf52ffa0a97561823e313d395f5d4c7233b00d62278a1b",
+        "bytes": 4080
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "transistor"
+      ],
+      "capture_seconds": 17.88701668707654
+    },
+    {
+      "category": "transistor",
+      "shot": 2,
+      "seed": 30,
+      "passed": true,
+      "rows": 100,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "transistor/train/good/189.png",
+        "transistor/train/good/202.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 3.693967154383415e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 94.41666666666667,
+        "I-AUPR": 92.44127672585304,
+        "P-AUROC": 75.35204078700176,
+        "P-AUPR": 27.08319001628742
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_2/seed_30/component_scores.csv",
+        "sha256": "b037e43de0a4fe48c7cc4a44754ad52c55f78dbddb9f8b7c15a90074039eec5d",
+        "bytes": 19303
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_2/seed_30/query_paths.npy",
+          "sha256": "ec49427591f9d626f944ee981af1753216e1cb02cfe3424e16663ba4d4e48c87",
+          "bytes": 45328
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_2/seed_30/gt_anomalys.npy",
+          "sha256": "d1ab64e709d6f5d96d593d7b5d0ad10e3f9e3d1da19b4a6438301c78f0478c7b",
+          "bytes": 528
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_2/seed_30/gt_masks.npy",
+          "sha256": "893d4e4019a8d0fe1b193538554074fdcb20160aab4353ddd919f91a04f3b0d7",
+          "bytes": 107329728
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_2/seed_30/pr_anomalys.npy",
+          "sha256": "f87aefd3c363b05b7b27b75e181691bf3ce3373e30cc4866dd26c775f5c791e8",
+          "bytes": 528
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_2/seed_30/pr_masks.npy",
+          "sha256": "656efb453ed4fe02812d55603eeee6fba482ce6a927139a866b35abfece3edc2",
+          "bytes": 107329728
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_2/seed_30/checks.json",
+        "sha256": "dbe37ef1f65f7250cee3a4c82e3a04c310274c572e5288070692297b9cc7a1f2",
+        "bytes": 4080
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "transistor"
+      ],
+      "capture_seconds": 17.826963671017438
+    },
+    {
+      "category": "transistor",
+      "shot": 4,
+      "seed": 10,
+      "passed": true,
+      "rows": 100,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "transistor/train/good/056.png",
+        "transistor/train/good/108.png",
+        "transistor/train/good/147.png",
+        "transistor/train/good/058.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 3.682593491260988e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 97.20833333333333,
+        "I-AUPR": 96.49761403361403,
+        "P-AUROC": 75.94535045438205,
+        "P-AUPR": 26.552085715098535
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_4/seed_10/component_scores.csv",
+        "sha256": "222c53ecde96f4ad1918f885effd37293582ce0e0a64e51a89cdb3b641616c47",
+        "bytes": 19310
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_4/seed_10/query_paths.npy",
+          "sha256": "ec49427591f9d626f944ee981af1753216e1cb02cfe3424e16663ba4d4e48c87",
+          "bytes": 45328
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_4/seed_10/gt_anomalys.npy",
+          "sha256": "d1ab64e709d6f5d96d593d7b5d0ad10e3f9e3d1da19b4a6438301c78f0478c7b",
+          "bytes": 528
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_4/seed_10/gt_masks.npy",
+          "sha256": "893d4e4019a8d0fe1b193538554074fdcb20160aab4353ddd919f91a04f3b0d7",
+          "bytes": 107329728
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_4/seed_10/pr_anomalys.npy",
+          "sha256": "8f13e9d9a32a2b318215c672c6244879c416c60b3a2245673fd17406c2d09888",
+          "bytes": 528
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_4/seed_10/pr_masks.npy",
+          "sha256": "34aef67a0c9a0762317b9f5b780c9621bd39786c65c19a1bbc2bb7f6e49ae8db",
+          "bytes": 107329728
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_4/seed_10/checks.json",
+        "sha256": "be0dd479a5391070de19c3b0b31e9ae426b9e1b80c2134db4ec881ec8e5d201e",
+        "bytes": 4154
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "transistor"
+      ],
+      "capture_seconds": 18.167507470119745
+    },
+    {
+      "category": "transistor",
+      "shot": 4,
+      "seed": 20,
+      "passed": true,
+      "rows": 100,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "transistor/train/good/173.png",
+        "transistor/train/good/142.png",
+        "transistor/train/good/063.png",
+        "transistor/train/good/052.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 4.003082276771153e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 94.79166666666666,
+        "I-AUPR": 93.33143486800624,
+        "P-AUROC": 76.37365156246445,
+        "P-AUPR": 27.550468911823316
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_4/seed_20/component_scores.csv",
+        "sha256": "8cf12506d195dfb9f4dd0673d53aac187796a003788ba63c5f3f95dc42f522be",
+        "bytes": 19302
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_4/seed_20/query_paths.npy",
+          "sha256": "ec49427591f9d626f944ee981af1753216e1cb02cfe3424e16663ba4d4e48c87",
+          "bytes": 45328
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_4/seed_20/gt_anomalys.npy",
+          "sha256": "d1ab64e709d6f5d96d593d7b5d0ad10e3f9e3d1da19b4a6438301c78f0478c7b",
+          "bytes": 528
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_4/seed_20/gt_masks.npy",
+          "sha256": "893d4e4019a8d0fe1b193538554074fdcb20160aab4353ddd919f91a04f3b0d7",
+          "bytes": 107329728
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_4/seed_20/pr_anomalys.npy",
+          "sha256": "5ed4e741f43bec5a1206c7d5f66d2ed411e67a9f2ad28fe673a190afea8cc0a3",
+          "bytes": 528
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_4/seed_20/pr_masks.npy",
+          "sha256": "496cf4889385163172b1d858a249916d6476455c2d8dbf7769d0e3ba35650343",
+          "bytes": 107329728
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_4/seed_20/checks.json",
+        "sha256": "10853c0bc3bc3fff27106334115501f0acfea14afe030d301789a4a004878565",
+        "bytes": 4154
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "transistor"
+      ],
+      "capture_seconds": 18.125734576955438
+    },
+    {
+      "category": "transistor",
+      "shot": 4,
+      "seed": 30,
+      "passed": true,
+      "rows": 100,
+      "method": "heldout_official_inference",
+      "image_paths_labels_and_order": true,
+      "reference_paths_with_replacement": [
+        "transistor/train/good/189.png",
+        "transistor/train/good/202.png",
+        "transistor/train/good/142.png",
+        "transistor/train/good/069.png"
+      ],
+      "reference_count_duplicates": 0,
+      "formula_max_abs": 2.8357502901421583e-08,
+      "table_score_vs_original_max_abs": 0.0,
+      "table_map_max_vs_original_max_abs": 0.0,
+      "pixel_mask_diff": 0,
+      "metrics_pct": {
+        "I-AUROC": 94.125,
+        "I-AUPR": 91.86025535155136,
+        "P-AUROC": 75.9266497257582,
+        "P-AUPR": 27.076810410877993
+      },
+      "source_record": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_4/seed_30/component_scores.csv",
+        "sha256": "8d7a4667004b542ff0ccfb7a3d1823e2bb993170753d9d7dc5b069df52b4ce36",
+        "bytes": 19292
+      },
+      "prediction_files": {
+        "query_paths": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_4/seed_30/query_paths.npy",
+          "sha256": "ec49427591f9d626f944ee981af1753216e1cb02cfe3424e16663ba4d4e48c87",
+          "bytes": 45328
+        },
+        "gt_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_4/seed_30/gt_anomalys.npy",
+          "sha256": "d1ab64e709d6f5d96d593d7b5d0ad10e3f9e3d1da19b4a6438301c78f0478c7b",
+          "bytes": 528
+        },
+        "gt_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_4/seed_30/gt_masks.npy",
+          "sha256": "893d4e4019a8d0fe1b193538554074fdcb20160aab4353ddd919f91a04f3b0d7",
+          "bytes": 107329728
+        },
+        "pr_anomalys": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_4/seed_30/pr_anomalys.npy",
+          "sha256": "d6f7f5461c8cfb5f7e35d259bfbbe54359c39d635ddcb52d955df983a53d65b1",
+          "bytes": 528
+        },
+        "pr_masks": {
+          "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_4/seed_30/pr_masks.npy",
+          "sha256": "f0a3e5bacada0f5d8c125cb0eb25cb5e628aeed9e32a738b071c575599444a4a",
+          "bytes": 107329728
+        }
+      },
+      "sources_full_prediction_paths_unchanged": true,
+      "capture_receipt": {
+        "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/runs/heldout/transistor/shot_4/seed_30/checks.json",
+        "sha256": "487d01b8fb0123540356bdbd9b4522385d015a0ee30c4dbd487b5dd0cb078565",
+        "bytes": 4155
+      },
+      "capture_versions": {
+        "source_sha256": "9461a16a0b54b994c7da2cc6b055bafbf7c76b3e0095e8696427b48691ad1b4a",
+        "runner_sha256": "51680676f50faff394505a2fd80a88e4e76a01189e533022ef86f035ff41bdd6",
+        "weights_manifest_sha256": "313d54c8f1154d67f582088f5fd96514896ef2153bacdaebcb465fda65662820",
+        "environment_sha256": "81e66a3a1d1426f59afe7e68a2ddd8f0755cefd3518fd47877808cb2ad7f6b68",
+        "meta_sha256": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468"
+      },
+      "capture_command_argv": [
+        "/home/sc/adaptclip-reproduction/env/bin/python",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py",
+        "--project",
+        "/home/sc/adaptclip-reproduction/AdaptCLIP",
+        "--baseline",
+        "/home/sc/adaptclip-reproduction/results/v1",
+        "--original-data",
+        "/home/sc/adaptclip-reproduction/data/mvtec",
+        "--data",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec",
+        "--stage",
+        "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1",
+        "--mode",
+        "heldout",
+        "--source-main",
+        "5777dd7fc70283e4b6fc07a7f26803ad6a4c9135",
+        "--category",
+        "transistor"
+      ],
+      "capture_seconds": 18.153519148938358
+    }
+  ],
+  "outputs": {
+    "component_scores.csv": {
+      "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/handoff/heldout/component_scores.csv",
+      "sha256": "78dc0140a61f82b437876d9f2c5ab3552da676962d6b1060c35d960157ede340",
+      "bytes": 564467
+    },
+    "zero_scores.csv": {
+      "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/handoff/heldout/zero_scores.csv",
+      "sha256": "ec62605627319a8957cec0615e57766c09e2b3faa17e6248dccd6e6429dcecd3",
+      "bytes": 36506
+    },
+    "original_metrics.csv": {
+      "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/handoff/heldout/original_metrics.csv",
+      "sha256": "f78715c30a58135623e3a51b6af48676a4e638e2bc089b65fee0fb54a520077e",
+      "bytes": 10950
+    },
+    "reference_positions.csv": {
+      "path": "/home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/handoff/heldout/reference_positions.csv",
+      "sha256": "77a2f9aa8d26fcf301ff1b8b9c2fe18a70f22e8607f966d925444a0b852c6833",
+      "bytes": 2915
+    }
+  },
+  "heldout_classes_scored": true,
+  "lambda_selected_or_tuned": false
+}

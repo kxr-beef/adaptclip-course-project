@@ -1,0 +1,18 @@
+2026-12-19T12:09:45+00:00
+index, name, memory.total [MiB], driver_version
+0, NVIDIA GeForce RTX 3090, 24576 MiB, 535.261.03
+1, NVIDIA GeForce RTX 3090, 24576 MiB, 535.261.03
+Python 3.10.22
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdb2       879G  825G  9.4G  99% /
+1.1G	heldout-mvtec
+3.8G	runs
+980K	handoff
+5b604d746b747045cf29795b8571ed0b4d668019e40000e6b034dea45ee0ee57  code/collect.py
+45b9968a94c64c04df39a28746573e76461467d33bb472a2b6b70d081d0827b4  code/diagnostic_components.py
+2337be6f639a84fec442128df681540e83a5c28733c0f311db11d641bd7a7b55  code/export_components.py
+46303793b3b19691104fa09b3aa9a5bc75f7d5f435cd655717f624ed43165a7d  code/export_inputs.py
+f809d57fa82765e7188ec423c010539cfcc5d1a7a738cf346fcfa4454f27cc4a  code/prepare_data.py
+4a32ecfb6ff64df5259dda8e604b39bb8fff668ac5c8e486a6122095df927103  code/frozen.json
+223fe4f185c6e47f464b4a614d93d285aa5e9fa441f8b84891ff39004c86fda2  run.sh
+76622300e1b45710c15c4a650fdcc4149b676598c4775b950e47437d86d181ce  batch.sh

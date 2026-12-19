@@ -28,9 +28,10 @@ def check(ok, message):
         raise ValueError(message)
 
 
-def verify(folder, expected):
+def verify(folder, expected, scope):
     report=json.loads((folder/"checks.json").read_text(encoding="utf-8"))
-    check(report["passed"] and not report["heldout_classes_scored"] and
+    check(report["passed"] and report["scope"]==scope and
+          report["heldout_classes_scored"]==(scope=="heldout") and
           not report["lambda_selected_or_tuned"],"Wrong scope or failed server checks")
     for n,f in report["outputs"].items():
         check(hashlib.sha256((folder/n).read_bytes()).hexdigest()==f["sha256"],f"Changed bytes: {n}")
@@ -83,10 +84,14 @@ def verify(folder, expected):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--data",type=Path,default=ROOT/"improvement/data")
+    p.add_argument("--scope",choices=("phase1","heldout"),default="phase1")
     a=p.parse_args()
-    data={"development":{"screw":160,"bottle":83,"grid":78},
-          "validation":{"carpet":117,"capsule":132}}
-    print(json.dumps({k:verify(a.data/k,v) for k,v in data.items()},indent=2))
+    if a.scope=="heldout":
+        data={"heldout":{"leather":124,"metal_nut":115,"transistor":100}}
+    else:
+        data={"development":{"screw":160,"bottle":83,"grid":78},
+              "validation":{"carpet":117,"capsule":132}}
+    print(json.dumps({k:verify(a.data/k,v,k) for k,v in data.items()},indent=2))
 
 
 if __name__=="__main__":

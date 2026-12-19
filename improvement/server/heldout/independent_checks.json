@@ -1,0 +1,22 @@
+{
+  "heldout": {
+    "groups": 30,
+    "component_rows": 3051,
+    "zero_rows": 339,
+    "reference_slots": 63,
+    "max_abs_formula_score": 6.155962528620051e-08,
+    "max_abs_independent_image_metric_pp": 2.842170943040401e-14
+  },
+  "B_input_contract": {
+    "passed": true,
+    "groups": 30,
+    "hashes": {
+      "component_scores.csv": "78dc0140a61f82b437876d9f2c5ab3552da676962d6b1060c35d960157ede340",
+      "zero_scores.csv": "ec62605627319a8957cec0615e57766c09e2b3faa17e6248dccd6e6429dcecd3",
+      "original_metrics.csv": "f78715c30a58135623e3a51b6af48676a4e638e2bc089b65fee0fb54a520077e",
+      "reference_positions.csv": "77a2f9aa8d26fcf301ff1b8b9c2fe18a70f22e8607f966d925444a0b852c6833",
+      "meta.json": "0113165a1d29dea590a16c977f8a79351d8ecd65c08fe9f2446af1cb7a0ec468",
+      "checks.json": "a3e8e72de89c407967394c89f4e390e70fb85cc21582f8fefffd55794228c60e"
+    }
+  }
+}

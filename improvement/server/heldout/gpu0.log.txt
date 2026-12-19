@@ -1,0 +1,224 @@
+name /home/sc/adaptclip-reproduction/AdaptCLIP/local_weights/ViT-L-14-336px.pt
+Initializing class-specific contexts
+embedding_pos torch.Size([1, 77, 768])
+tokenized_prompts shape torch.Size([1, 1, 77]) torch.Size([1, 1, 77])
+textual_learner params:18432 visual_learner params:0.6M pq_learner params:1.2M learned all parameters:1.8M fixed params:427.9M all params:429.7M
+
+
+metal_nut 0 10 115 None {}
+name /home/sc/adaptclip-reproduction/AdaptCLIP/local_weights/ViT-L-14-336px.pt
+Initializing class-specific contexts
+embedding_pos torch.Size([1, 77, 768])
+tokenized_prompts shape torch.Size([1, 1, 77]) torch.Size([1, 1, 77])
+textual_learner params:18432 visual_learner params:0.6M pq_learner params:1.2M learned all parameters:1.8M fixed params:427.9M all params:429.7M
+
+
+
+metal_nut 1 10 115 4.5091306022371214e-08 {}
+name /home/sc/adaptclip-reproduction/AdaptCLIP/local_weights/ViT-L-14-336px.pt
+Initializing class-specific contexts
+embedding_pos torch.Size([1, 77, 768])
+tokenized_prompts shape torch.Size([1, 1, 77]) torch.Size([1, 1, 77])
+textual_learner params:18432 visual_learner params:0.6M pq_learner params:1.2M learned all parameters:1.8M fixed params:427.9M all params:429.7M
+
+
+
+metal_nut 1 20 115 5.610902742425594e-08 {}
+name /home/sc/adaptclip-reproduction/AdaptCLIP/local_weights/ViT-L-14-336px.pt
+Initializing class-specific contexts
+embedding_pos torch.Size([1, 77, 768])
+tokenized_prompts shape torch.Size([1, 1, 77]) torch.Size([1, 1, 77])
+textual_learner params:18432 visual_learner params:0.6M pq_learner params:1.2M learned all parameters:1.8M fixed params:427.9M all params:429.7M
+
+
+
+metal_nut 1 30 115 5.537292224744306e-08 {}
+name /home/sc/adaptclip-reproduction/AdaptCLIP/local_weights/ViT-L-14-336px.pt
+Initializing class-specific contexts
+embedding_pos torch.Size([1, 77, 768])
+tokenized_prompts shape torch.Size([1, 1, 77]) torch.Size([1, 1, 77])
+textual_learner params:18432 visual_learner params:0.6M pq_learner params:1.2M learned all parameters:1.8M fixed params:427.9M all params:429.7M
+
+
+
+metal_nut 2 10 115 6.155962539722282e-08 {}
+name /home/sc/adaptclip-reproduction/AdaptCLIP/local_weights/ViT-L-14-336px.pt
+Initializing class-specific contexts
+embedding_pos torch.Size([1, 77, 768])
+tokenized_prompts shape torch.Size([1, 1, 77]) torch.Size([1, 1, 77])
+textual_learner params:18432 visual_learner params:0.6M pq_learner params:1.2M learned all parameters:1.8M fixed params:427.9M all params:429.7M
+
+
+
+metal_nut 2 20 115 5.2491155422274005e-08 {}
+name /home/sc/adaptclip-reproduction/AdaptCLIP/local_weights/ViT-L-14-336px.pt
+Initializing class-specific contexts
+embedding_pos torch.Size([1, 77, 768])
+tokenized_prompts shape torch.Size([1, 1, 77]) torch.Size([1, 1, 77])
+textual_learner params:18432 visual_learner params:0.6M pq_learner params:1.2M learned all parameters:1.8M fixed params:427.9M all params:429.7M
+
+
+
+metal_nut 2 30 115 5.537292224744306e-08 {}
+name /home/sc/adaptclip-reproduction/AdaptCLIP/local_weights/ViT-L-14-336px.pt
+Initializing class-specific contexts
+embedding_pos torch.Size([1, 77, 768])
+tokenized_prompts shape torch.Size([1, 1, 77]) torch.Size([1, 1, 77])
+textual_learner params:18432 visual_learner params:0.6M pq_learner params:1.2M learned all parameters:1.8M fixed params:427.9M all params:429.7M
+
+
+
+metal_nut 4 10 115 5.016029303028802e-08 {}
+name /home/sc/adaptclip-reproduction/AdaptCLIP/local_weights/ViT-L-14-336px.pt
+Initializing class-specific contexts
+embedding_pos torch.Size([1, 77, 768])
+tokenized_prompts shape torch.Size([1, 1, 77]) torch.Size([1, 1, 77])
+textual_learner params:18432 visual_learner params:0.6M pq_learner params:1.2M learned all parameters:1.8M fixed params:427.9M all params:429.7M
+
+
+
+metal_nut 4 20 115 5.881428022380675e-08 {}
+name /home/sc/adaptclip-reproduction/AdaptCLIP/local_weights/ViT-L-14-336px.pt
+Initializing class-specific contexts
+embedding_pos torch.Size([1, 77, 768])
+tokenized_prompts shape torch.Size([1, 1, 77]) torch.Size([1, 1, 77])
+textual_learner params:18432 visual_learner params:0.6M pq_learner params:1.2M learned all parameters:1.8M fixed params:427.9M all params:429.7M
+
+
+
+metal_nut 4 30 115 5.3933145838236385e-08 {}
+	Command being timed: "/home/sc/adaptclip-reproduction/env/bin/python -B /home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py --project /home/sc/adaptclip-reproduction/AdaptCLIP --baseline /home/sc/adaptclip-reproduction/results/v1 --original-data /home/sc/adaptclip-reproduction/data/mvtec --data /home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec --stage /home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1 --mode heldout --source-main 5777dd7fc70283e4b6fc07a7f26803ad6a4c9135 --category metal_nut"
+	User time (seconds): 209.19
+	System time (seconds): 21.95
+	Percent of CPU this job got: 112%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:24.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6305872
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1206019
+	Minor (reclaiming a frame) page faults: 15648414
+	Voluntary context switches: 66330
+	Involuntary context switches: 2045
+	Swaps: 0
+	File system inputs: 28600
+	File system outputs: 2652928
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+name /home/sc/adaptclip-reproduction/AdaptCLIP/local_weights/ViT-L-14-336px.pt
+Initializing class-specific contexts
+embedding_pos torch.Size([1, 77, 768])
+tokenized_prompts shape torch.Size([1, 1, 77]) torch.Size([1, 1, 77])
+textual_learner params:18432 visual_learner params:0.6M pq_learner params:1.2M learned all parameters:1.8M fixed params:427.9M all params:429.7M
+
+
+transistor 0 10 100 None {}
+name /home/sc/adaptclip-reproduction/AdaptCLIP/local_weights/ViT-L-14-336px.pt
+Initializing class-specific contexts
+embedding_pos torch.Size([1, 77, 768])
+tokenized_prompts shape torch.Size([1, 1, 77]) torch.Size([1, 1, 77])
+textual_learner params:18432 visual_learner params:0.6M pq_learner params:1.2M learned all parameters:1.8M fixed params:427.9M all params:429.7M
+
+
+
+transistor 1 10 100 3.439910067903895e-08 {}
+name /home/sc/adaptclip-reproduction/AdaptCLIP/local_weights/ViT-L-14-336px.pt
+Initializing class-specific contexts
+embedding_pos torch.Size([1, 77, 768])
+tokenized_prompts shape torch.Size([1, 1, 77]) torch.Size([1, 1, 77])
+textual_learner params:18432 visual_learner params:0.6M pq_learner params:1.2M learned all parameters:1.8M fixed params:427.9M all params:429.7M
+
+
+
+transistor 1 20 100 3.148955174392398e-08 {}
+name /home/sc/adaptclip-reproduction/AdaptCLIP/local_weights/ViT-L-14-336px.pt
+Initializing class-specific contexts
+embedding_pos torch.Size([1, 77, 768])
+tokenized_prompts shape torch.Size([1, 1, 77]) torch.Size([1, 1, 77])
+textual_learner params:18432 visual_learner params:0.6M pq_learner params:1.2M learned all parameters:1.8M fixed params:427.9M all params:429.7M
+
+
+
+transistor 1 30 100 3.270925363896282e-08 {}
+name /home/sc/adaptclip-reproduction/AdaptCLIP/local_weights/ViT-L-14-336px.pt
+Initializing class-specific contexts
+embedding_pos torch.Size([1, 77, 768])
+tokenized_prompts shape torch.Size([1, 1, 77]) torch.Size([1, 1, 77])
+textual_learner params:18432 visual_learner params:0.6M pq_learner params:1.2M learned all parameters:1.8M fixed params:427.9M all params:429.7M
+
+
+
+transistor 2 10 100 3.457860975331073e-08 {}
+name /home/sc/adaptclip-reproduction/AdaptCLIP/local_weights/ViT-L-14-336px.pt
+Initializing class-specific contexts
+embedding_pos torch.Size([1, 77, 768])
+tokenized_prompts shape torch.Size([1, 1, 77]) torch.Size([1, 1, 77])
+textual_learner params:18432 visual_learner params:0.6M pq_learner params:1.2M learned all parameters:1.8M fixed params:427.9M all params:429.7M
+
+
+
+transistor 2 20 100 3.1185450555248906e-08 {}
+name /home/sc/adaptclip-reproduction/AdaptCLIP/local_weights/ViT-L-14-336px.pt
+Initializing class-specific contexts
+embedding_pos torch.Size([1, 77, 768])
+tokenized_prompts shape torch.Size([1, 1, 77]) torch.Size([1, 1, 77])
+textual_learner params:18432 visual_learner params:0.6M pq_learner params:1.2M learned all parameters:1.8M fixed params:427.9M all params:429.7M
+
+
+
+transistor 2 30 100 3.693967154383415e-08 {}
+name /home/sc/adaptclip-reproduction/AdaptCLIP/local_weights/ViT-L-14-336px.pt
+Initializing class-specific contexts
+embedding_pos torch.Size([1, 77, 768])
+tokenized_prompts shape torch.Size([1, 1, 77]) torch.Size([1, 1, 77])
+textual_learner params:18432 visual_learner params:0.6M pq_learner params:1.2M learned all parameters:1.8M fixed params:427.9M all params:429.7M
+
+
+
+transistor 4 10 100 3.682593491260988e-08 {}
+name /home/sc/adaptclip-reproduction/AdaptCLIP/local_weights/ViT-L-14-336px.pt
+Initializing class-specific contexts
+embedding_pos torch.Size([1, 77, 768])
+tokenized_prompts shape torch.Size([1, 1, 77]) torch.Size([1, 1, 77])
+textual_learner params:18432 visual_learner params:0.6M pq_learner params:1.2M learned all parameters:1.8M fixed params:427.9M all params:429.7M
+
+
+
+transistor 4 20 100 4.003082276771153e-08 {}
+name /home/sc/adaptclip-reproduction/AdaptCLIP/local_weights/ViT-L-14-336px.pt
+Initializing class-specific contexts
+embedding_pos torch.Size([1, 77, 768])
+tokenized_prompts shape torch.Size([1, 1, 77]) torch.Size([1, 1, 77])
+textual_learner params:18432 visual_learner params:0.6M pq_learner params:1.2M learned all parameters:1.8M fixed params:427.9M all params:429.7M
+
+
+
+transistor 4 30 100 2.8357502901421583e-08 {}
+	Command being timed: "/home/sc/adaptclip-reproduction/env/bin/python -B /home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/code/export_components.py --project /home/sc/adaptclip-reproduction/AdaptCLIP --baseline /home/sc/adaptclip-reproduction/results/v1 --original-data /home/sc/adaptclip-reproduction/data/mvtec --data /home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1/heldout-mvtec --stage /home/sc/adaptclip-reproduction/improvement-stage/c-heldout-v1 --mode heldout --source-main 5777dd7fc70283e4b6fc07a7f26803ad6a4c9135 --category transistor"
+	User time (seconds): 204.14
+	System time (seconds): 20.87
+	Percent of CPU this job got: 122%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:03.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6265660
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1048687
+	Minor (reclaiming a frame) page faults: 15518967
+	Voluntary context switches: 57322
+	Involuntary context switches: 1818
+	Swaps: 0
+	File system inputs: 6392
+	File system outputs: 2306880
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

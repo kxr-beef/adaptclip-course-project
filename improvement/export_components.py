@@ -16,6 +16,7 @@ from diagnostic_components import instrument, verified_versions
 
 DEV = ("screw", "bottle", "grid")
 AUX = ("carpet", "capsule")
+HELDOUT = ("leather", "metal_nut", "transistor")
 SEEDS = (10, 20, 30)
 TOL = 2e-6
 NAMES = ("query_paths", "gt_anomalys", "gt_masks", "pr_anomalys", "pr_masks")
@@ -164,7 +165,18 @@ def run(a,test,compiled,source_line,meta,common,k):
         source=frozen/"official"
     else:
         for name,value in received.items():
-            np.save(dest/(name+".npy"),value,allow_pickle=False)
+            target=dest/(name+".npy")
+            if a.mode=="heldout" and name in ("query_paths","gt_anomalys","gt_masks") and shot:
+                # Labels and order are identical across shots. Share only verified
+                # copies from this experiment's 0-shot, never frozen files.
+                base=a.stage/"runs"/a.mode/c/"shot_0/seed_10"
+                require((base/"SUCCESS").is_file(),"Run same-class zero-shot first")
+                original=base/target.name
+                require(np.array_equal(array(original),value),f"Shared input changed: {name}")
+                os.link(original,target)
+            else:
+                np.save(target,value,allow_pickle=False)
+            require(np.array_equal(array(target),value),f"Saved array changed: {name}")
         source=dest
     output=[]
     frozen_scores=array(source/"pr_anomalys.npy") if frozen else im
@@ -200,8 +212,8 @@ def main():
     for name in ("project","baseline","original-data","data","stage"):
         p.add_argument("--"+name,type=Path,required=True)
     p.add_argument("--source-main",required=True)
-    p.add_argument("--mode",choices=("development","validation"),required=True)
-    p.add_argument("--category",choices=DEV+AUX)
+    p.add_argument("--mode",choices=("development","validation","heldout"),required=True)
+    p.add_argument("--category",choices=DEV+AUX+HELDOUT)
     p.add_argument("--only",nargs=3,metavar=("CATEGORY","SHOT","SEED"))
     a=p.parse_args()
     for name in ("project","baseline","original_data","data","stage"):
@@ -210,21 +222,32 @@ def main():
     require(torch.cuda.is_available(),"CUDA unavailable")
     common=verified_versions(a.project,a.original_data,a.baseline)
     data=a.original_data if a.mode=="development" else a.data
-    if a.mode=="validation":
+    if a.mode!="development":
         lock=read(data/"data_receipt.json")
-        require(lock["passed"] and lock["meta"]["sha256"]==sha(data/"meta.json"),"Auxiliary data unverified")
+        require(lock["passed"] and lock["meta"]["sha256"]==sha(data/"meta.json"),"New data unverified")
+        if a.mode=="heldout":
+            require(lock["scope"]=="heldout" and
+                    set(lock["classes"])==set(HELDOUT),"Independent data scope mismatch")
+            freeze=Path(lock["frozen_config"]["path"])
+            require(receipt(freeze)==lock["frozen_config"],"Freeze changed since extraction")
+            cfg=read(freeze)
+            require(cfg["status"]=="frozen" and tuple(cfg["heldout_categories"])==HELDOUT and
+                    cfg["evaluation"]["shots"]==[0,1,2,4] and
+                    tuple(cfg["evaluation"]["few_shot_seeds"])==SEEDS and
+                    cfg["evaluation"]["zero_shot_seed"]==10,"Wrong heldout protocol")
     meta=read(data/"meta.json")
     os.chdir(a.project)
     sys.path.insert(0,str(a.project))
     import test
     compiled,line=instrument(test)
-    categories=DEV if a.mode=="development" else AUX
+    categories={"development":DEV,"validation":AUX,"heldout":HELDOUT}[a.mode]
     keys=[k for k in cohort(categories) if (not a.category or k[0]==a.category) and
-        (a.mode=="validation" or (k[1]!=0 and not (k[1] in (2,4) and k[2]==10)))]
+        (a.mode!="development" or (k[1]!=0 and not (k[1] in (2,4) and k[2]==10)))]
     if a.only:
         wanted=(a.only[0],int(a.only[1]),int(a.only[2]))
         require(wanted in keys,"Requested group not in cohort")
         keys=[wanted]
+    require(keys,"No groups selected")
     for k in keys:
         root=a.stage/"runs"/a.mode/k[0]/f"shot_{k[1]}"/f"seed_{k[2]}"
         if (root/"SUCCESS").exists():
