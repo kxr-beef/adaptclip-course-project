@@ -1,0 +1,188 @@
+{
+  "passed": true,
+  "groups": 27,
+  "rows": 2889,
+  "group_counts": [
+    {
+      "category": "bottle",
+      "shot": 1,
+      "seed": 10,
+      "n": 83
+    },
+    {
+      "category": "bottle",
+      "shot": 1,
+      "seed": 20,
+      "n": 83
+    },
+    {
+      "category": "bottle",
+      "shot": 1,
+      "seed": 30,
+      "n": 83
+    },
+    {
+      "category": "bottle",
+      "shot": 2,
+      "seed": 10,
+      "n": 83
+    },
+    {
+      "category": "bottle",
+      "shot": 2,
+      "seed": 20,
+      "n": 83
+    },
+    {
+      "category": "bottle",
+      "shot": 2,
+      "seed": 30,
+      "n": 83
+    },
+    {
+      "category": "bottle",
+      "shot": 4,
+      "seed": 10,
+      "n": 83
+    },
+    {
+      "category": "bottle",
+      "shot": 4,
+      "seed": 20,
+      "n": 83
+    },
+    {
+      "category": "bottle",
+      "shot": 4,
+      "seed": 30,
+      "n": 83
+    },
+    {
+      "category": "grid",
+      "shot": 1,
+      "seed": 10,
+      "n": 78
+    },
+    {
+      "category": "grid",
+      "shot": 1,
+      "seed": 20,
+      "n": 78
+    },
+    {
+      "category": "grid",
+      "shot": 1,
+      "seed": 30,
+      "n": 78
+    },
+    {
+      "category": "grid",
+      "shot": 2,
+      "seed": 10,
+      "n": 78
+    },
+    {
+      "category": "grid",
+      "shot": 2,
+      "seed": 20,
+      "n": 78
+    },
+    {
+      "category": "grid",
+      "shot": 2,
+      "seed": 30,
+      "n": 78
+    },
+    {
+      "category": "grid",
+      "shot": 4,
+      "seed": 10,
+      "n": 78
+    },
+    {
+      "category": "grid",
+      "shot": 4,
+      "seed": 20,
+      "n": 78
+    },
+    {
+      "category": "grid",
+      "shot": 4,
+      "seed": 30,
+      "n": 78
+    },
+    {
+      "category": "screw",
+      "shot": 1,
+      "seed": 10,
+      "n": 160
+    },
+    {
+      "category": "screw",
+      "shot": 1,
+      "seed": 20,
+      "n": 160
+    },
+    {
+      "category": "screw",
+      "shot": 1,
+      "seed": 30,
+      "n": 160
+    },
+    {
+      "category": "screw",
+      "shot": 2,
+      "seed": 10,
+      "n": 160
+    },
+    {
+      "category": "screw",
+      "shot": 2,
+      "seed": 20,
+      "n": 160
+    },
+    {
+      "category": "screw",
+      "shot": 2,
+      "seed": 30,
+      "n": 160
+    },
+    {
+      "category": "screw",
+      "shot": 4,
+      "seed": 10,
+      "n": 160
+    },
+    {
+      "category": "screw",
+      "shot": 4,
+      "seed": 20,
+      "n": 160
+    },
+    {
+      "category": "screw",
+      "shot": 4,
+      "seed": 30,
+      "n": 160
+    }
+  ],
+  "lambda_value": 10,
+  "fixed_weight": 0.16666666666666666,
+  "max_original_reconstruction_error": 5.462490099139572e-08,
+  "max_lambda_zero_reconstruction_error": 5.462490099139572e-08,
+  "tolerance": 2e-06,
+  "min_weight": 2.178576304505498e-05,
+  "max_weight": 0.33278445442469917,
+  "scope": "development",
+  "input_sha256_lf": {
+    "component_scores.csv": "c137c64081716144833828edae336fbce65272138825d7ae6f13d9cd6bc67f8b",
+    "zero_scores.csv": "a87de652cc38aed886cea475c68b451d048866b2d14a7d94775be61a9fabadf7",
+    "original_metrics.csv": "096d2577fa6aa303eb3a63cc3ee095f9fa34bbdbe98240e5130c0bad3491220e",
+    "reference_positions.csv": "0af1017538b8807dcacd09947ef5f7eb9e827eb5d98805b1970e488fbe9b8d79",
+    "meta.json": "05f8d57da8c147d1183e9dab005922f6960c22be567602ce10afdbb59698e322",
+    "checks.json": "8f6635e941c746231e63b6f63fbfa2a2760a050b7d6499c8beef145e193597c7"
+  },
+  "frozen_config_sha256_lf": "4a32ecfb6ff64df5259dda8e604b39bb8fff668ac5c8e486a6122095df927103",
+  "A_score_metric_vs_B_oracle_max_error_pp": 1.5631940186722204e-13,
+  "A_score_metric_groups_checked": 108
+}
